@@ -47,7 +47,11 @@ const ESTADOS = [["idea","Idea"],["listo","Listo para grabar"],["grabado","Graba
 const estLabel = e => (ESTADOS.find(x => x[0] === e) || ESTADOS[0])[1];
 const estIdx = e => ESTADOS.findIndex(x => x[0] === e);
 const yaGrabado = g => estIdx(g.estado) >= 2;   // grabado, editado o publicado: sale de "Por grabar"
-const vistaDe = g => yaGrabado(g) ? "hechos" : "pend";
+// 29 nov 2026: "Solo voz" = Felipe graba solo el audio en el celular y el editor lo anima (8 bits o 3D). No espera a Juliana.
+const esVoz = g => !!g.voz;
+const VOCES = [["", "Con Juli (cámara)"], ["8 bits", "Solo voz · 8 bits"], ["3D", "Solo voz · 3D"]];
+const VOZ_TIPS = ["Grabadora de voz del celular, no la cámara.", "Cuarto sin eco (con cama, cortinas o ropa colgada), a un palmo de la boca.", "De pie y con energía. Arranca hablando, sin “bueno”.", "Deja 1 segundo de silencio entre una parte y otra. Si una frase sale mal, repítela entera.", "Graba 2 o 3 veces el gancho y quédate con la más natural.", "En 3D solo grabas tus frases: lo del chip lo pone la IA."];
+const vistaDe = g => yaGrabado(g) ? "hechos" : esVoz(g) ? "voz" : "pend";
 const FORMATOS = ["Hablando a cámara","B-roll con texto","Cómico","Carrusel","Stories","Reel + TikTok","Otro"];
 const pilarCol = p => (PILARES.find(x => x.n === p) || {col:"#E8D5C0"}).col;
 const calOf = d => CAL.find(x => x.gd === d.getDay());
@@ -131,10 +135,10 @@ function catsSemana(k0, k1){
 function jornadaHTML(){
   // Día de grabación con Juliana: 10-15 guiones listos que cubren 2 semanas, variando categorías.
   // Si el radar dejó un orden (campo jornada), se usa ese; si no, se arma sola con los listos.
-  const fijos = DB.guiones.filter(g => g.estado === "listo" && g.jornada).sort((a, b) => a.jornada - b.jornada);
+  const fijos = DB.guiones.filter(g => g.estado === "listo" && g.jornada && !esVoz(g)).sort((a, b) => a.jornada - b.jornada);
   const usados = new Set(), elegidos = fijos.slice();
   if (!fijos.length) JORNADA.forEach(({f, n}) => {
-    const pool = DB.guiones.filter(g => g.estado === "listo" && g.formato === f).sort((a, b) => (/^Máster/.test(b.titulo) - /^Máster/.test(a.titulo)) || byNum(a, b));
+    const pool = DB.guiones.filter(g => g.estado === "listo" && g.formato === f && !esVoz(g)).sort((a, b) => (/^Máster/.test(b.titulo) - /^Máster/.test(a.titulo)) || byNum(a, b));
     const sel = [], vistas = new Set();
     for (const g of pool) { if (sel.length >= n) break; if (!vistas.has(g.cat || g.id)) { sel.push(g); vistas.add(g.cat || g.id); } }   // primero una de cada categoría
     for (const g of pool) { if (sel.length >= n) break; if (!sel.includes(g)) sel.push(g); }
@@ -145,6 +149,14 @@ function jornadaHTML(){
   return `<section class="card"><div class="sec"><h3>Día de grabación (${elegidos.length} videos)</h3><button class="btn sm" data-copy="${esc(txt)}">${ic("copy")} Copiar lista</button></div>
     <p class="sm muted" style="margin-top:4px">${fijos.length ? "Lista armada por el radar." : "Armada sola con los guiones listos."} Cubre 2 semanas: hasta 8 hablando, 4 B-roll y 2 cómicos. Graba en este orden, por formato, para no mover tanto el set. Lo que marques como grabado sale de la lista.</p>
     <div class="pieces" style="margin-top:10px">${elegidos.map((g, i) => `<div class="copyline"><div><b class="sm">${i + 1}. ${esc(g.titulo)}</b><p class="sm muted">${esc(g.formato)}${g.cat ? " · " + esc(g.cat) : ""}${g.etapa ? " · " + esc(g.etapa) : ""}</p></div><button class="btn sm" data-go="guiones/${g.id}">Abrir</button></div>`).join("")}</div></section>`;
+}
+function vozHTML(){
+  // Lo que Felipe puede grabar ya, solo con la voz, sin esperar a Juliana.
+  const L = DB.guiones.filter(g => esVoz(g) && !yaGrabado(g) && g.escenas.length).sort((a, b) => (a.jornada || 999) - (b.jornada || 999) || byNum(a, b));
+  if (!L.length) return "";
+  return `<section class="card"><div class="sec"><h3>🎙️ Graba ya, sin Juli (${L.length})</h3><button class="btn sm" data-vista="voz">Ver en Guiones</button></div>
+    <p class="sm muted" style="margin-top:4px">Solo tu voz, con el celular. El editor lo anima en 8 bits o en 3D.</p>
+    <div class="pieces" style="margin-top:10px">${L.map((g, i) => `<div class="copyline"><div><b class="sm">${i + 1}. ${esc(g.titulo)}</b><p class="sm muted">${esc(g.voz)}${g.cat ? " · " + esc(g.cat) : ""}${g.duracion ? " · " + esc(g.duracion) : ""}</p></div><div class="row"><button class="btn sm wine" data-rec="${g.id}">${ic("rec")} Leer</button><button class="btn sm" data-go="guiones/${g.id}">Abrir</button></div></div>`).join("")}</div></section>`;
 }
 function pieceRow(g){
   return `<div class="piece st-${g.estado}"><span class="h">${esc(g.hora || "--:--")}</span><div><b>${esc(g.titulo || "Sin título")}</b><small>${esc(g.formato)} · <span class="chip stc" style="font-size:.7rem;padding:1px 8px">${estLabel(g.estado)}</span></small></div>
@@ -175,6 +187,7 @@ V_.hoy = () => {
     : `<section class="card y"><h3>No hay guiones listos para grabar</h3><p style="margin-top:6px">Marca un guion como “Listo para grabar” o crea uno nuevo.</p><div class="row" style="margin-top:10px"><button class="btn wine" data-new="1">${ic("plus")} Nuevo guion</button></div></section>`}
 
   ${semanaHTML()}
+  ${vozHTML()}
   ${jornadaHTML()}
 
   <section><div class="sec" style="margin-bottom:10px"><h2>Cómo vamos</h2><span class="muted sm">Toca un estado para ver esos guiones</span></div>
@@ -191,24 +204,27 @@ V_.hoy = () => {
 /* ================= GUIONES ================= */
 function filtered(){
   const q = UI.q.trim().toLowerCase();
-  const hechos = UI.vista === "hechos";
-  return DB.guiones.filter(g => yaGrabado(g) === hechos && (!UI.estado || g.estado === UI.estado) && (!UI.pilar || g.pilar === UI.pilar) && (!UI.cat || g.cat === UI.cat) && (!q || (g.titulo + " " + g.gancho + " " + g.notas).toLowerCase().includes(q)))
+  const hechos = UI.vista === "hechos", voz = UI.vista === "voz";
+  return DB.guiones.filter(g => yaGrabado(g) === hechos && (hechos || esVoz(g) === voz) && (!UI.estado || g.estado === UI.estado) && (!UI.pilar || g.pilar === UI.pilar) && (!UI.cat || g.cat === UI.cat) && (!q || (g.titulo + " " + g.gancho + " " + g.notas).toLowerCase().includes(q)))
     .sort((a, b) => hechos ? (estIdx(a.estado) - estIdx(b.estado)) || byNum(a, b) : (grabarN(a) - grabarN(b)) || byNum(a, b));   // por grabar: primero el orden del día de grabación (radar)
 }
 const grabarN = g => (g.estado === "listo" && g.jornada) ? g.jornada : 999;   // 23 nov 2026: lo que hay que grabar primero va arriba
 function giHTML(g, sel){
-  return `<button class="gi" data-go="guiones/${g.id}" aria-current="${g.id === sel}"><span class="n">${pad(g.n)}</span><span><b>${esc(g.titulo || "Sin título")}</b><span class="meta">${grabarN(g) < 999 ? `<span class="chip" style="font-size:.7rem;padding:1px 8px;background:#1D1B33;color:#fff">Grabar #${g.jornada}</span>` : ""}<span class="chip stc st-${g.estado}">${estLabel(g.estado)}</span>${g.angulo === "Polémica" ? `<span class="chip pol" style="font-size:.7rem;padding:1px 8px">Polémica</span>` : ""}${/^Rueda/.test(g.angulo || "") ? `<span class="chip" style="font-size:.7rem;padding:1px 8px">${esc(g.angulo.replace("Rueda · ", "Rueda: "))}</span>` : ""}${g.formato === "Stories" ? `<span class="chip" style="font-size:.7rem;padding:1px 8px">Stories</span>` : ""}${g.cat ? `<span class="chip" style="font-size:.7rem;padding:1px 8px;background:${CAT_COL[g.cat] || "#eee"}">${esc(g.cat)}${g.etapa && g.etapa !== "TOFU" ? " · " + esc(g.etapa) : ""}</span>` : ""}<span class="dot" style="background:${pilarCol(g.pilar)}"></span>${esc(g.pilar || "")}${g.fecha ? " · " + parseD(g.fecha).getDate() + " " + MESES[parseD(g.fecha).getMonth()] : ""}</span></span></button>`;
+  return `<button class="gi" data-go="guiones/${g.id}" aria-current="${g.id === sel}"><span class="n">${pad(g.n)}</span><span><b>${esc(g.titulo || "Sin título")}</b><span class="meta">${esVoz(g) && !yaGrabado(g) ? `<span class="chip" style="font-size:.7rem;padding:1px 8px;background:#FFE9A8">🎙️ ${esc(g.voz)}${g.jornada ? " · #" + g.jornada : ""}</span>` : grabarN(g) < 999 ? `<span class="chip" style="font-size:.7rem;padding:1px 8px;background:#1D1B33;color:#fff">Grabar #${g.jornada}</span>` : ""}<span class="chip stc st-${g.estado}">${estLabel(g.estado)}</span>${g.angulo === "Polémica" ? `<span class="chip pol" style="font-size:.7rem;padding:1px 8px">Polémica</span>` : ""}${/^Rueda/.test(g.angulo || "") ? `<span class="chip" style="font-size:.7rem;padding:1px 8px">${esc(g.angulo.replace("Rueda · ", "Rueda: "))}</span>` : ""}${g.formato === "Stories" ? `<span class="chip" style="font-size:.7rem;padding:1px 8px">Stories</span>` : ""}${g.cat ? `<span class="chip" style="font-size:.7rem;padding:1px 8px;background:${CAT_COL[g.cat] || "#eee"}">${esc(g.cat)}${g.etapa && g.etapa !== "TOFU" ? " · " + esc(g.etapa) : ""}</span>` : ""}<span class="dot" style="background:${pilarCol(g.pilar)}"></span>${esc(g.pilar || "")}${g.fecha ? " · " + parseD(g.fecha).getDate() + " " + MESES[parseD(g.fecha).getMonth()] : ""}</span></span></button>`;
 }
 const GRUPOS = {grabado: "Grabados · falta editar", editado: "Editados · falta publicar", publicado: "Publicados"};
 function listHTML(sel){
-  const L = filtered(), hechos = UI.vista === "hechos";
-  const nPend = DB.guiones.filter(g => !yaGrabado(g)).length, nHechos = DB.guiones.length - nPend;
+  const L = filtered(), hechos = UI.vista === "hechos", voz = UI.vista === "voz";
+  const nVoz = DB.guiones.filter(g => !yaGrabado(g) && esVoz(g)).length, nPend = DB.guiones.filter(g => !yaGrabado(g) && !esVoz(g)).length, nHechos = DB.guiones.length - nPend - nVoz;
   const ests = ESTADOS.filter(([e]) => (estIdx(e) >= 2) === hechos);
   let items = "";
   if (!L.length) items = `<div class="empty">${hechos && !UI.estado && !UI.pilar && !UI.cat && !UI.q ? "Todavía no hay guiones grabados. Cuando marques uno como “Grabado”, aparece aquí." : "Ningún guion con ese filtro."}</div>`;
   else if (hechos) { let last = ""; L.forEach(g => { if (g.estado !== last) { last = g.estado; items += `<span class="lab gi-grp">${GRUPOS[g.estado] || estLabel(g.estado)}</span>`; } items += giHTML(g, sel); }); }
   else items = L.map(g => giHTML(g, sel)).join("");
-  return `<div class="filters"><div class="tabs vista" role="tablist"><button role="tab" class="${hechos ? "" : "on"}" aria-selected="${!hechos}" data-vista="pend">Por grabar <b>${nPend}</b></button><button role="tab" class="${hechos ? "on" : ""}" aria-selected="${hechos}" data-vista="hechos">Ya grabados <b>${nHechos}</b></button></div>
+  const pend = !hechos && !voz;
+  if (voz && !L.length && !UI.estado && !UI.pilar && !UI.cat && !UI.q) items = `<div class="empty">No hay guiones de solo voz. Abre uno de “Por grabar” y en “Grabación” elige “Solo voz · 8 bits” o “Solo voz · 3D”.</div>`;
+  return `<div class="filters"><div class="tabs vista" role="tablist" style="grid-template-columns:repeat(3,1fr)"><button role="tab" class="${pend ? "on" : ""}" aria-selected="${pend}" data-vista="pend">Con Juli <b>${nPend}</b></button><button role="tab" class="${voz ? "on" : ""}" aria-selected="${voz}" data-vista="voz">🎙️ Solo voz <b>${nVoz}</b></button><button role="tab" class="${hechos ? "on" : ""}" aria-selected="${hechos}" data-vista="hechos">Grabados <b>${nHechos}</b></button></div>
+    ${voz ? `<details class="card" style="padding:10px 12px;background:#FFF6D9"><summary class="sm" style="cursor:pointer"><b>Se graba solo con tu voz, sin Juli.</b> Cómo grabarlo</summary><ul class="clean sm" style="margin-top:6px">${VOZ_TIPS.map(t => `<li>${esc(t)}</li>`).join("")}</ul></details>` : ""}
     ${hechos ? "" : `<button class="btn wine" data-new="1">${ic("plus")} Nuevo guion</button>`}
     <input type="search" placeholder="Buscar guion…" value="${esc(UI.q)}" data-ui="q">
     <div class="row"><select data-ui="estado"><option value="">${hechos ? "Grabados, editados y publicados" : "Ideas y listos"}</option>${ests.map(([e, n]) => `<option value="${e}" ${UI.estado === e ? "selected" : ""}>${n}</option>`).join("")}</select>
@@ -235,7 +251,9 @@ function readHTML(g){
       <div class="row">${g.escenas.length ? `<button class="btn wine" data-rec="${g.id}">${ic("rec")} Grabar</button>` : ""}<button class="btn" data-edit="1">${ic("edit")} Editar</button><button class="btn sm ghost" data-copy-g="${g.id}" title="Copiar guion">${ic("copy")}</button><button class="btn sm ghost" data-dup="${g.id}" title="Duplicar">${ic("dup")}</button><button class="btn sm ghost" data-del="${g.id}" title="Eliminar">${ic("trash")}</button></div></div>
     ${stepper(g)}
     <div class="row" style="gap:10px"><label class="f" style="flex:1;min-width:150px">Fecha de publicación<input type="date" data-gf="fecha" data-id="${g.id}" value="${esc(g.fecha)}"></label><label class="f" style="width:120px">Hora<input type="time" data-gf="hora" data-id="${g.id}" value="${esc(g.hora)}"></label>
-      <label class="f" style="flex:1;min-width:150px">Formato<select data-gf="formato" data-id="${g.id}">${FORMATOS.map(f => `<option ${g.formato === f ? "selected" : ""}>${f}</option>`).join("")}</select></label></div>
+      <label class="f" style="flex:1;min-width:150px">Formato<select data-gf="formato" data-id="${g.id}">${FORMATOS.map(f => `<option ${g.formato === f ? "selected" : ""}>${f}</option>`).join("")}</select></label>
+      <label class="f" style="flex:1;min-width:150px">Grabación<select data-gf="voz" data-id="${g.id}">${VOCES.map(([v, n]) => `<option value="${v}" ${(g.voz || "") === v ? "selected" : ""}>${n}</option>`).join("")}</select></label></div>
+    ${esVoz(g) && !yaGrabado(g) ? `<p class="sm" style="background:#FFF6D9;border-left:4px solid #E0B43C;padding:6px 8px;border-radius:6px">🎙️ <b>Solo voz (${esc(g.voz)}).</b> Grábalo con la grabadora del celular y pásalo al PC; el editor lo anima. ${g.voz === "3D" ? "Solo dices tus frases: las del chip (en “Cómo”) las pone la IA. Deja 1 s de silencio donde entra el chip." : "Lee seguido y con energía: el editor quita las pausas y acelera un poco la voz."}</p>` : ""}
     ${g.gancho ? `<div class="hookbox"><span class="lab">★ Gancho</span><p>“${esc(g.gancho)}”</p>${g.ganchos.length ? `<div class="alts">${g.ganchos.filter(x => x.txt !== g.gancho).map(x => `<button class="alt" data-usehook="${esc(x.txt)}" data-id="${g.id}" title="Usar este gancho"><span class="chip">${esc(x.tipo)}</span>${esc(x.txt)}</button>`).join("")}</div><p class="sm" style="font:400 .78rem var(--body);opacity:.65;margin-top:6px">Toca un gancho alterno para usarlo. Graba 2 o 3 versiones del gancho.</p>` : ""}</div>` : ""}
     ${g.escenas.length ? `<div><div class="sec" style="margin-bottom:8px"><h3>Escenas</h3><span class="muted sm">${g.escenas.length} partes</span></div><div class="scenes">${g.escenas.map(s => `<div class="scene"><div class="t">${esc(s.t)}<small>${esc(s.nombre)}</small></div><div><p class="say">${esc(s.digo)}</p>${s.como || s.pantalla ? `<div class="how">${s.como ? `<span><b>Cómo:</b> ${esc(s.como)}</span>` : ""}${s.pantalla ? `<span><b>En pantalla:</b> ${esc(s.pantalla)}</span>` : ""}</div>` : ""}</div></div>`).join("")}</div></div>`
       : `<div class="empty">Este guion aún no tiene escenas. <button class="btn sm" data-edit="1">Escribirlas</button></div>`}
@@ -473,7 +491,7 @@ document.addEventListener("click", e => {
   if (!t) { if (REC && e.target.closest("#recStage") && !e.target.closest("input,label,button")) { const r = $("#recStage").getBoundingClientRect(); recGo(REC.i + (e.clientX < r.left + r.width / 3 ? -1 : 1)); } return; }
   const d = t.dataset;
   if (d.go != null) { if (d.go.startsWith("guiones")) UI.edit = false; closeModal(); go(d.go); return; }
-  if (d.vista) { UI.vista = d.vista; UI.estado = ""; const f = filtered()[0]; if (window.innerWidth > 900 && f) go("guiones/" + f.id); else if (route().a) go("guiones"); else refresh(); return; }
+  if (d.vista) { UI.vista = d.vista; UI.estado = ""; const f = filtered()[0]; if (window.innerWidth > 900 && f) go("guiones/" + f.id); else if (route().a || route().v !== "guiones") go("guiones"); else refresh(); return; }
   if (d.rec) { go("grabar/" + d.rec); return; }
   if (d.new) { const g = newGuion(); UI.edit = true; UI.estado = ""; UI.vista = "pend"; go("guiones/" + g.id); return; }
   if (d.edit != null) { UI.edit = d.edit === "1"; refresh(); return; }
@@ -510,7 +528,7 @@ document.addEventListener("click", e => {
 document.addEventListener("input", e => {
   const el = e.target, d = el.dataset; if (!d) return;
   if (el.tagName === "TEXTAREA") { el.style.height = "auto"; el.style.height = (el.scrollHeight + 4) + "px"; }
-  if (d.gf) { const g = G(d.id); g[d.gf] = el.value; save(); if (d.gf === "titulo") { const h = $(".gd-head h2"); if (h) h.textContent = el.value || "Nuevo guion"; } if (d.gf === "fecha" || d.gf === "formato" || d.gf === "pilar" || d.gf === "cat" || d.gf === "etapa") rerenderList(); return; }
+  if (d.gf) { const g = G(d.id); g[d.gf] = el.value; save(); if (d.gf === "titulo") { const h = $(".gd-head h2"); if (h) h.textContent = el.value || "Nuevo guion"; } if (d.gf === "voz") { if (!el.value) delete g.voz; save(); UI.vista = vistaDe(g); refresh(); return; } if (d.gf === "fecha" || d.gf === "formato" || d.gf === "pilar" || d.gf === "cat" || d.gf === "etapa") rerenderList(); return; }
   if (d.gs) { G(d.id).escenas[+d.i][d.gs] = el.value; save(); return; }
   if (d.gh) { G(d.id).ganchos[+d.i][d.gh] = el.value; save(); return; }
   if (d.gl) { G(d.id).links[d.gl] = el.value; save(); return; }

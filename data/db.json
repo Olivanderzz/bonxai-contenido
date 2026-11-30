@@ -1,6 +1,6 @@
 {
  "version": 3,
- "actualizado": "2026-11-29T23:00:00.000Z",
+ "actualizado": "2026-11-30T02:00:00.000Z",
  "inicioPlan": "",
  "guiones": [
   {
@@ -281,7 +281,8 @@
    },
    "metricas": {},
    "cat": "Resultado",
-   "etapa": "TOFU"
+   "etapa": "TOFU",
+   "jornada": 1
   },
   {
    "id": "g28",
@@ -494,67 +495,75 @@
    "etapa": "TOFU"
   },
   {
-   "id": "g31",
+   "id": "g31-voz",
    "n": 31,
-   "titulo": "Encontré 3 fugas de dinero en una importadora en una sola llamada",
+   "titulo": "Voz · 3 fugas de dinero en una importadora (3D)",
    "pilar": "IA para negocios",
    "angulo": "Resultado primero",
    "formato": "Hablando a cámara",
    "objetivo": "Leads de BONXAI: dueños de comercio que sienten que pierden plata y no saben dónde.",
-   "duracion": "40–50 s",
+   "duracion": "40–45 s",
    "gancho": "En una sola llamada encontramos tres fugas de dinero en un negocio que vende todos los días.",
-   "ganchos": [
-    {
-     "tipo": "Resultado primero",
-     "txt": "En una sola llamada encontramos tres fugas de dinero en un negocio que vende todos los días."
-    },
-    {
-     "tipo": "Pregunta",
-     "txt": "¿Tu caja cuadra todos los días? A esta importadora no, y así encontramos por qué."
-    },
-    {
-     "tipo": "Error común",
-     "txt": "El error que hace perder plata a muchos negocios que venden bien."
-    }
-   ],
+   "ganchos": [],
    "escenas": [
     {
      "t": "0–3 s",
-     "nombre": "Gancho",
+     "nombre": "Conflicto",
      "digo": "En una sola llamada encontramos tres fugas de dinero en un negocio que vende todos los días.",
-     "como": "Serio, directo.",
-     "pantalla": "Documento del diagnóstico desenfocado. Texto: “3 fugas de dinero 💸”."
+     "como": "Pausa de 1 s. Chip: «¿Tres? ¿En una sola llamada?»",
+     "pantalla": "Texto: 3 FUGAS DE DINERO 💸"
     },
     {
-     "t": "3–7 s",
+     "t": "3–6 s",
      "nombre": "Lo que te llevas",
      "digo": "Al final te regalo las tres preguntas que hago para encontrar fugas en cualquier negocio.",
-     "como": "Rápido.",
-     "pantalla": "Texto: “3 preguntas al final 🎁”."
+     "como": "",
+     "pantalla": "Texto: 3 preguntas al final 🎁"
     },
     {
-     "t": "7–19 s",
-     "nombre": "Problema",
-     "digo": "Es una importadora al por mayor. Vende bien, pero la caja no cuadra, los pedidos llegan por WhatsApp y la factura se hace a mano. Nadie veía cuánto se perdía, porque se pierde de a poquito.",
-     "como": "Pausado.",
-     "pantalla": "B-roll: bodega, cuaderno, WhatsApp (sin datos). Texto: “Se pierde de a poquito”."
+     "t": "6–14 s",
+     "nombre": "Contexto",
+     "digo": "Es una importadora al por mayor. Vende bien, pero la caja no cuadra, los pedidos llegan por WhatsApp y la factura se hace a mano.",
+     "como": "Pausa de 1 s. Chip: «¿Y nadie se daba cuenta?»",
+     "pantalla": "Capas: caja ✗ · WhatsApp · factura a mano."
     },
     {
-     "t": "19–46 s",
-     "nombre": "Solución + regalo",
-     "digo": "Grabé la llamada, la IA la transcribió y con Claude ordenamos todo: dónde se va la plata, cuánto al mes y qué se automatiza primero. Y lo primero no fue un chatbot: fue el cuadre de caja automático y las alertas. Comenta FUGAS y te mando las tres preguntas.",
-     "como": "Con seguridad.",
-     "pantalla": "Transcripción → resumen de Claude → las 3 fugas como tarjetas (sin cifras si no hay permiso). Cierre: FUGAS."
+     "t": "14–17 s",
+     "nombre": "Agitar",
+     "digo": "Nadie, porque se pierde de a poquito.",
+     "como": "",
+     "pantalla": "Texto: SE PIERDE DE A POQUITO"
+    },
+    {
+     "t": "17–27 s",
+     "nombre": "Mensaje",
+     "digo": "Grabé la llamada, la IA la transcribió y con Claude ordenamos todo: dónde se va la plata, cuánto al mes y qué se automatiza primero.",
+     "como": "Pausa de 1 s. Chip: «Y lo primero fue un chatbot, ¿cierto?»",
+     "pantalla": "Menú: llamada → transcripción → las 3 fugas."
+    },
+    {
+     "t": "27–31 s",
+     "nombre": "Giro",
+     "digo": "No. Lo primero fue el cuadre de caja automático y las alertas.",
+     "como": "Chip con cara de aburrido (guiño al 3D del 6 dic).",
+     "pantalla": "Texto: CUADRE AUTOMÁTICO + ALERTAS"
+    },
+    {
+     "t": "31–35 s",
+     "nombre": "Acción",
+     "digo": "Comenta FUGAS y te mando las tres preguntas.",
+     "como": "Chip: guiño.",
+     "pantalla": "Texto: COMENTA FUGAS"
     }
    ],
    "textoPantalla": "3 fugas de dinero 💸 · Caja que no cuadra · Pedidos por WhatsApp · Factura a mano · FUGAS",
-   "edicion": "Tarjetas grandes para cada fuga. Si hay permiso para las cifras, ponlas en las tarjetas; si no, solo el nombre de la fuga.",
+   "edicion": "Solo voz para 3D: dices solo tus frases. Deja 1 s de silencio donde entra el chip; sus líneas (en \"Cómo\") las pone la IA con su voz. Sin cifras del negocio (solo los nombres de las fugas). Permiso del familiar confirmado el 23 nov.",
    "stories": "Antes: “¿Tu caja cuadra todos los días? Sí / A veces / Ni idea”. Después: invita a pedir el diagnóstico por DM.",
    "descripcion": "Encontré 3 fugas de dinero en una importadora con inteligencia artificial, en una sola llamada 💸 Comenta FUGAS\n\nVendía bien, pero la caja no cuadraba, los pedidos llegaban por WhatsApp y la factura era a mano. Grabé la llamada, la IA la transcribió y con Claude encontramos dónde se iba la plata y qué automatizar primero.\n\nComenta FUGAS y te mando las 3 preguntas que hago para encontrar fugas de dinero en cualquier negocio.\n\n#negocios #automatizacion #emprendimiento #inteligenciaartificial",
    "estado": "listo",
    "fecha": "",
    "hora": "",
-   "notas": "Radar 23 nov: para el domingo 6 dic.\nEstructura: Gancho → Lo que te llevas → Problema → Solución + regalo (enfoque «IA que consigue cosas», 6 nov 2026).\nRegalo: comenta FUGAS → BONXAI lo entrega por DM después de que te sigan. El texto del regalo no va aquí (este repo es público): está en 02-Contenido/Instagram/Reels/guiones-app-nov-2026-v2-regalos.md del PC.\nPermiso por escrito del familiar: CONFIRMADO por Felipe el 23 nov 2026. Cifras solo las que estén en el banco de cifras; si falta una, [PLACEHOLDER].",
+   "notas": "Radar 30 nov: SOLO VOZ, 3D, para el miércoles 16 dic. Regalo FUGAS: el texto está en 02-Contenido/Instagram/Reels/guiones-app-nov-2026-v2-regalos.md del PC (no va aquí). Las líneas del chip son propuesta.",
    "links": {
     "ig": "",
     "tt": ""
@@ -562,7 +571,9 @@
    "metricas": {},
    "cat": "Resultado",
    "etapa": "TOFU",
-   "jornada": 6
+   "jornada": 4,
+   "reemplaza": "g31",
+   "voz": "3D"
   },
   {
    "id": "g32",
@@ -1135,48 +1146,49 @@
    "etapa": "MOFU"
   },
   {
-   "ganchos": [
-    {
-     "tipo": "Pregunta",
-     "txt": "¿Cuánta plata se te va en ventas por transferencia que nadie reporta? Haz esta cuenta."
-    },
-    {
-     "tipo": "Error común",
-     "txt": "El cliente pagó por transferencia, la venta no se anotó y nadie se dio cuenta."
-    },
-    {
-     "tipo": "Contraintuitivo",
-     "txt": "Muchos negocios no necesitan vender más. Necesitan dejar de perder lo que ya venden."
-    }
-   ],
+   "ganchos": [],
    "escenas": [
     {
      "t": "0–3 s",
-     "nombre": "Gancho",
+     "nombre": "Conflicto",
      "digo": "¿Cuánta plata se te va en ventas por transferencia que nadie reporta? Haz esta cuenta.",
-     "como": "A cámara, serio.",
-     "pantalla": "Texto: “Ventas que nadie reporta 💸”."
+     "como": "",
+     "pantalla": "Título: VENTAS QUE NADIE REPORTA · moneda que se escapa."
     },
     {
-     "t": "3–6 s",
-     "nombre": "Lo que te llevas",
-     "digo": "Te dejo la cuenta para que la hagas con tus números.",
-     "como": "Rápido.",
-     "pantalla": "Texto: “La cuenta al final 📌”."
+     "t": "3–9 s",
+     "nombre": "Contexto",
+     "digo": "Pasa así: el cliente paga por transferencia, la venta no queda anotada y en la noche la caja no cuadra. Y nadie sabe por qué.",
+     "como": "",
+     "pantalla": "Celular con \"pago recibido\" → cuaderno vacío → caja con signo de pregunta."
     },
     {
-     "t": "6–17 s",
-     "nombre": "Problema",
-     "digo": "En una tienda con dos vendedores pasaba esto: había ventas por transferencia que nadie reportaba y descuadres frecuentes. La plata no cuadraba y nadie sabía por qué.",
-     "como": "Pausado.",
-     "pantalla": "Celular con una transferencia (sin datos) → cuaderno. Texto: “Pagó, pero no quedó anotado”."
+     "t": "9–17 s",
+     "nombre": "La cuenta",
+     "digo": "La cuenta: ventas sin reportar a la semana, por lo que vale una venta promedio, por cuatro. Eso es lo que se te va al mes.",
+     "como": "Despacio: es lo que la gente guarda.",
+     "pantalla": "Fórmula grande 3 s: VENTAS SIN REPORTAR × VENTA PROMEDIO × 4 = LO QUE SE TE VA AL MES."
     },
     {
-     "t": "17–43 s",
-     "nombre": "Solución + regalo",
-     "digo": "La cuenta: ventas sin reportar a la semana, por lo que vale una venta promedio, por cuatro. Eso se te va al mes. En esa tienda, hoy el sistema detecta unas tres fallas de dinero por semana que antes nadie veía. Con que una sola sea una venta que antes se perdía, el sistema empieza a pagarse solo. Lo que lo arregla es que cada venta quede registrada en el momento, se pague como se pague. Comenta DIAGNÓSTICO y hacemos la cuenta con tu negocio.",
-     "como": "Escribe la fórmula en una hoja o en pantalla mientras hablas.",
-     "pantalla": "Fórmula grande: “Ventas sin reportar por semana × venta promedio × 4 = lo que se te va al mes”. Luego: alerta de descuadre del sistema de la tienda. Cierre: DIAGNÓSTICO."
+     "t": "17–27 s",
+     "nombre": "Prueba",
+     "digo": "En una tienda con dos vendedores, hoy el sistema detecta unas tres fallas de dinero por semana que antes nadie veía. Con que una sola sea una venta que se perdía, el sistema empieza a pagarse solo.",
+     "como": "",
+     "pantalla": "Alerta \"falla de dinero\" ×3 en una semana."
+    },
+    {
+     "t": "27–32 s",
+     "nombre": "Mensaje",
+     "digo": "Lo que lo arregla es que cada venta quede registrada en el momento, se pague como se pague.",
+     "como": "",
+     "pantalla": "Cada pago entra solo a la lista con un ✓."
+    },
+    {
+     "t": "32–35 s",
+     "nombre": "Acción",
+     "digo": "Guárdalo y haz la cuenta con tus números.",
+     "como": "",
+     "pantalla": "Texto: GUÁRDALO 📌"
     }
    ],
    "links": {
@@ -1189,20 +1201,23 @@
    "fecha": "",
    "hora": "",
    "textoPantalla": "Ventas que nadie reporta 💸 · Ventas sin reportar × venta promedio × 4 · ~3 fallas de dinero por semana · DIAGNÓSTICO",
-   "edicion": "La fórmula tiene que quedarse en pantalla 3 segundos o más (es lo que se guarda). Sin ejemplo en pesos: no hay cifra real para eso; si quieres uno, que lo diga Felipe con un dato verdadero. También sirve como carrusel.",
+   "edicion": "Solo voz para 8 bits: lee seguido y con energía; deja 1 s entre partes (el editor quita las pausas y acelera la voz x1.2). Ojo: el banco dice \"fallas de dinero\", no que todas sean transferencias. Sin montos en pesos. Cierre TOFU (guardar): esa semana ya tiene el BOFU del 20 dic.",
    "stories": "Semana 3: caja de preguntas “¿Qué tarea te quita más tiempo?” o encuesta “¿Tu caja cuadra todos los días?”.",
    "descripcion": "Cuánta plata pierde tu negocio por ventas por transferencia que nadie reporta 💸 Haz esta cuenta\n\nVentas sin reportar a la semana × lo que vale una venta promedio × 4 = lo que se te va al mes.\n\nEn una tienda con 2 vendedores, el sistema hoy detecta unas 3 fallas de dinero por semana que antes nadie veía. Con que una sola sea una venta que antes se perdía, el sistema empieza a pagarse solo.\n\nComenta DIAGNÓSTICO y hacemos la cuenta con tu negocio.\n\n#negocios #pymes #ventas #automatizacion",
-   "notas": "Estructura: Gancho → Lo que te llevas → Problema → Solución + regalo. Rueda de autoridad, mes 3 · valor. Tema del banco de 03_Estrategia_de_contenido.md. Hechos del banco de cifras: la tienda tenía ventas por transferencia que no se reportaban y descuadres; hoy detecta unas 3 fallas de dinero por semana; argumento de retorno (“con que una sola falla detectada sea una venta que antes se perdía, el sistema empieza a pagarse solo”). Cifras: solo las del banco de cifras (02_Banco_de_cifras.md).\nOjo: no decir que las 3 fallas por semana son todas transferencias; el banco dice “fallas de dinero”. No inventar montos en pesos.",
+   "notas": "Radar 30 nov: SOLO VOZ, 8 bits, para el lunes 14 dic. Cierre cambiado de DIAGNÓSTICO a \"guárdalo\" (TOFU).",
    "objetivo": "Valor (rueda, mes 3, semana 3): que el dueño haga la cuenta con sus números y vea el costo de no tener control.",
-   "duracion": "35–45 s",
-   "id": "g48",
+   "duracion": "30–35 s",
+   "id": "g48-voz",
    "n": 48,
-   "titulo": "Cuánta plata pierdes por ventas por transferencia que nadie reporta",
+   "titulo": "Voz · ¿Cuánta plata se te va en transferencias que nadie reporta?",
    "pilar": "IA para negocios",
    "angulo": "Rueda · Valor",
    "gancho": "¿Cuánta plata se te va en ventas por transferencia que nadie reporta? Haz esta cuenta.",
    "cat": "Problema",
-   "etapa": "TOFU"
+   "etapa": "TOFU",
+   "reemplaza": "g48",
+   "voz": "8 bits",
+   "jornada": 3
   },
   {
    "ganchos": [
@@ -1272,8 +1287,7 @@
    "angulo": "Rueda · Emoción",
    "gancho": "Visité más de mil tiendas en Barcelona y Lyon. Esto es lo que aprendí de sus dueños.",
    "cat": "Carencia",
-   "etapa": "TOFU",
-   "jornada": 4
+   "etapa": "TOFU"
   },
   {
    "ganchos": [
@@ -1522,58 +1536,42 @@
    "etapa": "TOFU"
   },
   {
-   "ganchos": [
-    {
-     "tipo": "Lista (A)",
-     "txt": "3 cosas que puedes automatizar en tu negocio esta semana. Yo ya las uso."
-    },
-    {
-     "tipo": "Curiosidad (B)",
-     "txt": "3 cosas que automaticé en mis negocios y puedes copiar."
-    }
-   ],
+   "ganchos": [],
    "escenas": [
     {
-     "t": "0–2 s",
-     "nombre": "Gancho",
-     "digo": "3 cosas que puedes automatizar en tu negocio esta semana. Yo ya las uso.",
-     "como": "Texto grande, 5-8 palabras: “3 cosas que puedes automatizar”.",
-     "pantalla": "Toma en movimiento (caminando o abriendo el portátil)."
-    },
-    {
-     "t": "2–5 s",
-     "nombre": "Dolor (1 frase)",
-     "digo": "Si todo pasa por ti, empieza por estas.",
-     "como": "Máximo 3 líneas por pantalla.",
-     "pantalla": "Toma tuya trabajando."
-    },
-    {
-     "t": "5–12 s",
-     "nombre": "Punto 1",
-     "digo": "1. Reporte de ventas en vivo → una tienda dejó de pasar 3 h a la semana a Excel.",
+     "t": "0–3 s",
+     "nombre": "Conflicto",
+     "digo": "Si todo en tu negocio pasa por ti, automatiza estas 3 cosas esta semana. Yo ya las uso.",
      "como": "",
-     "pantalla": "Pantalla del reporte de la tienda."
+     "pantalla": "Título: 3 COSAS · contador 0/3."
     },
     {
-     "t": "12–19 s",
-     "nombre": "Punto 2",
-     "digo": "2. Avisos automáticos al equipo → pasé de ir todos los días a ir 2 veces por semana.",
+     "t": "3–9 s",
+     "nombre": "Uno",
+     "digo": "Uno: reporte de ventas en vivo. Una tienda dejó de pasar 3 horas a la semana a Excel.",
      "como": "",
-     "pantalla": "Aviso de limpieza llegando al celular (datos ocultos)."
+     "pantalla": "1/3 · gráfica que sube sola."
     },
     {
-     "t": "19–25 s",
-     "nombre": "Punto 3",
-     "digo": "3. Respuesta automática a clientes → el que escribe de noche no espera.",
+     "t": "9–17 s",
+     "nombre": "Dos",
+     "digo": "Dos: avisos automáticos al equipo. Yo pasé de ir todos los días a mis apartamentos a ir 2 veces por semana.",
      "como": "",
-     "pantalla": "DM saliendo solo."
+     "pantalla": "2/3 · campanita que avisa."
     },
     {
-     "t": "Últimos 3 s",
+     "t": "17–23 s",
+     "nombre": "Tres",
+     "digo": "Tres: respuesta automática a clientes. El que escribe de noche no se queda esperando.",
+     "como": "",
+     "pantalla": "3/3 · luna + mensaje que sale solo."
+    },
+    {
+     "t": "23–26 s",
      "nombre": "Acción",
-     "digo": "Guárdalo y comenta SISTEMAS si quieres saber por cuál empezar.",
+     "digo": "Guárdalo y mándaselo a tu socio.",
      "como": "",
-     "pantalla": "Texto: “Guárdalo 📌 · Comenta SISTEMAS”."
+     "pantalla": "Texto: GUÁRDALO 📌"
     }
    ],
    "links": {
@@ -1582,25 +1580,27 @@
    },
    "metricas": {},
    "estado": "listo",
-   "formato": "B-roll con texto",
+   "formato": "Hablando a cámara",
    "fecha": "",
    "hora": "",
    "textoPantalla": "3 cosas que puedes automatizar · 1 Ventas en vivo 2 Avisos al equipo 3 Respuesta a clientes · Guárdalo · SISTEMAS",
-   "edicion": "B-roll: no se habla (o voz en off opcional). Primer cuadro en movimiento, gancho de 5-8 palabras, máximo 3 líneas por pantalla. Cada toma se usa en un solo reel publicado: no repetir tomas ya publicadas.",
+   "edicion": "Solo voz para 8 bits: lee seguido y con energía; deja 1 s entre partes (el editor quita las pausas y acelera la voz x1.2). Cifras del banco: tienda 3 h a la semana; de ir todos los días a 2 veces por semana. Sin SISTEMAS (no hay entregable todavía).",
    "stories": "",
    "descripcion": "3 cosas que puedes automatizar en tu negocio esta semana con inteligencia artificial (yo ya las uso) 📌\n\n1. Reporte de ventas en vivo: una tienda dejó de pasar 3 horas a la semana a Excel.\n2. Avisos automáticos al equipo: pasé de ir todos los días a mis apartamentos a ir 2 veces por semana.\n3. Respuesta automática a clientes: el que escribe de noche no espera.\n\nGuárdalo y comenta SISTEMAS si quieres saber por cuál empezar.\n\n#automatizacion #negocios #pymes",
-   "notas": "Fuente: MÁSTER del 16 nov 2026 (00-Estrategia/marca-personal/06_MASTER_16nov.md), guion 8 (lista), pasado a su versión corta (sección 7: gancho → dolor en 1 frase → cada punto con su mini-resultado → acción). Reemplaza al guion 41 (mismas 3 automatizaciones).\n[PENDIENTE: configurar SISTEMAS: qué recibe concretamente quien comenta (el máster pide palabra clave solo si se entrega algo). Si no hay entregable, el cierre pasa a “mándaselo a…”.]\nRadar del 18 nov 2026 (01-Calendario/radar-semanal/2026-11-16.md). Fecha propuesta: B-roll de la tanda siguiente (desde el 12 dic).",
+   "notas": "Radar 30 nov: SOLO VOZ, 8 bits, para la semana del 21 dic (cuenta como el hablado del día). Antes era B-roll; el gancho ahora abre con el conflicto (\"si todo pasa por ti\").",
    "objetivo": "Lista para guardar en formato B-roll (semana 2 del plan). El valor va en pantalla, no solo en el caption.",
    "duracion": "25–30 s",
    "pilar": "IA para negocios",
    "angulo": "Rueda · Valor",
-   "id": "m8",
-   "titulo": "Máster 8 · 3 cosas que puedes automatizar esta semana",
-   "gancho": "3 cosas que puedes automatizar en tu negocio esta semana. Yo ya las uso.",
-   "reemplaza": "g41",
+   "id": "m8-voz",
+   "titulo": "Voz · 3 cosas que puedes automatizar esta semana (8 bits)",
+   "gancho": "Si todo en tu negocio pasa por ti, automatiza estas 3 cosas esta semana. Yo ya las uso.",
+   "reemplaza": "m8",
    "n": 41,
    "cat": "Pregunta",
-   "etapa": "TOFU"
+   "etapa": "TOFU",
+   "voz": "8 bits",
+   "jornada": 5
   },
   {
    "ganchos": [
@@ -1681,7 +1681,7 @@
    "gancho": "Si le metes IA a tu negocio desordenado, lo vas a empeorar.",
    "cat": "Creencia",
    "etapa": "TOFU",
-   "jornada": 9
+   "jornada": 4
   },
   {
    "ganchos": [
@@ -1769,7 +1769,7 @@
    "gancho": "Si tienes vendedores, esta escena te la sabes.",
    "cat": "Carencia",
    "etapa": "TOFU",
-   "jornada": 1
+   "jornada": 10
   },
   {
    "ganchos": [
@@ -1857,7 +1857,7 @@
    "gancho": "Tu equipo no lee tablas. Por eso le pedí a Claude un CRM que parece un videojuego.",
    "cat": "Resultado",
    "etapa": "TOFU",
-   "jornada": 10
+   "jornada": 3
   },
   {
    "ganchos": [
@@ -2374,91 +2374,78 @@
    "cat": "Problema",
    "etapa": "TOFU",
    "reemplaza": "t-whatsapp-11pm",
-   "jornada": 13
+   "jornada": 8
   },
   {
-   "id": "t-control-crecio-v2",
+   "id": "t-control-crecio-v2-voz",
    "n": 68,
-   "titulo": "Tu negocio creció, pero tu control no creció con él",
+   "titulo": "Voz · Tu negocio creció, pero tu control no creció con él",
    "pilar": "IA para negocios",
    "angulo": "",
    "formato": "Hablando a cámara",
    "objetivo": "Problema (lunes). Caso propio de El Eje Homes, no la tienda (la tienda ya sale en el carrusel del 17 y el animado del 23).",
    "duracion": "35–40 s",
    "gancho": "Tu negocio creció, pero tu control no creció con él.",
-   "ganchos": [
-    {
-     "tipo": "Situación tuya (A)",
-     "txt": "Tu negocio creció, pero tu control no creció con él."
-    },
-    {
-     "tipo": "Situación tuya (B)",
-     "txt": "Si ya tienes empleados y la cuenta del día la sigues haciendo tú, esto te va a sonar."
-    },
-    {
-     "tipo": "Pérdida (C)",
-     "txt": "Cuando tu negocio crece, lo primero que se pierde no es plata: es el control."
-    }
-   ],
+   "ganchos": [],
    "escenas": [
     {
      "t": "0–2 s",
-     "nombre": "Gancho",
+     "nombre": "Conflicto",
      "digo": "Tu negocio creció, pero tu control no creció con él.",
-     "como": "Arrancas hablando en el primer cuadro, de pie, mirando al lente.",
-     "pantalla": "Texto: Tu negocio creció. Tu control no."
+     "como": "Arranca hablando, sin \"bueno\".",
+     "pantalla": "Título: TU CONTROL · barra de \"control\" que se vacía mientras el negocio crece."
     },
     {
      "t": "2–7 s",
-     "nombre": "Dolor",
+     "nombre": "Contexto",
      "digo": "Al principio lo hacías todo tú y sabías cuánto entraba. Ahora tienes gente, turnos, transferencias… y la cuenta la terminas haciendo tú en la noche.",
-     "como": "Plano medio, gesto de contar con los dedos.",
-     "pantalla": "Cuaderno / chats / calculadora (B-roll corto)"
+     "como": "",
+     "pantalla": "Personaje con una montaña de papeles; sale la luna."
     },
     {
      "t": "7–12 s",
      "nombre": "Agitar",
      "digo": "Y lo que no ves es lo que más cuesta: lo que nadie reportó, lo que se acabó y nadie te avisó.",
-     "como": "Acercamiento a la cara.",
-     "pantalla": "Texto: lo que no ves es lo que más cuesta"
+     "como": "",
+     "pantalla": "Monedas que se escapan por un hueco."
     },
     {
      "t": "12–17 s",
      "nombre": "El después",
      "digo": "Imagínate abrir el celular y saber cómo va el día sin preguntarle a nadie.",
-     "como": "Tú tranquilo con el celular.",
-     "pantalla": "Celular con un tablero (datos ocultos)"
+     "como": "",
+     "pantalla": "Celular con un tablero que se llena."
     },
     {
      "t": "17–30 s",
-     "nombre": "Puente con prueba",
+     "nombre": "Prueba",
      "digo": "A mí me pasó con mis alojamientos. Iba todos los días y coordinaba la limpieza por mensajes. Hoy son 7, la limpieza se reporta sola y voy 2 veces por semana.",
-     "como": "Corte a pantalla real: aviso de limpieza llegando + CRM (datos ocultos).",
-     "pantalla": "Texto: de ir todos los días → 2 veces por semana"
+     "como": "",
+     "pantalla": "Recortes de 7 casitas; calendario: TODOS LOS DÍAS → 2 VECES POR SEMANA."
     },
     {
-     "t": "30–36 s",
+     "t": "30–35 s",
      "nombre": "Giro",
-     "digo": "Y no fue contratando más gente. Primero ordené cómo se trabaja; después lo automaticé.",
-     "como": "Mirada al lente, pausa corta.",
-     "pantalla": "Texto: primero ordenar, después automatizar"
+     "digo": "Y no fue contratando más gente: ahora el sistema me avisa lo que antes tenía que ir a revisar yo.",
+     "como": "",
+     "pantalla": "Aviso que llega solo con un bip."
     },
     {
-     "t": "36–40 s",
+     "t": "35–38 s",
      "nombre": "Acción",
      "digo": "Sígueme si tu negocio creció y todavía todo pasa por ti.",
-     "como": "Mismo plano del gancho (para que el video vuelva a empezar).",
-     "pantalla": "Texto: Sígueme"
+     "como": "",
+     "pantalla": "Botón SEGUIR que se presiona."
     }
    ],
    "textoPantalla": "Tu negocio creció. Tu control no · lo que no ves es lo que más cuesta · de ir todos los días → 2 veces por semana · primero ordenar, después automatizar · Sígueme",
-   "edicion": "Cambio de plano cada 3-5 s. Subtítulos grandes. En el puente, la pantalla real del aviso de limpieza y el CRM con datos ocultos (nunca códigos, direcciones ni datos de huéspedes).",
+   "edicion": "Solo voz para 8 bits: lee seguido y con energía; deja 1 s entre partes (el editor quita las pausas y acelera la voz x1.2). Cifras del banco: 7 alojamientos, de ir todos los días a 2 veces por semana, limpieza que se reporta sola. El giro cambió frente a la versión a cámara: \"primero ordené, después automaticé\" se parecía mucho al 3D del 6 dic.",
    "stories": "",
    "descripcion": "",
    "estado": "listo",
    "fecha": "",
    "hora": "",
-   "notas": "Radar 23 nov: para el lunes 7 dic.\nRadar del 18 nov 2026 (01-Calendario/radar-semanal/2026-11-16.md). Cifras del banco: 7 alojamientos, de ir todos los días a 2 veces por semana, limpieza que se reporta sola. Fecha propuesta: lunes 30 nov.",
+   "notas": "Radar 30 nov: SOLO VOZ, 8 bits, para el lunes 7 dic. Grabar ya en el celular y pasarlo al PC para editar en el estilo 8 bits.",
    "links": {
     "ig": "",
     "tt": ""
@@ -2466,8 +2453,9 @@
    "metricas": {},
    "cat": "Problema",
    "etapa": "TOFU",
-   "reemplaza": "t-control-crecio",
-   "jornada": 7
+   "reemplaza": "t-control-crecio-v2",
+   "jornada": 1,
+   "voz": "8 bits"
   },
   {
    "id": "t-ia-grandes",
@@ -2619,7 +2607,7 @@
    "cat": "Creencia",
    "etapa": "TOFU",
    "reemplaza": "t-negocio-al-lado",
-   "jornada": 14
+   "jornada": 6
   },
   {
    "id": "t-vacaciones-v2",
@@ -2701,7 +2689,7 @@
    "cat": "Carencia",
    "etapa": "TOFU",
    "reemplaza": "t-vacaciones",
-   "jornada": 2
+   "jornada": 9
   },
   {
    "id": "t-pov-todo",
@@ -2760,77 +2748,68 @@
    "etapa": "TOFU"
   },
   {
-   "id": "t-cuanto-cuesta-v2",
+   "id": "t-cuanto-cuesta-v2-voz",
    "n": 76,
-   "titulo": "¿Cuánto cuesta automatizar un negocio? El número real",
+   "titulo": "Voz · ¿Cuánto cuesta automatizar un negocio? El número real (3D)",
    "pilar": "IA para negocios",
    "angulo": "",
    "formato": "Hablando a cámara",
    "objetivo": "Pregunta (viernes). Responde con las cifras del banco: precio, retorno y para quién sí.",
-   "duracion": "30–35 s",
+   "duracion": "35–40 s",
    "gancho": "¿Cuánto cuesta automatizar un negocio? Te digo el número real.",
-   "ganchos": [
-    {
-     "tipo": "Pregunta (A)",
-     "txt": "¿Cuánto cuesta automatizar un negocio? Te digo el número real."
-    },
-    {
-     "tipo": "Pregunta que te hacen (B)",
-     "txt": "Siempre me preguntan cuánto cuesta. Todos te dicen “depende”. Yo no."
-    }
-   ],
+   "ganchos": [],
    "escenas": [
     {
-     "t": "0–2 s",
-     "nombre": "Gancho",
+     "t": "0–3 s",
+     "nombre": "Conflicto",
      "digo": "¿Cuánto cuesta automatizar un negocio? Te digo el número real.",
-     "como": "Mirando al lente, arranca directo.",
-     "pantalla": "Texto: ¿Cuánto cuesta automatizar tu negocio?"
+     "como": "Pausa de 1 s. Chip: «¿Vas a decir \"depende\", como todos?»",
+     "pantalla": "Plano de los dos."
     },
     {
-     "t": "2–6 s",
-     "nombre": "Dolor",
-     "digo": "Todo el mundo te responde “depende” y te quedas igual.",
-     "como": "Gesto de encogerse de hombros.",
-     "pantalla": "Texto: “depende” 🙄"
+     "t": "3–7 s",
+     "nombre": "Contexto",
+     "digo": "No. Todo el mundo te responde \"depende\" y te quedas igual.",
+     "como": "",
+     "pantalla": "Capa de texto: DEPENDE tachado."
     },
     {
-     "t": "6–13 s",
+     "t": "7–13 s",
      "nombre": "El número",
      "digo": "En los negocios donde he montado sistemas, una implementación va entre 1,5 y 3 millones de pesos.",
-     "como": "Plano fijo, serio.",
-     "pantalla": "Texto grande: 1,5 – 3 millones"
+     "como": "Pausa de 1 s. Chip: «¿Y eso cuándo se paga?»",
+     "pantalla": "Tarjeta: 1,5 – 3 MILLONES."
     },
     {
-     "t": "13–24 s",
+     "t": "13–23 s",
      "nombre": "Cuándo se paga",
-     "digo": "¿Y cuándo se paga sola? En una tienda con 2 vendedores el sistema detecta unas 12 fallas de dinero al mes. Con que una sola sea una venta que antes se perdía, ya empieza a pagarse.",
-     "como": "Corte a pantalla del reporte de la tienda (datos ocultos).",
-     "pantalla": "Texto: ≈12 fallas de dinero al mes"
+     "digo": "En una tienda con 2 vendedores, el sistema detecta unas 12 fallas de dinero al mes. Con que una sola sea una venta que antes se perdía, ya empieza a pagarse.",
+     "como": "Pausa de 1 s. Chip: «¿Y le sirve a cualquier negocio?»",
+     "pantalla": "Capa: ≈12 fallas de dinero al mes."
     },
     {
-     "t": "24–31 s",
+     "t": "23–31 s",
      "nombre": "Para quién sí",
      "digo": "Tiene sentido si tu negocio factura 30 millones al mes o más: la inversión equivale a 2 o 3 días de ventas. Si vendes tú solo, todavía no.",
-     "como": "Acercamiento.",
-     "pantalla": "Texto: 30 M al mes o más = 2-3 días de ventas"
+     "como": "",
+     "pantalla": "Menú: 30 M al mes o más = 2-3 días de ventas."
     },
     {
-     "t": "31–35 s",
+     "t": "31–34 s",
      "nombre": "Acción",
      "digo": "Guárdalo para cuando lo vayas a hacer.",
-     "como": "Mismo plano del gancho.",
-     "pantalla": "Texto: Guárdalo"
+     "como": "Chip: «Guardado.» + guiño.",
+     "pantalla": "Texto: GUÁRDALO."
     }
    ],
    "textoPantalla": "¿Cuánto cuesta automatizar tu negocio? · 1,5 – 3 millones · ≈12 fallas de dinero al mes · 30 M al mes o más = 2-3 días de ventas · Guárdalo",
-   "edicion": "El número tiene que verse grande y quedarse 2 s en pantalla.",
+   "edicion": "Solo voz para 3D: dices solo tus frases. Deja 1 s de silencio donde entra el chip; sus líneas (en \"Cómo\") las pone la IA con su voz. Cifras del banco (Felipe confirmó el 18 nov que se muestran): implementación 1,5-3 M COP; cliente ideal 30 M COP/mes o más (2-3 días de ventas); tienda ≈12 fallas de dinero al mes.",
    "stories": "",
    "descripcion": "",
    "estado": "listo",
    "fecha": "",
    "hora": "",
-   "notas": "Radar 23 nov: para el viernes 4 dic.\nRadar del 18 nov 2026 (01-Calendario/radar-semanal/2026-11-16.md). Felipe confirmó el 18 nov: se muestran los valores reales. Cifras del banco: implementación 1,5-3 M COP; cliente ideal 30 M COP/mes o más (2-3 días de ventas); tienda ≈12 fallas de dinero al mes. Fecha propuesta: viernes 4 dic.",
+   "notas": "Radar 30 nov: SOLO VOZ, 3D, para el viernes 11 dic. Las líneas del chip son propuesta: Felipe las aprueba en el editor (/reel-3d).",
    "links": {
     "ig": "",
     "tt": ""
@@ -2838,8 +2817,9 @@
    "metricas": {},
    "cat": "Pregunta",
    "etapa": "TOFU",
-   "reemplaza": "t-cuanto-cuesta",
-   "jornada": 5
+   "reemplaza": "t-cuanto-cuesta-v2",
+   "jornada": 2,
+   "voz": "3D"
   },
   {
    "id": "t-por-donde",
@@ -2926,7 +2906,7 @@
    "etapa": "TOFU"
   },
   {
-   "id": "t-chatgpt-negocios",
+   "id": "t-chatgpt-negocios-v2",
    "n": 80,
    "pilar": "IA para negocios",
    "angulo": "",
@@ -2974,9 +2954,9 @@
     {
      "t": "8–18 s",
      "nombre": "Qué salió",
-     "digo": "El 10 de noviembre OpenAI abrió Business Hub: un panel donde un negocio reclama su perfil en ChatGPT, actualiza su información, conecta su catálogo con precios y ve cuántas veces lo mencionan.",
-     "como": "Corte a pantalla del anuncio oficial (o de Business Hub si ya entraste).",
-     "pantalla": "Texto: Business Hub · reclamar perfil · catálogo · menciones"
+     "digo": "OpenAI abrió Business Hub: un panel donde un negocio reclama su perfil en ChatGPT y actualiza su información. Si vendes en línea, ya puedes hacerlo desde Colombia. Si tienes un local, todavía no.",
+     "como": "Corte a pantalla del anuncio oficial.",
+     "pantalla": "Texto: Business Hub · tiendas en línea: sí · locales: todavía no"
     },
     {
      "t": "18–26 s",
@@ -3000,11 +2980,12 @@
      "pantalla": "Texto: Comenta PERFIL"
     }
    ],
-   "textoPantalla": "¿Tu negocio aparece en ChatGPT? · Business Hub (10 nov) · como Google Maps, pero en ChatGPT · Comenta PERFIL",
+   "textoPantalla": "¿Tu negocio aparece en ChatGPT? · Business Hub · tiendas en línea: sí · locales: todavía no · Comenta PERFIL",
    "edicion": "Mostrar la fuente en pantalla unos segundos (anuncio de OpenAI). Sin jerga.",
    "descripcion": "",
-   "notas": "Radar 23 nov: para el viernes 27 nov.\nRadar del 18 nov 2026 (01-Calendario/radar-semanal/2026-11-16.md). FUENTE (confianza alta): OpenAI, 'Introducing businesses in ChatGPT' https://openai.com/index/introducing-businesses-chatgpt/ y https://openai.com/business/businesses-in-chatgpt (Business Hub en beta, 10 nov 2026). Disponible para negocios elegibles en países donde opera ChatGPT: confirmar al grabar que deja reclamar un negocio de Colombia. Palabra clave PERFIL + regalo (pasos para reclamar y revisar el perfil) = PROPUESTA. Fecha propuesta: viernes 27 nov.",
-   "jornada": 3
+   "notas": "Radar 30 nov: para el viernes 18 dic (con Juli, lleva pantalla).\nCORREGIDO el 29 nov: fuera de EE. UU. solo pueden reclamar su perfil las tiendas en línea y los servicios digitales (desde el 19 nov); los locales físicos solo fichas de EE. UU.; hace falta sitio web; reclamar no garantiza más recomendaciones. Fuentes: https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt · https://openai.com/index/introducing-businesses-chatgpt/\nPalabra clave PERFIL + regalo (pasos para reclamar y revisar el perfil) = PROPUESTA.",
+   "reemplaza": "t-chatgpt-negocios",
+   "jornada": 2
   },
   {
    "pilar": "IA para negocios",
@@ -3179,8 +3160,7 @@
    "formato": "Hablando a cámara",
    "cat": "Tendencia",
    "gancho": "Si todavía pasas las ventas del cuaderno a Excel, mira lo que acaba de sacar Claude.",
-   "notas": "Radar 23 nov: para el miércoles 9 dic.\nRadar del 23 nov 2026 (01-Calendario/radar-semanal/2026-11-23.md). FUENTE (confianza alta, oficial): https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors (Claude Sheets, beta en planes pagos). Antes de grabar: confirmar que aparece en tu cuenta y hacer la demo de verdad; si no hace lo del guion, se ajusta lo que se dice a lo que sí hizo. “3 horas a la semana” sale del banco de cifras (tienda de souvenirs). Sin palabra clave (TOFU: mándaselo).",
-   "jornada": 8
+   "notas": "Radar 23 nov: para el miércoles 9 dic.\nRadar del 23 nov 2026 (01-Calendario/radar-semanal/2026-11-23.md). FUENTE (confianza alta, oficial): https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors (Claude Sheets, beta en planes pagos). Antes de grabar: confirmar que aparece en tu cuenta y hacer la demo de verdad; si no hace lo del guion, se ajusta lo que se dice a lo que sí hizo. “3 horas a la semana” sale del banco de cifras (tienda de souvenirs). Sin palabra clave (TOFU: mándaselo)."
   },
   {
    "pilar": "IA para negocios",
@@ -3247,7 +3227,7 @@
    "cat": "Tendencia",
    "gancho": "Deja de escribirle a ChatGPT. Háblale.",
    "notas": "Radar 23 nov: para el sábado 19 dic.\nRadar 23 nov: para el sábado 19 dic (B-roll · tendencia) o antes si hay hueco. Gancho nuevo #20 para la lista de Juliana. FUENTE (confianza alta, oficial): notas de versión de ChatGPT, 18 nov 2026, https://help.openai.com/en/articles/6825453-chatgpt-release-notes (Live Dictation en todos los planes, iOS, Android, web y escritorio; sin el límite de 10 minutos).",
-   "jornada": 12
+   "jornada": 5
   },
   {
    "id": "t-claude-reuniones-v2",
@@ -3314,8 +3294,88 @@
    "edicion": "Gancho en el primer cuadro, máximo 3 líneas por pantalla. Tomas nuevas. Audio: uno en tendencia dentro de Instagram.",
    "descripcion": "",
    "notas": "Radar 23 nov: para el sábado 12 dic.\nRadar 23 nov: para el sábado 12 dic (B-roll · tendencia). Actualiza el guion del 18 nov. FUENTE (confianza alta, oficial): https://claude.com/resources/articles/claude-meetings y https://support.claude.com/en/articles/18325154-use-claude-meetings (beta en Team y Enterprise; por ahora solo Google Meet; notas y transcripciones gratis durante la beta). Lo de grabar mis llamadas es real (Granola, desde el 12 nov). Gancho #18 de la lista de Juliana.",
-   "reemplaza": "t-claude-reuniones",
-   "jornada": 11
+   "reemplaza": "t-claude-reuniones"
+  },
+  {
+   "id": "t-claude-apps-escritorio",
+   "n": 87,
+   "titulo": "B-roll · Claude ya instala tus apps en el computador",
+   "pilar": "Herramientas IA",
+   "angulo": "",
+   "formato": "B-roll con texto",
+   "objetivo": "Tendencia (sábado): novedad oficial del 24 nov, en todos los planes. Se guarda.",
+   "duracion": "15–25 s",
+   "gancho": "Mi app hecha con Claude ya tiene ícono 🖥️",
+   "ganchos": [
+    {
+     "tipo": "Resultado primero",
+     "txt": "Mi app hecha con Claude ya tiene ícono 🖥️"
+    },
+    {
+     "tipo": "Curiosidad",
+     "txt": "Claude ya instala tus apps en el computador"
+    }
+   ],
+   "escenas": [
+    {
+     "t": "0–3 s",
+     "nombre": "Resultado",
+     "digo": "Mi app hecha con Claude ya tiene ícono 🖥️",
+     "como": "Sin voz (o voz en off opcional).",
+     "pantalla": "Doble clic al ícono en la barra de tareas y la app se abre."
+    },
+    {
+     "t": "3–6 s",
+     "nombre": "Contexto",
+     "digo": "Antes vivía en una pestaña del navegador.",
+     "como": "",
+     "pantalla": "La misma app perdida entre pestañas."
+    },
+    {
+     "t": "6–12 s",
+     "nombre": "Cómo",
+     "digo": "Clic derecho → \"Instalar como app\" → confirmar.",
+     "como": "Pantalla real de Claude para Windows.",
+     "pantalla": "Grabación de pantalla del menú."
+    },
+    {
+     "t": "12–16 s",
+     "nombre": "Mensaje",
+     "digo": "Tiene su propia ventana, como cualquier programa.",
+     "como": "",
+     "pantalla": "La app abierta en su ventana."
+    },
+    {
+     "t": "16–19 s",
+     "nombre": "Dato",
+     "digo": "Mac y Windows · todos los planes, también el gratis (beta).",
+     "como": "",
+     "pantalla": "Texto chico abajo."
+    },
+    {
+     "t": "19–22 s",
+     "nombre": "Acción",
+     "digo": "Guárdalo para cuando hagas la tuya.",
+     "como": "",
+     "pantalla": "Texto: GUÁRDALO 📌"
+    }
+   ],
+   "textoPantalla": "Mi app hecha con Claude ya tiene ícono 🖥️ · Clic derecho → Instalar como app · Mac y Windows · todos los planes (beta) · Guárdalo",
+   "edicion": "B-roll: primer cuadro en movimiento (el doble clic), máx. 3 líneas por pantalla. ANTES de grabar: confirmar qué app de Felipe es un artifact de Claude (p. ej. La Bóveda de Prompts) y probar que se instala. Las hechas desde plantillas de Docs, Slides o Sheets no se pueden instalar.",
+   "stories": "",
+   "descripcion": "",
+   "estado": "listo",
+   "fecha": "",
+   "hora": "",
+   "notas": "Radar 30 nov: para el sábado 19 dic. Fuente (alta): https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app · notas de versión del 24 nov: https://docs.anthropic.com/en/release-notes/claude-apps . Necesita Claude para Mac o Windows actualizado, internet y la sesión abierta. Sin palabra clave (el 8 dic ya usa CONSTRUIR).",
+   "links": {
+    "ig": "",
+    "tt": ""
+   },
+   "metricas": {},
+   "cat": "Tendencia",
+   "etapa": "TOFU",
+   "jornada": 7
   }
  ],
  "ideas": [],
@@ -3363,6 +3423,12 @@
   "t-negocio-al-lado",
   "t-vacaciones",
   "t-whatsapp-11pm",
-  "t-claude-reuniones"
+  "t-claude-reuniones",
+  "t-control-crecio-v2",
+  "t-cuanto-cuesta-v2",
+  "g48",
+  "g31",
+  "m8",
+  "t-chatgpt-negocios"
  ]
 }

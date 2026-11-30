@@ -68,6 +68,8 @@ async function loadDB(){
     DB.guiones.forEach(g => { const b = enBase.get(g.id); if (b) ["cat", "etapa"].forEach(k => { if (!g[k] && b[k]) g[k] = b[k]; }); });
     // Orden del día de grabación: manda el del repo (lo deja el radar).
     DB.guiones.forEach(g => { const b = enBase.get(g.id); if (b) { if (b.jornada) g.jornada = b.jornada; else delete g.jornada; } });
+    // Solo voz (29 nov 2026): si el repo marca un guion como "8 bits" o "3D", se adopta.
+    DB.guiones.forEach(g => { const b = enBase.get(g.id); if (b && b.voz) g.voz = b.voz; });
     DB.guiones.forEach(g => { const b = enBase.get(g.id); if (b && g.formato === "Reel + TikTok" && b.formato && b.formato !== g.formato) g.formato = b.formato; });
     DB.actualizado = base.actualizado;
     try { localStorage.setItem(LSK, JSON.stringify(DB)); } catch (e) {}

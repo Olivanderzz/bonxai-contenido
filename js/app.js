@@ -51,7 +51,9 @@ const yaGrabado = g => estIdx(g.estado) >= 2;   // grabado, editado o publicado:
 const esVoz = g => !!g.voz;
 const VOCES = [["", "Con Juli (cámara)"], ["8 bits", "Solo voz · 8 bits"], ["3D", "Solo voz · 3D"]];
 const VOZ_TIPS = ["Grabadora de voz del celular, no la cámara.", "Cuarto sin eco (con cama, cortinas o ropa colgada), a un palmo de la boca.", "De pie y con energía. Arranca hablando, sin “bueno”.", "Deja 1 segundo de silencio entre una parte y otra. Si una frase sale mal, repítela entera.", "Graba 2 o 3 veces el gancho y quédate con la más natural.", "En 3D solo grabas tus frases: lo del chip lo pone la IA."];
-const vistaDe = g => yaGrabado(g) ? "hechos" : esVoz(g) ? "voz" : "pend";
+// En "Solo voz" se ven los de voz por grabar Y los que ya tienen la voz grabada (falta editar), para que no se pierdan de vista.
+const enVoz = g => esVoz(g) && estIdx(g.estado) < 3;
+const vistaDe = g => enVoz(g) ? "voz" : yaGrabado(g) ? "hechos" : "pend";
 const FORMATOS = ["Hablando a cámara","B-roll con texto","Cómico","Carrusel","Stories","Reel + TikTok","Otro"];
 const pilarCol = p => (PILARES.find(x => x.n === p) || {col:"#E8D5C0"}).col;
 const calOf = d => CAL.find(x => x.gd === d.getDay());
@@ -205,20 +207,22 @@ V_.hoy = () => {
 function filtered(){
   const q = UI.q.trim().toLowerCase();
   const hechos = UI.vista === "hechos", voz = UI.vista === "voz";
-  return DB.guiones.filter(g => yaGrabado(g) === hechos && (hechos || esVoz(g) === voz) && (!UI.estado || g.estado === UI.estado) && (!UI.pilar || g.pilar === UI.pilar) && (!UI.cat || g.cat === UI.cat) && (!q || (g.titulo + " " + g.gancho + " " + g.notas).toLowerCase().includes(q)))
-    .sort((a, b) => hechos ? (estIdx(a.estado) - estIdx(b.estado)) || byNum(a, b) : (grabarN(a) - grabarN(b)) || byNum(a, b));   // por grabar: primero el orden del día de grabación (radar)
+  return DB.guiones.filter(g => (voz ? enVoz(g) : hechos ? yaGrabado(g) && !enVoz(g) : !yaGrabado(g) && !esVoz(g)) && (!UI.estado || g.estado === UI.estado) && (!UI.pilar || g.pilar === UI.pilar) && (!UI.cat || g.cat === UI.cat) && (!q || (g.titulo + " " + g.gancho + " " + g.notas).toLowerCase().includes(q)))
+    .sort((a, b) => hechos ? (estIdx(a.estado) - estIdx(b.estado)) || byNum(a, b) : voz ? (yaGrabado(a) - yaGrabado(b)) || ((a.jornada || 999) - (b.jornada || 999)) || byNum(a, b) : (grabarN(a) - grabarN(b)) || byNum(a, b));   // por grabar: primero el orden del día de grabación (radar)
 }
 const grabarN = g => (g.estado === "listo" && g.jornada) ? g.jornada : 999;   // 23 nov 2026: lo que hay que grabar primero va arriba
 function giHTML(g, sel){
-  return `<button class="gi" data-go="guiones/${g.id}" aria-current="${g.id === sel}"><span class="n">${pad(g.n)}</span><span><b>${esc(g.titulo || "Sin título")}</b><span class="meta">${esVoz(g) && !yaGrabado(g) ? `<span class="chip" style="font-size:.7rem;padding:1px 8px;background:#FFE9A8">🎙️ ${esc(g.voz)}${g.jornada ? " · #" + g.jornada : ""}</span>` : grabarN(g) < 999 ? `<span class="chip" style="font-size:.7rem;padding:1px 8px;background:#1D1B33;color:#fff">Grabar #${g.jornada}</span>` : ""}<span class="chip stc st-${g.estado}">${estLabel(g.estado)}</span>${g.angulo === "Polémica" ? `<span class="chip pol" style="font-size:.7rem;padding:1px 8px">Polémica</span>` : ""}${/^Rueda/.test(g.angulo || "") ? `<span class="chip" style="font-size:.7rem;padding:1px 8px">${esc(g.angulo.replace("Rueda · ", "Rueda: "))}</span>` : ""}${g.formato === "Stories" ? `<span class="chip" style="font-size:.7rem;padding:1px 8px">Stories</span>` : ""}${g.cat ? `<span class="chip" style="font-size:.7rem;padding:1px 8px;background:${CAT_COL[g.cat] || "#eee"}">${esc(g.cat)}${g.etapa && g.etapa !== "TOFU" ? " · " + esc(g.etapa) : ""}</span>` : ""}<span class="dot" style="background:${pilarCol(g.pilar)}"></span>${esc(g.pilar || "")}${g.fecha ? " · " + parseD(g.fecha).getDate() + " " + MESES[parseD(g.fecha).getMonth()] : ""}</span></span></button>`;
+  return `<button class="gi" data-go="guiones/${g.id}" aria-current="${g.id === sel}"><span class="n">${pad(g.n)}</span><span><b>${esc(g.titulo || "Sin título")}</b><span class="meta">${enVoz(g) ? `<span class="chip" style="font-size:.7rem;padding:1px 8px;background:#FFE9A8">🎙️ ${esc(g.voz)}${g.jornada && !yaGrabado(g) ? " · #" + g.jornada : ""}</span>` : grabarN(g) < 999 ? `<span class="chip" style="font-size:.7rem;padding:1px 8px;background:#1D1B33;color:#fff">Grabar #${g.jornada}</span>` : ""}<span class="chip stc st-${g.estado}">${estLabel(g.estado)}</span>${g.angulo === "Polémica" ? `<span class="chip pol" style="font-size:.7rem;padding:1px 8px">Polémica</span>` : ""}${/^Rueda/.test(g.angulo || "") ? `<span class="chip" style="font-size:.7rem;padding:1px 8px">${esc(g.angulo.replace("Rueda · ", "Rueda: "))}</span>` : ""}${g.formato === "Stories" ? `<span class="chip" style="font-size:.7rem;padding:1px 8px">Stories</span>` : ""}${g.cat ? `<span class="chip" style="font-size:.7rem;padding:1px 8px;background:${CAT_COL[g.cat] || "#eee"}">${esc(g.cat)}${g.etapa && g.etapa !== "TOFU" ? " · " + esc(g.etapa) : ""}</span>` : ""}<span class="dot" style="background:${pilarCol(g.pilar)}"></span>${esc(g.pilar || "")}${g.fecha ? " · " + parseD(g.fecha).getDate() + " " + MESES[parseD(g.fecha).getMonth()] : ""}</span></span></button>`;
 }
 const GRUPOS = {grabado: "Grabados · falta editar", editado: "Editados · falta publicar", publicado: "Publicados"};
 function listHTML(sel){
   const L = filtered(), hechos = UI.vista === "hechos", voz = UI.vista === "voz";
-  const nVoz = DB.guiones.filter(g => !yaGrabado(g) && esVoz(g)).length, nPend = DB.guiones.filter(g => !yaGrabado(g) && !esVoz(g)).length, nHechos = DB.guiones.length - nPend - nVoz;
-  const ests = ESTADOS.filter(([e]) => (estIdx(e) >= 2) === hechos);
+  const nVoz = DB.guiones.filter(enVoz).length, nPend = DB.guiones.filter(g => !yaGrabado(g) && !esVoz(g)).length, nHechos = DB.guiones.length - nPend - nVoz;
+  const ests = ESTADOS.filter(([e]) => voz ? estIdx(e) < 3 : (estIdx(e) >= 2) === hechos);
   let items = "";
+  const VGRUPO = g => yaGrabado(g) ? "Voz grabada · falta editar (si no la grabaste, ábrelo y vuélvelo a “Listo”)" : "Por grabar la voz";
   if (!L.length) items = `<div class="empty">${hechos && !UI.estado && !UI.pilar && !UI.cat && !UI.q ? "Todavía no hay guiones grabados. Cuando marques uno como “Grabado”, aparece aquí." : "Ningún guion con ese filtro."}</div>`;
+  else if (voz) { let last = ""; L.forEach(g => { if (VGRUPO(g) !== last) { last = VGRUPO(g); items += `<span class="lab gi-grp">${esc(last)}</span>`; } items += giHTML(g, sel); }); }
   else if (hechos) { let last = ""; L.forEach(g => { if (g.estado !== last) { last = g.estado; items += `<span class="lab gi-grp">${GRUPOS[g.estado] || estLabel(g.estado)}</span>`; } items += giHTML(g, sel); }); }
   else items = L.map(g => giHTML(g, sel)).join("");
   const pend = !hechos && !voz;
@@ -518,7 +522,7 @@ document.addEventListener("click", e => {
   if (d.recgo != null) { recGo(+d.recgo); return; }
   if (d.recn) { recPrefs.notes = !recPrefs.notes; saveRecPrefs(); drawRec(); return; }
   if (d.recf) { recPrefs.fs = Math.max(1.4, Math.min(4.6, +(recPrefs.fs + +d.recf * 0.3).toFixed(1))); saveRecPrefs(); drawRec(); return; }
-  if (d.recdone) { const g = G(d.recdone); if (estIdx(g.estado) < 2) g.estado = "grabado"; save(); toast("¡Grabado! 🎬 Pasó a “Ya grabados”"); go("guiones/" + g.id); return; }
+  if (d.recdone) { const g = G(d.recdone); if (estIdx(g.estado) < 2) g.estado = "grabado"; save(); toast(esVoz(g) ? "¡Voz grabada! 🎙️ Sigue en Solo voz hasta que se edite" : "¡Grabado! 🎬 Pasó a “Grabados”"); go("guiones/" + g.id); return; }
   if (d.data) { dataModal(); return; }
   if (d.ghsave) { ghSave({owner: $("#ghO").value.trim(), repo: $("#ghR").value.trim(), branch: $("#ghB").value.trim() || "main", path: $("#ghP").value.trim() || "data/db.json", token: $("#ghT").value.trim(), auto: $("#ghA").checked}); toast("Configuración guardada"); return; }
   if (d.ghpush) { closeModal(); ghPush(false); return; }

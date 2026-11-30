@@ -51,7 +51,8 @@ async function loadDB(){
     nuevos.forEach(g => {
       const v = g.reemplaza && previos.get(g.reemplaza); if (!v) return;
       heredados++;
-      if (ESTORD.indexOf(v.estado) > ESTORD.indexOf(g.estado)) g.estado = v.estado;
+      // Una versión "solo voz" es otra grabación: no hereda el estado de la versión a cámara (29 nov 2026).
+      if (!g.voz && ESTORD.indexOf(v.estado) > ESTORD.indexOf(g.estado)) g.estado = v.estado;
       ["fecha", "hora"].forEach(k => { if (v[k]) g[k] = v[k]; });
       if (v.links && (v.links.ig || v.links.tt)) g.links = v.links;
       if (v.metricas && Object.keys(v.metricas).length) g.metricas = v.metricas;

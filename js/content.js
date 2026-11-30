@@ -331,11 +331,26 @@ const SEMANA_META = [
   {f:"Carrusel",          meta:1, max:2, que:"Caso paso a paso o lista para guardar, el mismo día que un reel", col:"#F7B7A8"}
 ];
 const TIPOS_GUION = [
-  ["Fuerte (caso real)", "35–45 s", "Los 7 bloques"],
+  ["Fuerte (caso real)", "35–45 s", "Los 7 bloques, con el conflicto en la primera frase"],
   ["Lista o tips", "25–40 s", "Gancho → dolor en 1 frase → cada punto con su mini-resultado → acción (guardar o enviar)"],
   ["Opinión", "25–35 s", "Gancho contrario → por qué todos lo creen → por qué falla, con mi prueba → qué hacer → acción"],
   ["Humor / POV", "7–15 s", "Situación que duele → remate. Sin solución; la acción es “mándaselo a…”"]
 ];
+/* Orden de la historia: conflicto primero (29 nov 2026, máster sección 7) */
+const HISTORIA = {
+  pasos: [
+    ["1 · Conflicto", "El momento de más tensión, el más importante, o el resultado.", "Gancho (y dolor)"],
+    ["2 · Contexto", "Solo lo necesario para entender el conflicto: quién, qué estaba en juego, cuándo. 1-2 frases.", "Dolor y agitar"],
+    ["3 · Mensaje", "Qué se hizo y qué se lleva quien ve.", "El después, puente con prueba y giro"],
+    ["4 · Llamado a la acción", "Una sola acción.", "Acción"]
+  ],
+  alarma: ["Una fecha", "“Esta semana…”", "“Hace dos años…”", "“Todo empezó…”", "“Les cuento…”", "“Era comercial en…”", "Decir quién soy"],
+  ejemplos: [
+    {n:"Ejemplo del video", no:"Stallone se mudó a Nueva York porque quería ser actor y nadie lo contrataba…", si:"Antes de ser Rocky, en el peor momento de su vida, Stallone tuvo que vender a su perro porque no podía darle de comer."},
+    {n:"Ejemplo nuestro: “2 clientes” (6 dic)", no:"Esta semana hice la propuesta para dos negocios…", si:"Te van a querer vender un chatbot que no necesitas."}
+  ],
+  estilos: "En 3D se pueden reordenar tus frases para que el conflicto abra. En 8 bits y en video animado basta una nota de voz de 5 s con la frase del conflicto. En pantalla dividida se graba otra toma del gancho."
+};
 const RETENCION = ["Lo prometido en el gancho llega antes del 60 % del video.", "Micro-gancho cada 5-7 s (“pero eso no es lo peor”).", "Cambio de plano cada 3-5 s: cara, pantalla, texto, acercamiento.", "Subtítulos siempre."];
 const HOOK_FAM = [
   {n:"Situación tuya", p:"Si [situación concreta], [consecuencia]", ej:["Si tienes vendedores, se te está yendo plata y no sabes por dónde.","Si tienes un Airbnb, vives pegado al celular."]},

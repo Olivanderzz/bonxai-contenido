@@ -1,6 +1,6 @@
 {
  "version": 3,
- "actualizado": "2026-11-23T19:00:00.000Z",
+ "actualizado": "2026-11-29T23:00:00.000Z",
  "inicioPlan": "",
  "guiones": [
   {
@@ -622,10 +622,10 @@
    "edicion": "Corta a negro antes de las dos preguntas. Responde los comentarios que no estén de acuerdo con un video corto.",
    "stories": "Antes: “¿Tu negocio necesita un chatbot? Sí / No / No sé”. Después: comparte el Reel con el resultado de la encuesta.",
    "descripcion": "¿Tu negocio necesita un chatbot con inteligencia artificial? Probablemente no, todavía 🙅\n\nEsta semana dos clientas me pidieron un chatbot. A una se le iba el tiempo haciendo planes a mano y a la otra no le cuadraba la caja. Automatizar un proceso desordenado solo lo desordena más rápido. Primero automatiza lo que haces igual todos los días y te hace perder plata o clientes.\n\n¿Estás de acuerdo o no? Te leo en comentarios.\n\n#automatizacion #negocios #chatbot #inteligenciaartificial",
-   "estado": "listo",
-   "fecha": "",
-   "hora": "",
-   "notas": "Estructura: Gancho → Lo que te llevas → Problema → Solución + regalo (enfoque «IA que consigue cosas», 6 nov 2026).\nSin palabra clave: cierre con pregunta para abrir comentarios.\nOjo: es tu opinión: valídala o cámbiala antes de grabar. No nombra a nadie ni da cifras, pero publícalo después de tener el permiso de las dos (o sin decir de qué negocios son).",
+   "estado": "editado",
+   "fecha": "2026-12-06",
+   "hora": "12:30",
+   "notas": "Estructura: Gancho → Lo que te llevas → Problema → Solución + regalo (enfoque «IA que consigue cosas», 6 nov 2026).\nSin palabra clave: cierre con pregunta para abrir comentarios.\nOjo: es tu opinión: valídala o cámbiala antes de grabar. No nombra a nadie ni da cifras, pero publícalo después de tener el permiso de las dos (o sin decir de qué negocios son).\nGrabado por Juliana («2 clientes») y rehecho en estilo 3D: programado en el VPS para el dom 6 dic, 12:30 p. m., palabra DIAGNÓSTICO (BOFU). La versión a cámara no se publica. 02-Contenido/Instagram/Reels/videos hablando/2 clientes 3D/",
    "links": {
     "ig": "",
     "tt": ""

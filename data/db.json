@@ -1,6 +1,6 @@
 {
  "version": 3,
- "actualizado": "2026-12-01T04:09:45.000Z",
+ "actualizado": "2026-12-01T19:13:53.000Z",
  "inicioPlan": "",
  "guiones": [
   {
@@ -2055,7 +2055,7 @@
    "n": 44,
    "cat": "Resultado",
    "etapa": "TOFU",
-   "jornada": 12
+   "jornada": 11
   },
   {
    "ganchos": [
@@ -2144,7 +2144,7 @@
     "m6-ret",
     "m6"
    ],
-   "jornada": 7
+   "jornada": 6
   },
   {
    "ganchos": [
@@ -2314,7 +2314,7 @@
     "m4-ret",
     "m4"
    ],
-   "jornada": 14
+   "jornada": 13
   },
   {
    "pilar": "IA para negocios",
@@ -2478,7 +2478,7 @@
     "g26-ret",
     "g26"
    ],
-   "jornada": 9
+   "jornada": 8
   },
   {
    "id": "g23-ret2",
@@ -2793,180 +2793,6 @@
    ]
   },
   {
-   "id": "t-chatgpt-negocios-v2-ret2",
-   "n": 80,
-   "pilar": "IA para negocios",
-   "angulo": "",
-   "stories": "",
-   "estado": "listo",
-   "fecha": "",
-   "hora": "",
-   "links": {
-    "ig": "",
-    "tt": ""
-   },
-   "metricas": {},
-   "titulo": "¿Tu negocio aparece cuando alguien le pregunta a ChatGPT?",
-   "formato": "Hablando a cámara",
-   "cat": "Pregunta",
-   "etapa": "TOFU",
-   "duracion": "25–28 s",
-   "objetivo": "Pregunta + tendencia (viernes). Business Hub de ChatGPT (OpenAI, 10 nov 2026) traducido a un negocio local.",
-   "gancho": "Cuando alguien le pregunta a ChatGPT por un negocio como el tuyo, ¿apareces?",
-   "ganchos": [
-    {
-     "tipo": "B probado · [Herramienta] ya puede [tarea concreta] (@sanmunoz.ia, 8×)",
-     "txt": "Tu negocio ya puede tener perfil dentro de ChatGPT."
-    },
-    {
-     "tipo": "Pregunta (A)",
-     "txt": "Cuando alguien le pregunta a ChatGPT por un negocio como el tuyo, ¿apareces?"
-    },
-    {
-     "tipo": "Tendencia (B)",
-     "txt": "ChatGPT ya deja que los negocios reclamen su perfil. Esto es lo que significa para el tuyo."
-    }
-   ],
-   "escenas": [
-    {
-     "t": "0–2 s",
-     "nombre": "Gancho",
-     "digo": "Cuando alguien le pregunta a ChatGPT por un negocio como el tuyo, ¿apareces?",
-     "como": "De pie, celular en la mano con la respuesta de ChatGPT pegada al lente.",
-     "pantalla": "TÍTULO FIJO: ¿Tu negocio aparece en ChatGPT?"
-    },
-    {
-     "t": "2–6 s",
-     "nombre": "Por qué importa",
-     "digo": "La gente ya le pregunta dónde comprar o a quién contratar, como antes en Google.",
-     "como": "Corte a la pantalla.",
-     "pantalla": "Pregunta tipo “¿dónde compro…?” en ChatGPT"
-    },
-    {
-     "t": "6–15 s",
-     "nombre": "Qué salió",
-     "digo": "OpenAI abrió Business Hub: ahí un negocio reclama su perfil en ChatGPT. Si vendes en línea, ya puedes desde Colombia. Si tienes un local, todavía no.",
-     "como": "Corte a la pantalla del anuncio oficial.",
-     "pantalla": "Business Hub · tiendas en línea: sí · locales: todavía no"
-    },
-    {
-     "t": "15–23 s",
-     "nombre": "Lo que significa",
-     "digo": "Es como cuando todos tuvimos que estar en Google Maps. Reclamarlo no te asegura salir primero, pero si tu información no está, ChatGPT responde con lo que encuentre.",
-     "como": "Acercamiento.",
-     "pantalla": "Como Google Maps, pero en ChatGPT"
-    },
-    {
-     "t": "23–26 s",
-     "nombre": "Acción",
-     "digo": "Comenta PERFIL y te mando los pasos para revisarlo.",
-     "como": "Mismo plano del gancho.",
-     "pantalla": "Comenta PERFIL"
-    }
-   ],
-   "textoPantalla": "TÍTULO FIJO: ¿Tu negocio aparece en ChatGPT? · ¿Tu negocio aparece en ChatGPT? · Business Hub · tiendas en línea: sí · locales: todavía no · Comenta PERFIL",
-   "edicion": "PRUEBA DE GANCHO: graba el gancho A (el del guion) y el B probado («Tu negocio ya puede tener perfil dentro de ChatGPT.»). Juli exporta 2 versiones que solo cambian los primeros 3 s (con su título fijo cada una). La B sale como Reel de prueba; a las 24-48 h gana la de menor tasa de omisión. RETENCIÓN (30 nov): título fijo arriba desde el cuadro 0 hasta el segundo 3 o más: «¿Tu negocio aparece en ChatGPT?». Segundo 1: ChatGPT respondiendo “¿dónde compro…?” con negocios que no son el tuyo, junto a tu cara. Plano: de pie, pecho para arriba, la cara en la mitad de arriba. Subtítulos de 3-5 palabras debajo de la cara (nunca una palabra suelta). Algo cambia cada 2-3 s. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 25–28 s. | Antes: Mostrar la fuente en pantalla unos segundos (anuncio de OpenAI). Sin jerga.",
-   "descripcion": "",
-   "notas": "Radar 30 nov: para el viernes 18 dic (con Juli, lleva pantalla).\nCORREGIDO el 29 nov: fuera de EE. UU. solo pueden reclamar su perfil las tiendas en línea y los servicios digitales (desde el 19 nov); los locales físicos solo fichas de EE. UU.; hace falta sitio web; reclamar no garantiza más recomendaciones. Fuentes: https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt · https://openai.com/index/introducing-businesses-chatgpt/\nPalabra clave PERFIL + regalo (pasos para reclamar y revisar el perfil) = PROPUESTA.",
-   "reemplaza": [
-    "t-chatgpt-negocios-v2-ret",
-    "t-chatgpt-negocios-v2"
-   ]
-  },
-  {
-   "id": "t-calendario-adviento-regalo-ret2",
-   "n": 88,
-   "pilar": "IA aplicada",
-   "angulo": "",
-   "stories": "",
-   "estado": "listo",
-   "fecha": "2026-12-01",
-   "hora": "13:00",
-   "links": {
-    "ig": "",
-    "tt": ""
-   },
-   "metricas": {},
-   "titulo": "Te regalo el regalo de diciembre: calendario de Adviento con Claude",
-   "formato": "Hablando a cámara",
-   "cat": "Resultado",
-   "etapa": "TOFU",
-   "duracion": "32–35 s",
-   "objetivo": "Temporada (1 dic, doble Reel con el de noticias). Pantalla dividida: tú abajo, el kit animado arriba. Para tu pareja, nunca 'lo hice para mi novia'.",
-   "gancho": "Si no sabes qué regalarle a tu pareja, te lo regalo yo.",
-   "ganchos": [
-    {
-     "tipo": "B probado · Le hice [cosa] a [persona] con IA (@sanmunoz.ia, 14×)",
-     "txt": "Le hice a mi pareja un calendario de Adviento con Claude."
-    },
-    {
-     "tipo": "Situación tuya (A)",
-     "txt": "Si no sabes qué regalarle a tu pareja, te lo regalo yo."
-    },
-    {
-     "tipo": "Resultado primero (B)",
-     "txt": "Tu pareja va a abrir un regalo cada día hasta Navidad."
-    },
-    {
-     "tipo": "Curiosidad (C)",
-     "txt": "Esto es lo que le vas a regalar a tu pareja este diciembre."
-    }
-   ],
-   "escenas": [
-    {
-     "t": "0–3 s",
-     "nombre": "Gancho",
-     "digo": "Si no sabes qué regalarle a tu pareja, te lo regalo yo.",
-     "como": "Mirando al lente, de pie, pecho para arriba. Graba los 3 ganchos seguidos.",
-     "pantalla": "TÍTULO FIJO: Su regalo de diciembre, listo 🎁"
-    },
-    {
-     "t": "3–7 s",
-     "nombre": "Qué es",
-     "digo": "Un calendario de Adviento digital: 24 estampillas, y cada una guarda un regalo.",
-     "como": "Mismo plano (arriba va el álbum del kit).",
-     "pantalla": "24 regalos, uno por día"
-    },
-    {
-     "t": "7–15 s",
-     "nombre": "Lo que hay adentro",
-     "digo": "Se abre una por día y no se puede adelantar. Adentro: una foto de ustedes estilo Pixar, una nota de voz tuya, juegos… y el 24, una carta.",
-     "como": "Mismo plano, más energía en “y el 24, una carta”.",
-     "pantalla": "Fotos, voz, juegos… y una carta"
-    },
-    {
-     "t": "15–25 s",
-     "nombre": "Cómo lo haces",
-     "digo": "Lo armé con Claude Code y lo volví un kit. Con tu plan de Claude escribes “armar calendario”, y Claude te pregunta todo, te arma los regalos y lo publica.",
-     "como": "Mismo plano. Di “Claude” bien claro.",
-     "pantalla": "Sin saber programar"
-    },
-    {
-     "t": "25–29 s",
-     "nombre": "Giro",
-     "digo": "Y si empiezas tarde, los días que ya pasaron se abren de una.",
-     "como": "Mismo plano.",
-     "pantalla": "Y si empiezas tarde…"
-    },
-    {
-     "t": "29–33 s",
-     "nombre": "Acción",
-     "digo": "Comenta REGALO y te mando el kit, la guía y las ideas de los 24 regalos.",
-     "como": "Mirando al lente. REGALO separado y con fuerza.",
-     "pantalla": "Comenta REGALO"
-    }
-   ],
-   "textoPantalla": "TÍTULO FIJO: Su regalo de diciembre, listo 🎁 · Su regalo de diciembre, listo · 24 regalos, uno por día · Sin trampa · Fotos, voz, juegos… y una carta · Sin saber programar · Y si empiezas tarde… · Comenta REGALO",
-   "edicion": "PRUEBA DE GANCHO: graba el gancho A (el del guion) y el B probado («Le hice a mi pareja un calendario de Adviento con Claude.»). Juli exporta 2 versiones que solo cambian los primeros 3 s (con su título fijo cada una). La B sale como Reel de prueba; a las 24-48 h gana la de menor tasa de omisión. RETENCIÓN (30 nov): título fijo arriba desde el cuadro 0 hasta el segundo 3 o más: «Su regalo de diciembre, listo 🎁». Segundo 1: arriba, el álbum de estampillas abriéndose (pantalla dividida). Plano: de pie, pecho para arriba, la cara en la mitad de arriba. Subtítulos de 3-5 palabras debajo de la cara (nunca una palabra suelta). Algo cambia cada 2-3 s. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 32–35 s. | Antes: Estilo Pantalla dividida (video-editor-architect). Grabar CRUDO: sin subtítulos, sin música, sin cortes. Si te equivocas, repite la frase completa. No decir 'hoy' ni 'mañana'.",
-   "descripcion": "",
-   "notas": "Guion completo, caption y DM en la carpeta del PC: 02-Contenido/Instagram/Reels/videos hablando/Calendario Adviento - REGALO/. Lo edita Claude.\n\nJornada del 1 dic: #1 · sale mié 9 dic o antes.",
-   "reemplaza": [
-    "t-calendario-adviento-regalo-ret",
-    "t-calendario-adviento-regalo"
-   ],
-   "jornada": 1
-  },
-  {
    "ganchos": [
     {
      "tipo": "B probado · Niveles + “¿en cuál estás?” (@sanmunoz.ia, 4×)",
@@ -3112,7 +2938,7 @@
     "tt": ""
    },
    "metricas": {},
-   "jornada": 5
+   "jornada": 4
   },
   {
    "id": "pov-whatsapp-precio",
@@ -3175,69 +3001,6 @@
     "tt": ""
    },
    "metricas": {}
-  },
-  {
-   "id": "g43c-instagram",
-   "n": 91,
-   "titulo": "Presentación para Instagram (versión corta del video 43)",
-   "pilar": "IA práctica",
-   "angulo": "",
-   "cat": "Resultado",
-   "etapa": "TOFU",
-   "formato": "Hablando a cámara",
-   "objetivo": "Video para fijar en el perfil de Instagram. El de 60 s (video 43) queda para LinkedIn y la web.",
-   "duracion": "25–28 s",
-   "gancho": "Caminaba 8 horas al día vendiendo el sistema de otro. Hoy construyo los míos.",
-   "ganchos": [
-    {
-     "tipo": "B probado · Secreto peor guardado (@sanmunoz.ia, 22×)",
-     "txt": "Mi secreto peor guardado: antes de automatizar negocios, vendía tarjetas SIM tienda por tienda."
-    }
-   ],
-   "escenas": [
-    {
-     "t": "0–3 s",
-     "nombre": "Conflicto",
-     "digo": "Caminaba 8 horas al día vendiendo el sistema de otro. Hoy construyo los míos.",
-     "como": "Arranca con la selfie con capucha (1 s) y corta a ti de pie, pecho para arriba.",
-     "pantalla": "TÍTULO FIJO: De caminar 8 horas a construir sistemas"
-    },
-    {
-     "t": "3–10 s",
-     "nombre": "Contexto",
-     "digo": "Era comercial en Barcelona y Lyon: entre 20 y 40 tiendas al día. En 2024 monté mi negocio con una regla: que funcionara sin mí.",
-     "como": "A cámara, con fotos de la época de 1 s.",
-     "pantalla": "20-40 tiendas al día · 2024: lo mío"
-    },
-    {
-     "t": "10–22 s",
-     "nombre": "Prueba",
-     "digo": "Hoy voy a mis apartamentos 2 veces por semana, no todos los días. Y lo llevé a una tienda de souvenirs: la dueña ya no gasta 3 horas a la semana pasando ventas a Excel.",
-     "como": "Pantallas del aviso de limpieza y del reporte de la tienda.",
-     "pantalla": "2 veces por semana · 3 h a la semana → 0"
-    },
-    {
-     "t": "22–26 s",
-     "nombre": "Acción",
-     "digo": "Soy Felipe Olivares, de Bonxai. Si tienes un negocio con vendedores, sígueme.",
-     "como": "Mirando al lente.",
-     "pantalla": "Felipe Olivares · Bonxai"
-    }
-   ],
-   "textoPantalla": "TÍTULO FIJO: De caminar 8 horas a construir sistemas · 20-40 tiendas al día · 2 veces por semana · 3 h a la semana → 0",
-   "edicion": "RETENCIÓN (1 dic): título fijo arriba desde el cuadro 0: «De caminar 8 horas a construir sistemas». Segundo 1: la selfie de la época con capucha que corta a ti hoy, de pie. Subtítulos de 3-5 palabras. Algo cambia cada 2-3 s. Máximo 25–28 s. Para fijarlo en el perfil. Sin las fotos 01, 02 y 06 ni la de la maleta (son compañeros).",
-   "stories": "",
-   "descripcion": "",
-   "estado": "listo",
-   "fecha": "",
-   "hora": "",
-   "notas": "\n\nJornada del 1 dic: #13 · sale lun 28 (y fijarlo en el perfil).",
-   "links": {
-    "ig": "",
-    "tt": ""
-   },
-   "metricas": {},
-   "jornada": 13
   },
   {
    "pilar": "IA para negocios",
@@ -3312,7 +3075,7 @@
     "t-dictado-chatgpt-ret",
     "t-dictado-chatgpt"
    ],
-   "jornada": 2
+   "jornada": 1
   },
   {
    "id": "t-negocio-al-lado-v2-ret3",
@@ -3387,7 +3150,7 @@
     "t-negocio-al-lado-v2-ret",
     "t-negocio-al-lado-v2"
    ],
-   "jornada": 3
+   "jornada": 2
   },
   {
    "id": "t-claude-apps-escritorio-ret3",
@@ -3476,7 +3239,7 @@
     "t-claude-apps-escritorio-ret",
     "t-claude-apps-escritorio"
    ],
-   "jornada": 6
+   "jornada": 5
   },
   {
    "id": "t-whatsapp-11pm-v2-ret3",
@@ -3551,7 +3314,7 @@
     "t-whatsapp-11pm-v2-ret",
     "t-whatsapp-11pm-v2"
    ],
-   "jornada": 8
+   "jornada": 7
   },
   {
    "id": "t-vacaciones-v2-ret3",
@@ -3640,7 +3403,7 @@
     "t-vacaciones-v2-ret",
     "t-vacaciones-v2"
    ],
-   "jornada": 4
+   "jornada": 3
   },
   {
    "ganchos": [
@@ -3736,7 +3499,7 @@
     "m5-ret",
     "m5"
    ],
-   "jornada": 10
+   "jornada": 9
   },
   {
    "id": "t-pov-todo-ret3",
@@ -3804,7 +3567,248 @@
     "t-pov-todo-ret",
     "t-pov-todo"
    ],
-   "jornada": 11
+   "jornada": 10
+  },
+  {
+   "id": "t-calendario-adviento-regalo-ret3",
+   "n": 88,
+   "pilar": "IA aplicada",
+   "angulo": "",
+   "stories": "",
+   "estado": "editado",
+   "fecha": "2026-12-01",
+   "hora": "19:00",
+   "links": {
+    "ig": "",
+    "tt": ""
+   },
+   "metricas": {},
+   "titulo": "Te regalo el regalo de diciembre: calendario de Adviento con Claude",
+   "formato": "Hablando a cámara",
+   "cat": "Resultado",
+   "etapa": "TOFU",
+   "duracion": "32–35 s",
+   "objetivo": "Temporada (1 dic, doble Reel con el de noticias). Pantalla dividida: tú abajo, el kit animado arriba. Para tu pareja, nunca 'lo hice para mi novia'.",
+   "gancho": "Si no sabes qué regalarle a tu pareja este diciembre, yo te ayudo.",
+   "ganchos": [
+    {
+     "tipo": "B usado en el Reel de prueba (1 dic, 1:30 p. m.)",
+     "txt": "¿Te imaginas que tu pareja pueda abrir un regalo cada día de diciembre gracias a un calendario digital?"
+    },
+    {
+     "tipo": "Situación tuya (A)",
+     "txt": "Si no sabes qué regalarle a tu pareja, te lo regalo yo."
+    },
+    {
+     "tipo": "Resultado primero (B)",
+     "txt": "Tu pareja va a abrir un regalo cada día hasta Navidad."
+    },
+    {
+     "tipo": "Curiosidad (C)",
+     "txt": "Esto es lo que le vas a regalar a tu pareja este diciembre."
+    }
+   ],
+   "escenas": [
+    {
+     "t": "0–3 s",
+     "nombre": "Gancho",
+     "digo": "Si no sabes qué regalarle a tu pareja este diciembre, yo te ayudo.",
+     "como": "Mirando al lente, de pie, pecho para arriba. Graba los 3 ganchos seguidos.",
+     "pantalla": "TÍTULO FIJO: Su regalo de diciembre, listo 🎁"
+    },
+    {
+     "t": "3–7 s",
+     "nombre": "Qué es",
+     "digo": "Un calendario de Adviento digital: 24 estampillas, y cada una guarda un regalo.",
+     "como": "Mismo plano (arriba va el álbum del kit).",
+     "pantalla": "24 regalos, uno por día"
+    },
+    {
+     "t": "7–15 s",
+     "nombre": "Lo que hay adentro",
+     "digo": "Se abre una por día y no se puede adelantar. Adentro: una foto de ustedes estilo Pixar, una nota de voz tuya, juegos… y el 24, una carta.",
+     "como": "Mismo plano, más energía en “y el 24, una carta”.",
+     "pantalla": "Fotos, voz, juegos… y una carta"
+    },
+    {
+     "t": "15–25 s",
+     "nombre": "Cómo lo haces",
+     "digo": "Lo armé con Claude Code y lo volví un kit. Con tu plan de Claude escribes “armar calendario”, y Claude te pregunta todo, te arma los regalos y lo publica.",
+     "como": "Mismo plano. Di “Claude” bien claro.",
+     "pantalla": "Sin saber programar"
+    },
+    {
+     "t": "25–29 s",
+     "nombre": "Giro",
+     "digo": "Y si empiezas tarde, los días que ya pasaron se abren de una.",
+     "como": "Mismo plano.",
+     "pantalla": "Y si empiezas tarde…"
+    },
+    {
+     "t": "29–33 s",
+     "nombre": "Acción",
+     "digo": "Comenta REGALO y te mando el kit, la guía y las ideas de los 24 regalos.",
+     "como": "Mirando al lente. REGALO separado y con fuerza.",
+     "pantalla": "Comenta REGALO"
+    }
+   ],
+   "textoPantalla": "TÍTULO FIJO: ¿No sabes qué regalarle a tu pareja? (B: Un regalo cada día de diciembre) · Su regalo de diciembre, listo · 24 regalos, uno por día · Sin trampa · Fotos, voz, juegos… y una carta · Sin saber programar · Y si empiezas tarde… · Comenta REGALO",
+   "edicion": "PRUEBA DE GANCHO: graba el gancho A (el del guion) y el B probado («¿Te imaginas que tu pareja pueda abrir un regalo cada día de diciembre gracias a un calendario digital?»). Juli exporta 2 versiones que solo cambian los primeros 3 s (con su título fijo cada una). La B sale como Reel de prueba; a las 24-48 h gana la de menor tasa de omisión. RETENCIÓN (30 nov): título fijo arriba desde el cuadro 0 hasta el segundo 3 o más: «Su regalo de diciembre, listo 🎁». Segundo 1: arriba, el álbum de estampillas abriéndose (pantalla dividida). Plano: de pie, pecho para arriba, la cara en la mitad de arriba. Subtítulos de 3-5 palabras debajo de la cara (nunca una palabra suelta). Algo cambia cada 2-3 s. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 32–35 s. | Antes: Estilo Pantalla dividida (video-editor-architect). Grabar CRUDO: sin subtítulos, sin música, sin cortes. Si te equivocas, repite la frase completa. No decir 'hoy' ni 'mañana'.",
+   "descripcion": "",
+   "notas": "Guion completo, caption y DM en la carpeta del PC: 02-Contenido/Instagram/Reels/videos hablando/Calendario Adviento - REGALO/. Lo edita Claude.\n\nJornada del 1 dic: #1 · sale mié 9 dic o antes.\n\nEditado el 1 dic con otra sesión de Claude. Principal programada en el VPS para el 1 dic, 7 p. m.; la B salió como Reel de prueba a la 1:30 p. m. Regla: nunca decir que lo hiciste para tu novia o pareja, solo que se puede usar para la pareja.",
+   "reemplaza": [
+    "t-calendario-adviento-regalo-ret2",
+    "t-calendario-adviento-regalo-ret",
+    "t-calendario-adviento-regalo"
+   ]
+  },
+  {
+   "id": "t-chatgpt-negocios-v2-ret3",
+   "n": 80,
+   "pilar": "IA para negocios",
+   "angulo": "",
+   "stories": "",
+   "estado": "listo",
+   "fecha": "",
+   "hora": "",
+   "links": {
+    "ig": "",
+    "tt": ""
+   },
+   "metricas": {},
+   "titulo": "¿Tu negocio aparece cuando alguien le pregunta a ChatGPT?",
+   "formato": "Hablando a cámara",
+   "cat": "Pregunta",
+   "etapa": "TOFU",
+   "duracion": "25–28 s",
+   "objetivo": "Pregunta + tendencia (viernes). Business Hub de ChatGPT (OpenAI, 10 nov 2026) traducido a un negocio local.",
+   "gancho": "Cuando alguien le pregunta a ChatGPT por un negocio como el tuyo, ¿apareces?",
+   "ganchos": [
+    {
+     "tipo": "B probado · [Herramienta] ya puede [tarea concreta] (@sanmunoz.ia, 8×)",
+     "txt": "Si vendes en línea, tu negocio ya puede tener perfil dentro de ChatGPT."
+    },
+    {
+     "tipo": "Pregunta (A)",
+     "txt": "Cuando alguien le pregunta a ChatGPT por un negocio como el tuyo, ¿apareces?"
+    },
+    {
+     "tipo": "Tendencia (B)",
+     "txt": "ChatGPT ya deja que los negocios reclamen su perfil. Esto es lo que significa para el tuyo."
+    }
+   ],
+   "escenas": [
+    {
+     "t": "0–2 s",
+     "nombre": "Gancho",
+     "digo": "Cuando alguien le pregunta a ChatGPT por un negocio como el tuyo, ¿apareces?",
+     "como": "De pie, celular en la mano con la respuesta de ChatGPT pegada al lente.",
+     "pantalla": "TÍTULO FIJO: ¿Tu negocio aparece en ChatGPT?"
+    },
+    {
+     "t": "2–6 s",
+     "nombre": "Por qué importa",
+     "digo": "La gente ya le pregunta dónde comprar o a quién contratar, como antes en Google.",
+     "como": "Corte a la pantalla.",
+     "pantalla": "Pregunta tipo “¿dónde compro…?” en ChatGPT"
+    },
+    {
+     "t": "6–15 s",
+     "nombre": "Qué salió",
+     "digo": "OpenAI abrió Business Hub: ahí un negocio reclama su perfil en ChatGPT. Si vendes en línea, ya puedes desde Colombia. Si tienes un local, todavía no.",
+     "como": "Corte a la pantalla del anuncio oficial.",
+     "pantalla": "Business Hub · tiendas en línea: sí · locales: todavía no"
+    },
+    {
+     "t": "15–23 s",
+     "nombre": "Lo que significa",
+     "digo": "Es como cuando todos tuvimos que estar en Google Maps. Reclamarlo no te asegura salir primero, pero si tu información no está, ChatGPT responde con lo que encuentre.",
+     "como": "Acercamiento.",
+     "pantalla": "Como Google Maps, pero en ChatGPT"
+    },
+    {
+     "t": "23–26 s",
+     "nombre": "Acción",
+     "digo": "Comenta PERFIL y te mando los pasos para revisarlo.",
+     "como": "Mismo plano del gancho.",
+     "pantalla": "Comenta PERFIL"
+    }
+   ],
+   "textoPantalla": "TÍTULO FIJO: ¿Tu negocio aparece en ChatGPT? · ¿Tu negocio aparece en ChatGPT? · Business Hub · tiendas en línea: sí · locales: todavía no · Comenta PERFIL",
+   "edicion": "PRUEBA DE GANCHO: graba el gancho A (el del guion) y el B probado («Si vendes en línea, tu negocio ya puede tener perfil dentro de ChatGPT.»). Juli exporta 2 versiones que solo cambian los primeros 3 s (con su título fijo cada una). La B sale como Reel de prueba; a las 24-48 h gana la de menor tasa de omisión. RETENCIÓN (30 nov): título fijo arriba desde el cuadro 0 hasta el segundo 3 o más: «¿Tu negocio aparece en ChatGPT?». Segundo 1: ChatGPT respondiendo “¿dónde compro…?” con negocios que no son el tuyo, junto a tu cara. Plano: de pie, pecho para arriba, la cara en la mitad de arriba. Subtítulos de 3-5 palabras debajo de la cara (nunca una palabra suelta). Algo cambia cada 2-3 s. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 25–28 s. | Antes: Mostrar la fuente en pantalla unos segundos (anuncio de OpenAI). Sin jerga.",
+   "descripcion": "",
+   "notas": "Radar 30 nov: para el viernes 18 dic (con Juli, lleva pantalla).\nCORREGIDO el 29 nov: fuera de EE. UU. solo pueden reclamar su perfil las tiendas en línea y los servicios digitales (desde el 19 nov); los locales físicos solo fichas de EE. UU.; hace falta sitio web; reclamar no garantiza más recomendaciones. Fuentes: https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt · https://openai.com/index/introducing-businesses-chatgpt/\nPalabra clave PERFIL + regalo (pasos para reclamar y revisar el perfil) = PROPUESTA.",
+   "reemplaza": [
+    "t-chatgpt-negocios-v2-ret2",
+    "t-chatgpt-negocios-v2-ret",
+    "t-chatgpt-negocios-v2"
+   ]
+  },
+  {
+   "id": "g43c-instagram-ret",
+   "n": 91,
+   "titulo": "Presentación para Instagram (versión corta del video 43)",
+   "pilar": "IA práctica",
+   "angulo": "",
+   "cat": "Resultado",
+   "etapa": "TOFU",
+   "formato": "Hablando a cámara",
+   "objetivo": "Video para fijar en el perfil de Instagram. El de 60 s (video 43) queda para LinkedIn y la web.",
+   "duracion": "25–28 s",
+   "gancho": "Caminaba 8 horas al día vendiendo el sistema de otro. Hoy construyo los míos.",
+   "ganchos": [
+    {
+     "tipo": "B probado · Le hice [cosa] a [negocio] (@sanmunoz.ia, 14×)",
+     "txt": "Le hice a mi propio negocio lo que hoy hago para otros."
+    }
+   ],
+   "escenas": [
+    {
+     "t": "0–3 s",
+     "nombre": "Conflicto",
+     "digo": "Caminaba 8 horas al día vendiendo el sistema de otro. Hoy construyo los míos.",
+     "como": "Arranca con la selfie con capucha (1 s) y corta a ti de pie, pecho para arriba.",
+     "pantalla": "TÍTULO FIJO: De caminar 8 horas a construir sistemas"
+    },
+    {
+     "t": "3–10 s",
+     "nombre": "Contexto",
+     "digo": "Era comercial en Barcelona y Lyon: entre 20 y 40 tiendas al día. En 2024 monté mi negocio con una regla: que funcionara sin mí.",
+     "como": "A cámara, con fotos de la época de 1 s.",
+     "pantalla": "20-40 tiendas al día · 2024: lo mío"
+    },
+    {
+     "t": "10–22 s",
+     "nombre": "Prueba",
+     "digo": "Hoy voy a mis apartamentos 2 veces por semana, no todos los días. Y lo llevé a una tienda de souvenirs: la dueña ya no gasta 3 horas a la semana pasando ventas a Excel.",
+     "como": "Pantallas del aviso de limpieza y del reporte de la tienda.",
+     "pantalla": "2 veces por semana · 3 h a la semana → 0"
+    },
+    {
+     "t": "22–26 s",
+     "nombre": "Acción",
+     "digo": "Soy Felipe Olivares, de Bonxai. Si tienes un negocio con vendedores, sígueme.",
+     "como": "Mirando al lente.",
+     "pantalla": "Felipe Olivares · Bonxai"
+    }
+   ],
+   "textoPantalla": "TÍTULO FIJO: De caminar 8 horas a construir sistemas · 20-40 tiendas al día · 2 veces por semana · 3 h a la semana → 0",
+   "edicion": "RETENCIÓN (1 dic): título fijo arriba desde el cuadro 0: «De caminar 8 horas a construir sistemas». Segundo 1: la selfie de la época con capucha que corta a ti hoy, de pie. Subtítulos de 3-5 palabras. Algo cambia cada 2-3 s. Máximo 25–28 s. Para fijarlo en el perfil. Sin las fotos 01, 02 y 06 ni la de la maleta (son compañeros).",
+   "stories": "",
+   "descripcion": "",
+   "estado": "listo",
+   "fecha": "",
+   "hora": "",
+   "notas": "\n\nJornada del 1 dic: #13 · sale lun 28 (y fijarlo en el perfil).",
+   "links": {
+    "ig": "",
+    "tt": ""
+   },
+   "metricas": {},
+   "jornada": 12,
+   "reemplaza": [
+    "g43c-instagram"
+   ]
   }
  ],
  "ideas": [],
@@ -3913,6 +3917,9 @@
   "t-whatsapp-11pm-v2-ret",
   "t-vacaciones-v2-ret",
   "m5-ret",
-  "t-pov-todo-ret2"
+  "t-pov-todo-ret2",
+  "t-calendario-adviento-regalo-ret2",
+  "t-chatgpt-negocios-v2-ret2",
+  "g43c-instagram"
  ]
 }

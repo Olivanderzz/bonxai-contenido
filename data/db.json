@@ -1,6 +1,6 @@
 {
  "version": 3,
- "actualizado": "2026-12-01T03:54:06.000Z",
+ "actualizado": "2026-12-01T04:09:45.000Z",
  "inicioPlan": "",
  "guiones": [
   {
@@ -1611,381 +1611,6 @@
    "reemplaza": "g47"
   },
   {
-   "ganchos": [
-    {
-     "tipo": "Situación tuya (A)",
-     "txt": "Si tienes vendedores, esta escena te la sabes."
-    },
-    {
-     "tipo": "POV / identificación (B)",
-     "txt": "Dime que tienes vendedores sin decirme…"
-    }
-   ],
-   "escenas": [
-    {
-     "t": "0 s",
-     "nombre": "Texto de entrada",
-     "digo": "Si tienes vendedores, esta escena te la sabes.",
-     "como": "Solo texto en pantalla desde el segundo 0.",
-     "pantalla": "TÍTULO FIJO: Si tienes vendedores, esta escena te la sabes · Texto A (o B: “Dime que tienes vendedores sin decirme…”)."
-    },
-    {
-     "t": "1–3 s",
-     "nombre": "Dueño",
-     "digo": "¿Cuánto se vendió hoy?",
-     "como": "Tú, de dueño.",
-     "pantalla": "Plano 1."
-    },
-    {
-     "t": "3–5 s",
-     "nombre": "Vendedor 1",
-     "digo": "Como 300… creo.",
-     "como": "Cambio de gorra o de plano.",
-     "pantalla": "Plano 2."
-    },
-    {
-     "t": "5–8 s",
-     "nombre": "Vendedor 2",
-     "digo": "Yo lo anoté en el cuaderno… ¿dónde está el cuaderno?",
-     "como": "Buscando el cuaderno.",
-     "pantalla": "Plano 3."
-    },
-    {
-     "t": "8–11 s",
-     "nombre": "Vendedor 3",
-     "digo": "Una transferencia no la anoté, pero me acuerdo.",
-     "como": "Muy seguro de sí.",
-     "pantalla": "Plano 4."
-    },
-    {
-     "t": "11–13 s",
-     "nombre": "Remate",
-     "digo": "(El dueño con sistema mira el celular, sonríe y ve la cifra exacta.)",
-     "como": "Sin hablar.",
-     "pantalla": "Celular con el reporte."
-    },
-    {
-     "t": "13–15 s",
-     "nombre": "Acción",
-     "digo": "Mándaselo al dueño que todavía pregunta.",
-     "como": "",
-     "pantalla": "Texto final."
-    }
-   ],
-   "links": {
-    "ig": "",
-    "tt": ""
-   },
-   "metricas": {},
-   "estado": "listo",
-   "formato": "Cómico",
-   "fecha": "",
-   "hora": "",
-   "textoPantalla": "TÍTULO FIJO: Si tienes vendedores, esta escena te la sabes · Si tienes vendedores, esta escena te la sabes · Mándaselo al dueño que todavía pregunta",
-   "edicion": "RETENCIÓN (30 nov): título fijo arriba desde el cuadro 0 hasta el segundo 3 o más: «Si tienes vendedores, esta escena te la sabes». Segundo 1: tú de dueño preguntando, ya en movimiento. Plano: de pie, pecho para arriba, la cara en la mitad de arriba. Subtítulos de 3-5 palabras debajo de la cara (nunca una palabra suelta). Algo cambia cada 2-3 s. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 15 s. | Antes: Tú haces todos los personajes con cambio de gorra o de plano. 15 s máximo.",
-   "stories": "",
-   "descripcion": "Si tienes vendedores, esta escena te la sabes 😅 ¿Cuánto se vendió hoy?\n\nMándaselo al dueño que todavía pregunta.\n\n#negocios #emprendimiento #humor",
-   "notas": "Radar 23 nov: para el jueves 26 nov.\nFuente: MÁSTER del 16 nov 2026 (00-Estrategia/marca-personal/06_MASTER_16nov.md), guion 5 (humor), ajustado a la sección 7: el máster cerraba con “Etiqueta al dueño que todavía pregunta”; la fórmula de humor pide “mándaselo a…”, así que quedó “Mándaselo al dueño que todavía pregunta” (puedes volver a “Etiqueta” si prefieres).\nRadar del 18 nov 2026 (01-Calendario/radar-semanal/2026-11-16.md). Fecha propuesta: jueves 26 nov.",
-   "objetivo": "Cómico del jueves: se comparte entre dueños con vendedores. Sin solución; la acción es “mándaselo a…”.",
-   "duracion": "15 s",
-   "pilar": "IA para negocios",
-   "angulo": "",
-   "id": "m5-ret",
-   "n": 52,
-   "titulo": "Máster 5 · “¿Cuánto se vendió hoy?” (sketch)",
-   "gancho": "Si tienes vendedores, esta escena te la sabes.",
-   "cat": "Carencia",
-   "etapa": "TOFU",
-   "jornada": 11,
-   "reemplaza": "m5"
-  },
-  {
-   "id": "t-whatsapp-11pm-v2-ret",
-   "n": 67,
-   "titulo": "B-roll · ¿Contestas el WhatsApp a las 11 de la noche?",
-   "pilar": "IA para negocios",
-   "angulo": "",
-   "formato": "B-roll con texto",
-   "objetivo": "B-roll de problema. El valor va en pantalla; el detalle, en el caption.",
-   "duracion": "8–12 s",
-   "gancho": "¿Contestas el WhatsApp a las 11 p. m.?",
-   "ganchos": [
-    {
-     "tipo": "Pantalla 1",
-     "txt": "¿Contestas el WhatsApp a las 11 p. m.?"
-    },
-    {
-     "tipo": "Pantalla 2",
-     "txt": "Y crees que es normal"
-    }
-   ],
-   "escenas": [
-    {
-     "t": "0–3 s",
-     "nombre": "Gancho",
-     "digo": "",
-     "como": "De noche: tú en el sofá o en la cama con el celular encendido, la toma ya en movimiento.",
-     "pantalla": "TÍTULO FIJO: ¿Contestas el WhatsApp a las 11 p. m.?"
-    },
-    {
-     "t": "3–6 s",
-     "nombre": "Re-gancho",
-     "digo": "",
-     "como": "Primer plano de la pantalla con chats (datos ocultos).",
-     "pantalla": "Y crees que es normal"
-    },
-    {
-     "t": "6–10 s",
-     "nombre": "Valor",
-     "digo": "",
-     "como": "Tú cansado, frotándote los ojos.",
-     "pantalla": "Te cuesta: tu descanso · los clientes que respondió otro primero"
-    },
-    {
-     "t": "10–12 s",
-     "nombre": "Cierre",
-     "digo": "",
-     "como": "Dejas el celular y apagas la luz.",
-     "pantalla": "Lo repetido lo puede contestar un sistema · Guárdalo"
-    }
-   ],
-   "textoPantalla": "TÍTULO FIJO: ¿Contestas el WhatsApp a las 11 p. m.? · ¿Contestas el WhatsApp a las 11 p. m.? · Y crees que es normal · Te cuesta: tu descanso · los clientes que respondió otro primero · Lo repetido lo puede contestar un sistema",
-   "edicion": "RETENCIÓN (30 nov): título fijo arriba desde el cuadro 0 hasta el segundo 3 o más: «¿Contestas el WhatsApp a las 11 p. m.?». Segundo 1: tú en la cama con la pantalla iluminándote la cara, la toma ya en movimiento. Plano: de pie, pecho para arriba, la cara en la mitad de arriba. Subtítulos de 3-5 palabras debajo de la cara (nunca una palabra suelta). Algo cambia cada 2-3 s. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 12 s. | Antes: Gancho en el primer cuadro, máximo 3 líneas por pantalla. Audio sugerido (TikTok CO, uso comercial permitido): “Stoic Solitude”, de Sabedoria.",
-   "stories": "",
-   "descripcion": "",
-   "estado": "listo",
-   "fecha": "",
-   "hora": "",
-   "notas": "Radar 23 nov: para el martes 15 dic.\nRadar del 18 nov 2026 (01-Calendario/radar-semanal/2026-11-16.md). Gancho nuevo #16 para la lista de Juliana. Tomas nuevas (nunca una toma ya publicada).",
-   "links": {
-    "ig": "",
-    "tt": ""
-   },
-   "metricas": {},
-   "cat": "Problema",
-   "etapa": "TOFU",
-   "reemplaza": "t-whatsapp-11pm-v2",
-   "jornada": 9
-  },
-  {
-   "id": "t-negocio-al-lado-v2-ret",
-   "n": 72,
-   "titulo": "B-roll · La IA no te va a quitar clientes",
-   "pilar": "IA para negocios",
-   "angulo": "",
-   "formato": "B-roll con texto",
-   "objetivo": "B-roll de creencia: contradice el miedo a la IA y lo lleva a la velocidad de respuesta.",
-   "duracion": "8–12 s",
-   "gancho": "La IA no te va a quitar clientes",
-   "ganchos": [
-    {
-     "tipo": "Pantalla 1",
-     "txt": "La IA no te va a quitar clientes"
-    },
-    {
-     "tipo": "Pantalla 2",
-     "txt": "Te los quita el negocio de al lado que contesta más rápido"
-    }
-   ],
-   "escenas": [
-    {
-     "t": "0–3 s",
-     "nombre": "Gancho",
-     "digo": "",
-     "como": "Caminando por la calle, frente a locales, toma en movimiento.",
-     "pantalla": "TÍTULO FIJO: La IA no te va a quitar clientes"
-    },
-    {
-     "t": "3–7 s",
-     "nombre": "Giro",
-     "digo": "",
-     "como": "Plano de un mostrador o una vitrina.",
-     "pantalla": "Te los quita el negocio de al lado que contesta más rápido"
-    },
-    {
-     "t": "7–10 s",
-     "nombre": "Valor",
-     "digo": "",
-     "como": "Tú respondiendo en el celular, rápido.",
-     "pantalla": "Responder en minutos, no al otro día"
-    },
-    {
-     "t": "10–12 s",
-     "nombre": "Cierre",
-     "digo": "",
-     "como": "Guardas el celular y sigues caminando.",
-     "pantalla": "Mándaselo al que contesta al otro día"
-    }
-   ],
-   "textoPantalla": "TÍTULO FIJO: La IA no te va a quitar clientes · La IA no te va a quitar clientes · Te los quita el negocio de al lado que contesta más rápido · Responder en minutos, no al otro día · Mándaselo al que contesta al otro día",
-   "edicion": "RETENCIÓN (30 nov): título fijo arriba desde el cuadro 0 hasta el segundo 3 o más: «La IA no te va a quitar clientes». Segundo 1: caminando frente a locales, toma en movimiento. Plano: de pie, pecho para arriba, la cara en la mitad de arriba. Subtítulos de 3-5 palabras debajo de la cara (nunca una palabra suelta). Algo cambia cada 2-3 s. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 12 s. | Antes: Audio sugerido (TikTok CO, uso comercial permitido): “Dame Hombro”, de LUCKY DREAM (la más usada en el muestreo de Colombia).",
-   "stories": "",
-   "descripcion": "",
-   "estado": "listo",
-   "fecha": "",
-   "hora": "",
-   "notas": "Radar 23 nov: para el martes 22 dic.\nRadar del 18 nov 2026 (01-Calendario/radar-semanal/2026-11-16.md). Gancho nuevo #17 para la lista de Juliana.",
-   "links": {
-    "ig": "",
-    "tt": ""
-   },
-   "metricas": {},
-   "cat": "Creencia",
-   "etapa": "TOFU",
-   "reemplaza": "t-negocio-al-lado-v2",
-   "jornada": 7
-  },
-  {
-   "id": "t-vacaciones-v2-ret",
-   "n": 73,
-   "titulo": "Cómico · Dime que eres dueño de negocio sin decirme que no te has tomado vacaciones",
-   "pilar": "IA para negocios",
-   "angulo": "",
-   "formato": "Cómico",
-   "objetivo": "Cómico de carencia (jueves). Situación que duele → remate, sin solución.",
-   "duracion": "12–15 s",
-   "gancho": "Dime que eres dueño de negocio sin decirme que no te has tomado vacaciones",
-   "ganchos": [
-    {
-     "tipo": "POV (A)",
-     "txt": "Dime que eres dueño de negocio sin decirme que no te has tomado vacaciones"
-    },
-    {
-     "tipo": "POV (B)",
-     "txt": "POV: por fin te vas de vacaciones y tienes un negocio"
-    }
-   ],
-   "escenas": [
-    {
-     "t": "0 s",
-     "nombre": "Texto de entrada",
-     "digo": "",
-     "como": "Solo texto desde el segundo 0.",
-     "pantalla": "TÍTULO FIJO: Dime que eres dueño de negocio sin decirme que no te has tomado vacaciones"
-    },
-    {
-     "t": "1–4 s",
-     "nombre": "Escena 1",
-     "digo": "(al teléfono) ¿Cuánto se vendió hoy?",
-     "como": "Tú en modo vacaciones (gafas de sol, toalla al hombro) con el celular pegado.",
-     "pantalla": "Plano 1"
-    },
-    {
-     "t": "4–7 s",
-     "nombre": "Escena 2",
-     "digo": "No, no, la llave está donde siempre…",
-     "como": "Otro celular en la otra mano.",
-     "pantalla": "Plano 2"
-    },
-    {
-     "t": "7–10 s",
-     "nombre": "Escena 3",
-     "digo": "Ya voy, ya voy… (sin soltar el celular)",
-     "como": "Voz fuera de cámara: “¿Te vas a meter al agua o qué?”",
-     "pantalla": "Plano 3"
-    },
-    {
-     "t": "10–13 s",
-     "nombre": "Remate",
-     "digo": "(a cámara) Estoy descansando.",
-     "como": "Mirada al lente, sonrisa forzada, el celular vibrando.",
-     "pantalla": "Texto: “descansando” 🙃"
-    },
-    {
-     "t": "13–15 s",
-     "nombre": "Cierre",
-     "digo": "",
-     "como": "—",
-     "pantalla": "Mándaselo a ese amigo que tiene negocio"
-    }
-   ],
-   "textoPantalla": "TÍTULO FIJO: Dime que eres dueño de negocio sin decirme que no te has tomado vacaciones · Dime que eres dueño de negocio sin decirme que no te has tomado vacaciones · “descansando” 🙃 · Mándaselo a ese amigo que tiene negocio",
-   "edicion": "RETENCIÓN (30 nov): título fijo arriba desde el cuadro 0 hasta el segundo 3 o más: «Dime que eres dueño de negocio sin decirme que no te has tomado vacaciones». Segundo 1: tú con gafas de sol y toalla, con el celular pegado a la oreja. Plano: de pie, pecho para arriba, la cara en la mitad de arriba. Subtítulos de 3-5 palabras debajo de la cara (nunca una palabra suelta). Algo cambia cada 2-3 s. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 15 s. Cómico o B-roll: el título puede ser una línea de meme más larga, pero que se lea en 2 s. | Antes: Cortes rápidos (cada 3 s). Audio sugerido: “La Mujer del Pelotero” o el audio cómico que esté sonando ese día (revisar uso comercial en TikTok).",
-   "stories": "",
-   "descripcion": "",
-   "estado": "listo",
-   "fecha": "",
-   "hora": "",
-   "notas": "Radar 23 nov: para el jueves 3 dic.\nRadar del 18 nov 2026 (01-Calendario/radar-semanal/2026-11-16.md). Necesita una segunda persona para la voz fuera de cámara (Juliana). Fecha propuesta: jueves 3 dic.",
-   "links": {
-    "ig": "",
-    "tt": ""
-   },
-   "metricas": {},
-   "cat": "Carencia",
-   "etapa": "TOFU",
-   "reemplaza": "t-vacaciones-v2",
-   "jornada": 10
-  },
-  {
-   "pilar": "IA para negocios",
-   "angulo": "",
-   "objetivo": "B-roll de tendencia. El valor va en pantalla; el detalle, en el caption.",
-   "duracion": "10–13 s",
-   "ganchos": [
-    {
-     "tipo": "Pantalla 1",
-     "txt": "Deja de escribirle a ChatGPT. Háblale."
-    },
-    {
-     "tipo": "Pantalla 2",
-     "txt": "Ya escribe mientras hablas (gratis)"
-    }
-   ],
-   "escenas": [
-    {
-     "t": "0–3 s",
-     "nombre": "Gancho",
-     "digo": "",
-     "como": "Tú caminando por la calle con el celular, hablándole. La toma ya en movimiento.",
-     "pantalla": "TÍTULO FIJO: Deja de escribirle a ChatGPT. Háblale."
-    },
-    {
-     "t": "3–6 s",
-     "nombre": "Re-gancho",
-     "digo": "",
-     "como": "Primer plano del celular con el texto apareciendo mientras hablas (dictado en vivo).",
-     "pantalla": "Ya escribe mientras hablas · Gratis, en todos los planes"
-    },
-    {
-     "t": "6–10 s",
-     "nombre": "Valor",
-     "digo": "",
-     "como": "Tú en el carro estacionado o en la tienda, hablándole al celular.",
-     "pantalla": "Dicta el cierre del día y pide el resumen · Dicta la respuesta a un cliente y pide que la ordene"
-    },
-    {
-     "t": "10–13 s",
-     "nombre": "Cierre",
-     "digo": "",
-     "como": "Guardas el celular y sigues caminando.",
-     "pantalla": "Ya no hay límite de 10 minutos · Guárdalo"
-    }
-   ],
-   "textoPantalla": "TÍTULO FIJO: Deja de escribirle a ChatGPT. Háblale. · Deja de escribirle a ChatGPT. Háblale. · Ya escribe mientras hablas · Gratis, en todos los planes · Dicta el cierre del día y pide el resumen · Dicta la respuesta a un cliente · Ya no hay límite de 10 minutos · Guárdalo",
-   "edicion": "RETENCIÓN (30 nov): título fijo arriba desde el cuadro 0 hasta el segundo 3 o más: «Deja de escribirle a ChatGPT. Háblale.». Segundo 1: tú caminando y hablándole al celular, toma en movimiento. Plano: de pie, pecho para arriba, la cara en la mitad de arriba. Subtítulos de 3-5 palabras debajo de la cara (nunca una palabra suelta). Algo cambia cada 2-3 s. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 13 s. | Antes: Gancho en el primer cuadro, máximo 3 líneas por pantalla. Tomas nuevas (nunca una ya publicada). Audio: elegir uno en tendencia dentro de Instagram (esta semana no hubo datos de TikTok).",
-   "stories": "",
-   "descripcion": "Deja de escribirle a ChatGPT: ahora escribe mientras le hablas, gratis 🎙️\n\nDesde el 18 de noviembre el dictado en vivo de ChatGPT está en todos los planes, también en el gratis, y ya no tiene el límite de 10 minutos.\n\nDos usos para tu negocio:\n1. Al cerrar, dicta cómo fue el día y pídele el resumen.\n2. Dicta la respuesta a un cliente como te salga y pídele que la ordene.\n\nGuárdalo para probarlo hoy.\n\n#ChatGPT #InteligenciaArtificial #Productividad",
-   "estado": "listo",
-   "fecha": "",
-   "hora": "",
-   "links": {
-    "ig": "",
-    "tt": ""
-   },
-   "metricas": {},
-   "etapa": "TOFU",
-   "id": "t-dictado-chatgpt-ret",
-   "n": 86,
-   "titulo": "B-roll · Deja de escribirle a ChatGPT. Háblale",
-   "formato": "B-roll con texto",
-   "cat": "Tendencia",
-   "gancho": "Deja de escribirle a ChatGPT. Háblale.",
-   "notas": "Radar 23 nov: para el sábado 19 dic.\nRadar 23 nov: para el sábado 19 dic (B-roll · tendencia) o antes si hay hueco. Gancho nuevo #20 para la lista de Juliana. FUENTE (confianza alta, oficial): notas de versión de ChatGPT, 18 nov 2026, https://help.openai.com/en/articles/6825453-chatgpt-release-notes (Live Dictation en todos los planes, iOS, Android, web y escritorio; sin el límite de 10 minutos).",
-   "jornada": 6,
-   "reemplaza": "t-dictado-chatgpt"
-  },
-  {
    "id": "t-claude-reuniones-v2-ret",
    "n": 81,
    "pilar": "IA para negocios",
@@ -2051,88 +1676,6 @@
    "descripcion": "",
    "notas": "Radar 23 nov: para el sábado 12 dic.\nRadar 23 nov: para el sábado 12 dic (B-roll · tendencia). Actualiza el guion del 18 nov. FUENTE (confianza alta, oficial): https://claude.com/resources/articles/claude-meetings y https://support.claude.com/en/articles/18325154-use-claude-meetings (beta en Team y Enterprise; por ahora solo Google Meet; notas y transcripciones gratis durante la beta). Lo de grabar mis llamadas es real (Granola, desde el 12 nov). Gancho #18 de la lista de Juliana.",
    "reemplaza": "t-claude-reuniones-v2"
-  },
-  {
-   "id": "t-claude-apps-escritorio-ret",
-   "n": 87,
-   "titulo": "B-roll · Claude ya instala tus apps en el computador",
-   "pilar": "Herramientas IA",
-   "angulo": "",
-   "formato": "B-roll con texto",
-   "objetivo": "Tendencia (sábado): novedad oficial del 24 nov, en todos los planes. Se guarda.",
-   "duracion": "15–25 s",
-   "gancho": "Mi app hecha con Claude ya tiene ícono 🖥️",
-   "ganchos": [
-    {
-     "tipo": "Resultado primero",
-     "txt": "Mi app hecha con Claude ya tiene ícono 🖥️"
-    },
-    {
-     "tipo": "Curiosidad",
-     "txt": "Claude ya instala tus apps en el computador"
-    }
-   ],
-   "escenas": [
-    {
-     "t": "0–3 s",
-     "nombre": "Resultado",
-     "digo": "Mi app hecha con Claude ya tiene ícono 🖥️",
-     "como": "Sin voz (o voz en off opcional).",
-     "pantalla": "TÍTULO FIJO: Mi app hecha con Claude ya tiene ícono 🖥️ · Doble clic al ícono en la barra de tareas y la app se abre."
-    },
-    {
-     "t": "3–6 s",
-     "nombre": "Contexto",
-     "digo": "Antes vivía en una pestaña del navegador.",
-     "como": "",
-     "pantalla": "La misma app perdida entre pestañas."
-    },
-    {
-     "t": "6–12 s",
-     "nombre": "Cómo",
-     "digo": "Clic derecho → \"Instalar como app\" → confirmar.",
-     "como": "Pantalla real de Claude para Windows.",
-     "pantalla": "Grabación de pantalla del menú."
-    },
-    {
-     "t": "12–16 s",
-     "nombre": "Mensaje",
-     "digo": "Tiene su propia ventana, como cualquier programa.",
-     "como": "",
-     "pantalla": "La app abierta en su ventana."
-    },
-    {
-     "t": "16–19 s",
-     "nombre": "Dato",
-     "digo": "Mac y Windows · todos los planes, también el gratis (beta).",
-     "como": "",
-     "pantalla": "Texto chico abajo."
-    },
-    {
-     "t": "19–22 s",
-     "nombre": "Acción",
-     "digo": "Guárdalo para cuando hagas la tuya.",
-     "como": "",
-     "pantalla": "Texto: GUÁRDALO 📌"
-    }
-   ],
-   "textoPantalla": "TÍTULO FIJO: Mi app hecha con Claude ya tiene ícono 🖥️ · Mi app hecha con Claude ya tiene ícono 🖥️ · Clic derecho → Instalar como app · Mac y Windows · todos los planes (beta) · Guárdalo",
-   "edicion": "RETENCIÓN (30 nov): título fijo arriba desde el cuadro 0 hasta el segundo 3 o más: «Mi app hecha con Claude ya tiene ícono 🖥️». Segundo 1: el doble clic al ícono y la app abriéndose. Plano: de pie, pecho para arriba, la cara en la mitad de arriba. Subtítulos de 3-5 palabras debajo de la cara (nunca una palabra suelta). Algo cambia cada 2-3 s. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 20 s. Cómico o B-roll: el título puede ser una línea de meme más larga, pero que se lea en 2 s. | Antes: B-roll: primer cuadro en movimiento (el doble clic), máx. 3 líneas por pantalla. ANTES de grabar: confirmar qué app de Felipe es un artifact de Claude (p. ej. La Bóveda de Prompts) y probar que se instala. Las hechas desde plantillas de Docs, Slides o Sheets no se pueden instalar.",
-   "stories": "",
-   "descripcion": "",
-   "estado": "listo",
-   "fecha": "",
-   "hora": "",
-   "notas": "Radar 30 nov: para el sábado 19 dic. Fuente (alta): https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app · notas de versión del 24 nov: https://docs.anthropic.com/en/release-notes/claude-apps . Necesita Claude para Mac o Windows actualizado, internet y la sesión abierta. Sin palabra clave (el 8 dic ya usa CONSTRUIR).",
-   "links": {
-    "ig": "",
-    "tt": ""
-   },
-   "metricas": {},
-   "cat": "Tendencia",
-   "etapa": "TOFU",
-   "jornada": 8,
-   "reemplaza": "t-claude-apps-escritorio"
   },
   {
    "id": "t-ia-grandes-ret",
@@ -2497,7 +2040,7 @@
    "edicion": "PRUEBA DE GANCHO: graba el gancho A (el del guion) y el B probado («Mi secreto peor guardado: tengo siete apartamentos y voy solo dos veces por semana.»). Juli exporta 2 versiones que solo cambian los primeros 3 s (con su título fijo cada una). La B sale como Reel de prueba; a las 24-48 h gana la de menor tasa de omisión. RETENCIÓN (30 nov): título fijo arriba desde el cuadro 0 hasta el segundo 3 o más: «7 Airbnb y voy 2 veces por semana». Segundo 1: caminando con las llaves en la mano frente a la puerta de un apartamento. Plano: de pie, pecho para arriba, la cara en la mitad de arriba. Subtítulos de 3-5 palabras debajo de la cara (nunca una palabra suelta). Algo cambia cada 2-3 s. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 30–33 s. | Antes: Grabar: 2-3 versiones del gancho (A y B) y quedarse con la más natural. Arrancar hablando en el primer cuadro, de pie, mirando al lente. Cambio de plano cada 3-5 s y subtítulos grandes (reglas para Juliana).",
    "stories": "El CRM por dentro (datos ocultos).",
    "descripcion": "Si tienes un Airbnb, vives pegado al celular: así manejo 7 apartamentos yendo 2 veces por semana con automatización 🏡\n\nAntes iba todos los días: avisarle a la limpieza, contestarle al huésped a las 11 de la noche, revisar que todo estuviera listo.\n\nHoy el aviso de limpieza le llega solo al personal, los huéspedes reciben sus instrucciones solos y yo veo todo en un tablero que parece un videojuego. No contraté a nadie más: primero ordenamos cómo se trabaja y después lo automaticé.\n\nMándaselo a alguien con un Airbnb que vive pegado al celular.\n\n#airbnb #anfitrion #automatizacion",
-   "notas": "Radar 23 nov: sale de la lista de grabación. El tema (7 apartamentos) ya lo cubre el video de Juliana del 25 nov («10 mensajes automatizados con Claude para Airbnb»); no publicar los dos seguidos.\nFuente: MÁSTER del 16 nov 2026 (00-Estrategia/marca-personal/06_MASTER_16nov.md), guion 2 (fuerte, ya en 7 bloques). Reemplaza al guion 44.\n⚠️ El máster dice 5 apartamentos, pero el 8 nov confirmaste que son 7 (“el 5 era un error”) y así está en el banco de cifras, así que aquí dice siete. Si de verdad son 5, se cambia.\nOjo: el guion 27 (7 Airbnb con bots) es casi el mismo tema; no publicar los dos. El Eje Homes aparece solo como caso: sin direcciones, códigos de chapas, datos de huéspedes ni nombre o teléfono de la persona del aseo.\nRadar del 18 nov 2026 (01-Calendario/radar-semanal/2026-11-16.md). Fecha propuesta: viernes 20 nov (Felipe lo graba con Juli ese día).",
+   "notas": "Radar 23 nov: sale de la lista de grabación. El tema (7 apartamentos) ya lo cubre el video de Juliana del 25 nov («10 mensajes automatizados con Claude para Airbnb»); no publicar los dos seguidos.\nFuente: MÁSTER del 16 nov 2026 (00-Estrategia/marca-personal/06_MASTER_16nov.md), guion 2 (fuerte, ya en 7 bloques). Reemplaza al guion 44.\n⚠️ El máster dice 5 apartamentos, pero el 8 nov confirmaste que son 7 (“el 5 era un error”) y así está en el banco de cifras, así que aquí dice siete. Si de verdad son 5, se cambia.\nOjo: el guion 27 (7 Airbnb con bots) es casi el mismo tema; no publicar los dos. El Eje Homes aparece solo como caso: sin direcciones, códigos de chapas, datos de huéspedes ni nombre o teléfono de la persona del aseo.\nRadar del 18 nov 2026 (01-Calendario/radar-semanal/2026-11-16.md). Fecha propuesta: viernes 20 nov (Felipe lo graba con Juli ese día).\n\nJornada del 1 dic: #12 · sale dom 27.",
    "objetivo": "Caso fuerte (7 bloques) con el negocio propio. Es el tipo de reel que más seguidores trajo (Airbnb: 1 cada 257 vistas).",
    "duracion": "30–33 s",
    "pilar": "IA para negocios",
@@ -2511,7 +2054,8 @@
    ],
    "n": 44,
    "cat": "Resultado",
-   "etapa": "TOFU"
+   "etapa": "TOFU",
+   "jornada": 12
   },
   {
    "ganchos": [
@@ -2585,7 +2129,7 @@
    "edicion": "PRUEBA DE GANCHO: graba el gancho A (el del guion) y el B probado («Un CRM que parece videojuego. Lo hice con Claude, sin saber programar.»). Juli exporta 2 versiones que solo cambian los primeros 3 s (con su título fijo cada una). La B sale como Reel de prueba; a las 24-48 h gana la de menor tasa de omisión. RETENCIÓN (30 nov): título fijo arriba desde el cuadro 0 hasta el segundo 3 o más: «Un CRM que parece videojuego 🎮». Segundo 1: la pantalla del CRM tipo videojuego en el celular, pegada al lente. Plano: de pie, pecho para arriba, la cara en la mitad de arriba. Subtítulos de 3-5 palabras debajo de la cara (nunca una palabra suelta). Algo cambia cada 2-3 s. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 25–28 s. | Antes: Grabar: 2-3 versiones del gancho (A y B) y quedarse con la más natural. Arrancar hablando en el primer cuadro, de pie, mirando al lente. Cambio de plano cada 3-5 s y subtítulos grandes (reglas para Juliana).",
    "stories": "",
    "descripcion": "Tu equipo no lee tablas: por eso le pedí a la inteligencia artificial un CRM que parece un videojuego 🎮\n\nLe mandas un Excel a tu personal y nadie lo abre; te terminan preguntando todo por WhatsApp. Así quedó: cada apartamento es un edificio. Si hay huésped, se ve. Si toca limpieza, se ve.\n\nUn sistema que nadie usa no sirve, y este sí lo usan.\n\nMándaselo al que todavía maneja su equipo con un Excel.\n\n#automatizacion #negocios #crm",
-   "notas": "Radar 23 nov: para el domingo 13 dic.\nFuente: MÁSTER del 16 nov 2026 (00-Estrategia/marca-personal/06_MASTER_16nov.md), guion 6 (fuerte, ya en 7 bloques).\nOjo: es el mismo CRM del video animado de Ciudad Nido (publicado el 12 nov). Aquí va material nuevo: tú a cámara y la pantalla real, nunca clips del animado. El Eje Homes aparece solo como caso: sin direcciones, códigos de chapas, datos de huéspedes ni nombre o teléfono de la persona del aseo.\nRadar del 18 nov 2026 (01-Calendario/radar-semanal/2026-11-16.md). Fecha propuesta: miércoles 25 nov.",
+   "notas": "Radar 23 nov: para el domingo 13 dic.\nFuente: MÁSTER del 16 nov 2026 (00-Estrategia/marca-personal/06_MASTER_16nov.md), guion 6 (fuerte, ya en 7 bloques).\nOjo: es el mismo CRM del video animado de Ciudad Nido (publicado el 12 nov). Aquí va material nuevo: tú a cámara y la pantalla real, nunca clips del animado. El Eje Homes aparece solo como caso: sin direcciones, códigos de chapas, datos de huéspedes ni nombre o teléfono de la persona del aseo.\nRadar del 18 nov 2026 (01-Calendario/radar-semanal/2026-11-16.md). Fecha propuesta: miércoles 25 nov.\n\nJornada del 1 dic: #7 · sale dom 20.",
    "objetivo": "Caso fuerte (7 bloques): sistema propio en pantalla real.",
    "duracion": "25–28 s",
    "pilar": "IA para negocios",
@@ -2596,11 +2140,11 @@
    "gancho": "Tu equipo no lee tablas. Por eso le pedí a Claude un CRM que parece un videojuego.",
    "cat": "Resultado",
    "etapa": "TOFU",
-   "jornada": 4,
    "reemplaza": [
     "m6-ret",
     "m6"
-   ]
+   ],
+   "jornada": 7
   },
   {
    "ganchos": [
@@ -2755,7 +2299,7 @@
    "edicion": "PRUEBA DE GANCHO: graba el gancho A (el del guion) y el B probado («Deja de meterle IA a todo. En serio.»). Juli exporta 2 versiones que solo cambian los primeros 3 s (con su título fijo cada una). La B sale como Reel de prueba; a las 24-48 h gana la de menor tasa de omisión. RETENCIÓN (30 nov): título fijo arriba desde el cuadro 0 hasta el segundo 3 o más: «IA + negocio desordenado = más desorden». Segundo 1: tiras sobre la mesa un cuaderno lleno de tachones. Plano: de pie, pecho para arriba, la cara en la mitad de arriba. Subtítulos de 3-5 palabras debajo de la cara (nunca una palabra suelta). Algo cambia cada 2-3 s. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 20–25 s. | Antes: Grabar: 2-3 versiones del gancho (A y B) y quedarse con la más natural. Arrancar hablando en el primer cuadro, de pie, mirando al lente. Cambio de plano cada 3-5 s y subtítulos grandes (reglas para Juliana).",
    "stories": "",
    "descripcion": "Si le metes inteligencia artificial a tu negocio desordenado, lo vas a empeorar. Opinión impopular 👇\n\nSi tus ventas están en un cuaderno, una IA solo te va a dar el mismo desorden, pero más rápido. En la tienda que ayudé no empezamos con IA: primero definimos cómo se anota una venta y después lo automatizamos.\n\nPrimero se ordena, después se automatiza.\n\nMándaselo a ese amigo que quiere meterle IA a todo.\n\n#inteligenciaartificial #negocios #emprendimiento",
-   "notas": "Radar 23 nov: para el viernes 11 dic.\nFuente: MÁSTER del 16 nov 2026 (00-Estrategia/marca-personal/06_MASTER_16nov.md), guion 4 (opinión), pasado a su versión corta (sección 7: gancho contrario → por qué todos lo creen → por qué falla, con mi prueba → qué hacer → acción). La frase “Te venden la IA como si arreglara todo sola” es nueva (el bloque “por qué todos lo creen” no estaba en el original); cámbiala si no suena a ti.\nRadar del 18 nov 2026 (01-Calendario/radar-semanal/2026-11-16.md). Fecha propuesta: domingo 6 dic.",
+   "notas": "Radar 23 nov: para el viernes 11 dic.\nFuente: MÁSTER del 16 nov 2026 (00-Estrategia/marca-personal/06_MASTER_16nov.md), guion 4 (opinión), pasado a su versión corta (sección 7: gancho contrario → por qué todos lo creen → por qué falla, con mi prueba → qué hacer → acción). La frase “Te venden la IA como si arreglara todo sola” es nueva (el bloque “por qué todos lo creen” no estaba en el original); cámbiala si no suena a ti.\nRadar del 18 nov 2026 (01-Calendario/radar-semanal/2026-11-16.md). Fecha propuesta: domingo 6 dic.\n\nJornada del 1 dic: #14 · sale semana del 4 ene.",
    "objetivo": "Opinión del domingo. Genera comentarios y envíos.",
    "duracion": "25–30 s",
    "pilar": "IA para negocios",
@@ -2766,11 +2310,11 @@
    "gancho": "Si le metes IA a tu negocio desordenado, lo vas a empeorar.",
    "cat": "Creencia",
    "etapa": "TOFU",
-   "jornada": 5,
    "reemplaza": [
     "m4-ret",
     "m4"
-   ]
+   ],
+   "jornada": 14
   },
   {
    "pilar": "IA para negocios",
@@ -2922,7 +2466,7 @@
    "estado": "listo",
    "fecha": "",
    "hora": "",
-   "notas": "Estructura: Gancho → Lo que te llevas → Problema → Solución + regalo (enfoque «IA que consigue cosas», 6 nov 2026).\nRegalo: comenta PILOTO → BONXAI lo entrega por DM después de que te sigan. El texto del regalo no va aquí (este repo es público): está en 02-Contenido/Instagram/Reels/guiones-app-nov-2026-v2-regalos.md del PC.\nOjo: tapar la IP del servidor, rutas y cualquier archivo .env. No mostrar el bot de alertas con datos privados.",
+   "notas": "Estructura: Gancho → Lo que te llevas → Problema → Solución + regalo (enfoque «IA que consigue cosas», 6 nov 2026).\nRegalo: comenta PILOTO → BONXAI lo entrega por DM después de que te sigan. El texto del regalo no va aquí (este repo es público): está en 02-Contenido/Instagram/Reels/guiones-app-nov-2026-v2-regalos.md del PC.\nOjo: tapar la IP del servidor, rutas y cualquier archivo .env. No mostrar el bot de alertas con datos privados.\n\nJornada del 1 dic: #9 · sale mié 23.",
    "links": {
     "ig": "",
     "tt": ""
@@ -2930,11 +2474,11 @@
    "metricas": {},
    "cat": "Resultado",
    "etapa": "TOFU",
-   "jornada": 2,
    "reemplaza": [
     "g26-ret",
     "g26"
-   ]
+   ],
+   "jornada": 9
   },
   {
    "id": "g23-ret2",
@@ -3327,8 +2871,7 @@
    "reemplaza": [
     "t-chatgpt-negocios-v2-ret",
     "t-chatgpt-negocios-v2"
-   ],
-   "jornada": 3
+   ]
   },
   {
    "id": "t-calendario-adviento-regalo-ret2",
@@ -3416,12 +2959,12 @@
    "textoPantalla": "TÍTULO FIJO: Su regalo de diciembre, listo 🎁 · Su regalo de diciembre, listo · 24 regalos, uno por día · Sin trampa · Fotos, voz, juegos… y una carta · Sin saber programar · Y si empiezas tarde… · Comenta REGALO",
    "edicion": "PRUEBA DE GANCHO: graba el gancho A (el del guion) y el B probado («Le hice a mi pareja un calendario de Adviento con Claude.»). Juli exporta 2 versiones que solo cambian los primeros 3 s (con su título fijo cada una). La B sale como Reel de prueba; a las 24-48 h gana la de menor tasa de omisión. RETENCIÓN (30 nov): título fijo arriba desde el cuadro 0 hasta el segundo 3 o más: «Su regalo de diciembre, listo 🎁». Segundo 1: arriba, el álbum de estampillas abriéndose (pantalla dividida). Plano: de pie, pecho para arriba, la cara en la mitad de arriba. Subtítulos de 3-5 palabras debajo de la cara (nunca una palabra suelta). Algo cambia cada 2-3 s. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 32–35 s. | Antes: Estilo Pantalla dividida (video-editor-architect). Grabar CRUDO: sin subtítulos, sin música, sin cortes. Si te equivocas, repite la frase completa. No decir 'hoy' ni 'mañana'.",
    "descripcion": "",
-   "notas": "Guion completo, caption y DM en la carpeta del PC: 02-Contenido/Instagram/Reels/videos hablando/Calendario Adviento - REGALO/. Lo edita Claude.",
-   "jornada": 1,
+   "notas": "Guion completo, caption y DM en la carpeta del PC: 02-Contenido/Instagram/Reels/videos hablando/Calendario Adviento - REGALO/. Lo edita Claude.\n\nJornada del 1 dic: #1 · sale mié 9 dic o antes.",
    "reemplaza": [
     "t-calendario-adviento-regalo-ret",
     "t-calendario-adviento-regalo"
-   ]
+   ],
+   "jornada": 1
   },
   {
    "ganchos": [
@@ -3509,38 +3052,6 @@
    ]
   },
   {
-   "id": "t-pov-todo-ret2",
-   "n": 74,
-   "titulo": "POV: eres el dueño, el contador, el que contesta el WhatsApp y el que abre a las 7",
-   "pilar": "IA para negocios",
-   "angulo": "",
-   "formato": "POV con conocimiento",
-   "objetivo": "",
-   "duracion": "",
-   "gancho": "POV: eres el dueño, el contador, el que contesta el WhatsApp y el que abre a las 7",
-   "ganchos": [],
-   "escenas": [],
-   "textoPantalla": "TÍTULO FIJO: POV: eres el dueño… y todo lo demás",
-   "edicion": "RETENCIÓN (30 nov): al escribir el guion, título fijo «POV: eres el dueño… y todo lo demás» y segundo 1: tú abriendo la reja a las 7 con el celular sonando. Plano de pie, pecho para arriba. Hablado de 20-30 s; B-roll con escena nueva (no el portátil con luz morada). Desde el 1 dic es POV con conocimiento: la situación graciosa abre y encima va un tip real (qué delegar primero).",
-   "stories": "",
-   "descripcion": "",
-   "estado": "idea",
-   "fecha": "",
-   "hora": "",
-   "notas": "Idea del banco TOFU del máster (18 nov 2026). Falta el guion completo con la fórmula de 7 bloques o su versión corta.",
-   "links": {
-    "ig": "",
-    "tt": ""
-   },
-   "metricas": {},
-   "cat": "Carencia",
-   "etapa": "TOFU",
-   "reemplaza": [
-    "t-pov-todo-ret",
-    "t-pov-todo"
-   ]
-  },
-  {
    "id": "pov-chatgpt-igual",
    "n": 89,
    "titulo": "POV · ChatGPT te responde lo mismo que a todo el mundo",
@@ -3595,12 +3106,13 @@
    "estado": "listo",
    "fecha": "",
    "hora": "",
-   "notas": "",
+   "notas": "\n\nJornada del 1 dic: #5 · sale vie 18.",
    "links": {
     "ig": "",
     "tt": ""
    },
-   "metricas": {}
+   "metricas": {},
+   "jornada": 5
   },
   {
    "id": "pov-whatsapp-precio",
@@ -3719,12 +3231,580 @@
    "estado": "listo",
    "fecha": "",
    "hora": "",
-   "notas": "",
+   "notas": "\n\nJornada del 1 dic: #13 · sale lun 28 (y fijarlo en el perfil).",
    "links": {
     "ig": "",
     "tt": ""
    },
-   "metricas": {}
+   "metricas": {},
+   "jornada": 13
+  },
+  {
+   "pilar": "IA para negocios",
+   "angulo": "",
+   "objetivo": "B-roll de tendencia. El valor va en pantalla; el detalle, en el caption.",
+   "duracion": "10–13 s",
+   "ganchos": [
+    {
+     "tipo": "B probado · [Herramienta] ya puede [tarea concreta] (@sanmunoz.ia, 8×)",
+     "txt": "ChatGPT ya escribe mientras le hablas."
+    },
+    {
+     "tipo": "Pantalla 1",
+     "txt": "Deja de escribirle a ChatGPT. Háblale."
+    },
+    {
+     "tipo": "Pantalla 2",
+     "txt": "Ya escribe mientras hablas (gratis)"
+    }
+   ],
+   "escenas": [
+    {
+     "t": "0–3 s",
+     "nombre": "Gancho",
+     "digo": "",
+     "como": "Tú caminando por la calle con el celular, hablándole. La toma ya en movimiento.",
+     "pantalla": "TÍTULO FIJO: Deja de escribirle a ChatGPT. Háblale."
+    },
+    {
+     "t": "3–6 s",
+     "nombre": "Re-gancho",
+     "digo": "",
+     "como": "Primer plano del celular con el texto apareciendo mientras hablas (dictado en vivo).",
+     "pantalla": "Ya escribe mientras hablas · Gratis, en todos los planes"
+    },
+    {
+     "t": "6–10 s",
+     "nombre": "Valor",
+     "digo": "",
+     "como": "Tú en el carro estacionado o en la tienda, hablándole al celular.",
+     "pantalla": "Dicta el cierre del día y pide el resumen · Dicta la respuesta a un cliente y pide que la ordene"
+    },
+    {
+     "t": "10–13 s",
+     "nombre": "Cierre",
+     "digo": "",
+     "como": "Guardas el celular y sigues caminando.",
+     "pantalla": "Ya no hay límite de 10 minutos · Guárdalo"
+    }
+   ],
+   "textoPantalla": "TÍTULO FIJO: Deja de escribirle a ChatGPT. Háblale. · Deja de escribirle a ChatGPT. Háblale. · Ya escribe mientras hablas · Gratis, en todos los planes · Dicta el cierre del día y pide el resumen · Dicta la respuesta a un cliente · Ya no hay límite de 10 minutos · Guárdalo",
+   "edicion": "PRUEBA DE GANCHO: el gancho A es el título fijo de siempre; el B es «ChatGPT ya escribe mientras le hablas.». En B-roll y cómicos solo cambia el texto del primer cuadro (y en el cómico, la primera escena si hace falta): Juli exporta las 2 versiones y la B sale como Reel de prueba. Gana la de menor tasa de omisión. RETENCIÓN (30 nov): título fijo arriba desde el cuadro 0 hasta el segundo 3 o más: «Deja de escribirle a ChatGPT. Háblale.». Segundo 1: tú caminando y hablándole al celular, toma en movimiento. Plano: de pie, pecho para arriba, la cara en la mitad de arriba. Subtítulos de 3-5 palabras debajo de la cara (nunca una palabra suelta). Algo cambia cada 2-3 s. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 13 s. | Antes: Gancho en el primer cuadro, máximo 3 líneas por pantalla. Tomas nuevas (nunca una ya publicada). Audio: elegir uno en tendencia dentro de Instagram (esta semana no hubo datos de TikTok).",
+   "stories": "",
+   "descripcion": "Deja de escribirle a ChatGPT: ahora escribe mientras le hablas, gratis 🎙️\n\nDesde el 18 de noviembre el dictado en vivo de ChatGPT está en todos los planes, también en el gratis, y ya no tiene el límite de 10 minutos.\n\nDos usos para tu negocio:\n1. Al cerrar, dicta cómo fue el día y pídele el resumen.\n2. Dicta la respuesta a un cliente como te salga y pídele que la ordene.\n\nGuárdalo para probarlo hoy.\n\n#ChatGPT #InteligenciaArtificial #Productividad",
+   "estado": "listo",
+   "fecha": "",
+   "hora": "",
+   "links": {
+    "ig": "",
+    "tt": ""
+   },
+   "metricas": {},
+   "etapa": "TOFU",
+   "id": "t-dictado-chatgpt-ret3",
+   "n": 86,
+   "titulo": "B-roll · Deja de escribirle a ChatGPT. Háblale",
+   "formato": "B-roll con texto",
+   "cat": "Tendencia",
+   "gancho": "Deja de escribirle a ChatGPT. Háblale.",
+   "notas": "Radar 23 nov: para el sábado 19 dic.\nRadar 23 nov: para el sábado 19 dic (B-roll · tendencia) o antes si hay hueco. Gancho nuevo #20 para la lista de Juliana. FUENTE (confianza alta, oficial): notas de versión de ChatGPT, 18 nov 2026, https://help.openai.com/en/articles/6825453-chatgpt-release-notes (Live Dictation en todos los planes, iOS, Android, web y escritorio; sin el límite de 10 minutos).\n\nJornada del 1 dic: #2 · sale sáb 12.",
+   "reemplaza": [
+    "t-dictado-chatgpt-ret",
+    "t-dictado-chatgpt"
+   ],
+   "jornada": 2
+  },
+  {
+   "id": "t-negocio-al-lado-v2-ret3",
+   "n": 72,
+   "titulo": "B-roll · La IA no te va a quitar clientes",
+   "pilar": "IA para negocios",
+   "angulo": "",
+   "formato": "B-roll con texto",
+   "objetivo": "B-roll de creencia: contradice el miedo a la IA y lo lleva a la velocidad de respuesta.",
+   "duracion": "8–12 s",
+   "gancho": "La IA no te va a quitar clientes",
+   "ganchos": [
+    {
+     "tipo": "B probado · Orden corta + “En serio.” (@sanmunoz.ia, 4×)",
+     "txt": "Deja de tenerle miedo a la IA. En serio."
+    },
+    {
+     "tipo": "Pantalla 1",
+     "txt": "La IA no te va a quitar clientes"
+    },
+    {
+     "tipo": "Pantalla 2",
+     "txt": "Te los quita el negocio de al lado que contesta más rápido"
+    }
+   ],
+   "escenas": [
+    {
+     "t": "0–3 s",
+     "nombre": "Gancho",
+     "digo": "",
+     "como": "Caminando por la calle, frente a locales, toma en movimiento.",
+     "pantalla": "TÍTULO FIJO: La IA no te va a quitar clientes"
+    },
+    {
+     "t": "3–7 s",
+     "nombre": "Giro",
+     "digo": "",
+     "como": "Plano de un mostrador o una vitrina.",
+     "pantalla": "Te los quita el negocio de al lado que contesta más rápido"
+    },
+    {
+     "t": "7–10 s",
+     "nombre": "Valor",
+     "digo": "",
+     "como": "Tú respondiendo en el celular, rápido.",
+     "pantalla": "Responder en minutos, no al otro día"
+    },
+    {
+     "t": "10–12 s",
+     "nombre": "Cierre",
+     "digo": "",
+     "como": "Guardas el celular y sigues caminando.",
+     "pantalla": "Mándaselo al que contesta al otro día"
+    }
+   ],
+   "textoPantalla": "TÍTULO FIJO: La IA no te va a quitar clientes · La IA no te va a quitar clientes · Te los quita el negocio de al lado que contesta más rápido · Responder en minutos, no al otro día · Mándaselo al que contesta al otro día",
+   "edicion": "PRUEBA DE GANCHO: el gancho A es el título fijo de siempre; el B es «Deja de tenerle miedo a la IA. En serio.». En B-roll y cómicos solo cambia el texto del primer cuadro (y en el cómico, la primera escena si hace falta): Juli exporta las 2 versiones y la B sale como Reel de prueba. Gana la de menor tasa de omisión. RETENCIÓN (30 nov): título fijo arriba desde el cuadro 0 hasta el segundo 3 o más: «La IA no te va a quitar clientes». Segundo 1: caminando frente a locales, toma en movimiento. Plano: de pie, pecho para arriba, la cara en la mitad de arriba. Subtítulos de 3-5 palabras debajo de la cara (nunca una palabra suelta). Algo cambia cada 2-3 s. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 12 s. | Antes: Audio sugerido (TikTok CO, uso comercial permitido): “Dame Hombro”, de LUCKY DREAM (la más usada en el muestreo de Colombia).",
+   "stories": "",
+   "descripcion": "",
+   "estado": "listo",
+   "fecha": "",
+   "hora": "",
+   "notas": "Radar 23 nov: para el martes 22 dic.\nRadar del 18 nov 2026 (01-Calendario/radar-semanal/2026-11-16.md). Gancho nuevo #17 para la lista de Juliana.\n\nJornada del 1 dic: #3 · sale mar 15.",
+   "links": {
+    "ig": "",
+    "tt": ""
+   },
+   "metricas": {},
+   "cat": "Creencia",
+   "etapa": "TOFU",
+   "reemplaza": [
+    "t-negocio-al-lado-v2-ret",
+    "t-negocio-al-lado-v2"
+   ],
+   "jornada": 3
+  },
+  {
+   "id": "t-claude-apps-escritorio-ret3",
+   "n": 87,
+   "titulo": "B-roll · Claude ya instala tus apps en el computador",
+   "pilar": "Herramientas IA",
+   "angulo": "",
+   "formato": "B-roll con texto",
+   "objetivo": "Tendencia (sábado): novedad oficial del 24 nov, en todos los planes. Se guarda.",
+   "duracion": "15–25 s",
+   "gancho": "Mi app hecha con Claude ya tiene ícono 🖥️",
+   "ganchos": [
+    {
+     "tipo": "B probado · Resultado sin código (@sanmunoz.ia, 7×)",
+     "txt": "Mi app ya tiene ícono. Y no sé programar."
+    },
+    {
+     "tipo": "Resultado primero",
+     "txt": "Mi app hecha con Claude ya tiene ícono 🖥️"
+    },
+    {
+     "tipo": "Curiosidad",
+     "txt": "Claude ya instala tus apps en el computador"
+    }
+   ],
+   "escenas": [
+    {
+     "t": "0–3 s",
+     "nombre": "Resultado",
+     "digo": "Mi app hecha con Claude ya tiene ícono 🖥️",
+     "como": "Sin voz (o voz en off opcional).",
+     "pantalla": "TÍTULO FIJO: Mi app hecha con Claude ya tiene ícono 🖥️ · Doble clic al ícono en la barra de tareas y la app se abre."
+    },
+    {
+     "t": "3–6 s",
+     "nombre": "Contexto",
+     "digo": "Antes vivía en una pestaña del navegador.",
+     "como": "",
+     "pantalla": "La misma app perdida entre pestañas."
+    },
+    {
+     "t": "6–12 s",
+     "nombre": "Cómo",
+     "digo": "Clic derecho → \"Instalar como app\" → confirmar.",
+     "como": "Pantalla real de Claude para Windows.",
+     "pantalla": "Grabación de pantalla del menú."
+    },
+    {
+     "t": "12–16 s",
+     "nombre": "Mensaje",
+     "digo": "Tiene su propia ventana, como cualquier programa.",
+     "como": "",
+     "pantalla": "La app abierta en su ventana."
+    },
+    {
+     "t": "16–19 s",
+     "nombre": "Dato",
+     "digo": "Mac y Windows · todos los planes, también el gratis (beta).",
+     "como": "",
+     "pantalla": "Texto chico abajo."
+    },
+    {
+     "t": "19–22 s",
+     "nombre": "Acción",
+     "digo": "Guárdalo para cuando hagas la tuya.",
+     "como": "",
+     "pantalla": "Texto: GUÁRDALO 📌"
+    }
+   ],
+   "textoPantalla": "TÍTULO FIJO: Mi app hecha con Claude ya tiene ícono 🖥️ · Mi app hecha con Claude ya tiene ícono 🖥️ · Clic derecho → Instalar como app · Mac y Windows · todos los planes (beta) · Guárdalo",
+   "edicion": "PRUEBA DE GANCHO: el gancho A es el título fijo de siempre; el B es «Mi app ya tiene ícono. Y no sé programar.». En B-roll y cómicos solo cambia el texto del primer cuadro (y en el cómico, la primera escena si hace falta): Juli exporta las 2 versiones y la B sale como Reel de prueba. Gana la de menor tasa de omisión. RETENCIÓN (30 nov): título fijo arriba desde el cuadro 0 hasta el segundo 3 o más: «Mi app hecha con Claude ya tiene ícono 🖥️». Segundo 1: el doble clic al ícono y la app abriéndose. Plano: de pie, pecho para arriba, la cara en la mitad de arriba. Subtítulos de 3-5 palabras debajo de la cara (nunca una palabra suelta). Algo cambia cada 2-3 s. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 20 s. Cómico o B-roll: el título puede ser una línea de meme más larga, pero que se lea en 2 s. | Antes: B-roll: primer cuadro en movimiento (el doble clic), máx. 3 líneas por pantalla. ANTES de grabar: confirmar qué app de Felipe es un artifact de Claude (p. ej. La Bóveda de Prompts) y probar que se instala. Las hechas desde plantillas de Docs, Slides o Sheets no se pueden instalar.",
+   "stories": "",
+   "descripcion": "",
+   "estado": "listo",
+   "fecha": "",
+   "hora": "",
+   "notas": "Radar 30 nov: para el sábado 19 dic. Fuente (alta): https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app · notas de versión del 24 nov: https://docs.anthropic.com/en/release-notes/claude-apps . Necesita Claude para Mac o Windows actualizado, internet y la sesión abierta. Sin palabra clave (el 8 dic ya usa CONSTRUIR).\n\nJornada del 1 dic: #6 · sale sáb 19.",
+   "links": {
+    "ig": "",
+    "tt": ""
+   },
+   "metricas": {},
+   "cat": "Tendencia",
+   "etapa": "TOFU",
+   "reemplaza": [
+    "t-claude-apps-escritorio-ret",
+    "t-claude-apps-escritorio"
+   ],
+   "jornada": 6
+  },
+  {
+   "id": "t-whatsapp-11pm-v2-ret3",
+   "n": 67,
+   "titulo": "B-roll · ¿Contestas el WhatsApp a las 11 de la noche?",
+   "pilar": "IA para negocios",
+   "angulo": "",
+   "formato": "B-roll con texto",
+   "objetivo": "B-roll de problema. El valor va en pantalla; el detalle, en el caption.",
+   "duracion": "8–12 s",
+   "gancho": "¿Contestas el WhatsApp a las 11 p. m.?",
+   "ganchos": [
+    {
+     "tipo": "B probado · Secreto peor guardado (@sanmunoz.ia, 22×)",
+     "txt": "Mi secreto peor guardado: contestaba WhatsApp a las 11 p. m."
+    },
+    {
+     "tipo": "Pantalla 1",
+     "txt": "¿Contestas el WhatsApp a las 11 p. m.?"
+    },
+    {
+     "tipo": "Pantalla 2",
+     "txt": "Y crees que es normal"
+    }
+   ],
+   "escenas": [
+    {
+     "t": "0–3 s",
+     "nombre": "Gancho",
+     "digo": "",
+     "como": "De noche: tú en el sofá o en la cama con el celular encendido, la toma ya en movimiento.",
+     "pantalla": "TÍTULO FIJO: ¿Contestas el WhatsApp a las 11 p. m.?"
+    },
+    {
+     "t": "3–6 s",
+     "nombre": "Re-gancho",
+     "digo": "",
+     "como": "Primer plano de la pantalla con chats (datos ocultos).",
+     "pantalla": "Y crees que es normal"
+    },
+    {
+     "t": "6–10 s",
+     "nombre": "Valor",
+     "digo": "",
+     "como": "Tú cansado, frotándote los ojos.",
+     "pantalla": "Te cuesta: tu descanso · los clientes que respondió otro primero"
+    },
+    {
+     "t": "10–12 s",
+     "nombre": "Cierre",
+     "digo": "",
+     "como": "Dejas el celular y apagas la luz.",
+     "pantalla": "Lo repetido lo puede contestar un sistema · Guárdalo"
+    }
+   ],
+   "textoPantalla": "TÍTULO FIJO: ¿Contestas el WhatsApp a las 11 p. m.? · ¿Contestas el WhatsApp a las 11 p. m.? · Y crees que es normal · Te cuesta: tu descanso · los clientes que respondió otro primero · Lo repetido lo puede contestar un sistema",
+   "edicion": "PRUEBA DE GANCHO: el gancho A es el título fijo de siempre; el B es «Mi secreto peor guardado: contestaba WhatsApp a las 11 p. m.». En B-roll y cómicos solo cambia el texto del primer cuadro (y en el cómico, la primera escena si hace falta): Juli exporta las 2 versiones y la B sale como Reel de prueba. Gana la de menor tasa de omisión. RETENCIÓN (30 nov): título fijo arriba desde el cuadro 0 hasta el segundo 3 o más: «¿Contestas el WhatsApp a las 11 p. m.?». Segundo 1: tú en la cama con la pantalla iluminándote la cara, la toma ya en movimiento. Plano: de pie, pecho para arriba, la cara en la mitad de arriba. Subtítulos de 3-5 palabras debajo de la cara (nunca una palabra suelta). Algo cambia cada 2-3 s. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 12 s. | Antes: Gancho en el primer cuadro, máximo 3 líneas por pantalla. Audio sugerido (TikTok CO, uso comercial permitido): “Stoic Solitude”, de Sabedoria.",
+   "stories": "",
+   "descripcion": "",
+   "estado": "listo",
+   "fecha": "",
+   "hora": "",
+   "notas": "Radar 23 nov: para el martes 15 dic.\nRadar del 18 nov 2026 (01-Calendario/radar-semanal/2026-11-16.md). Gancho nuevo #16 para la lista de Juliana. Tomas nuevas (nunca una toma ya publicada).\n\nJornada del 1 dic: #8 · sale mar 22.",
+   "links": {
+    "ig": "",
+    "tt": ""
+   },
+   "metricas": {},
+   "cat": "Problema",
+   "etapa": "TOFU",
+   "reemplaza": [
+    "t-whatsapp-11pm-v2-ret",
+    "t-whatsapp-11pm-v2"
+   ],
+   "jornada": 8
+  },
+  {
+   "id": "t-vacaciones-v2-ret3",
+   "n": 73,
+   "titulo": "Cómico · Dime que eres dueño de negocio sin decirme que no te has tomado vacaciones",
+   "pilar": "IA para negocios",
+   "angulo": "",
+   "formato": "Cómico",
+   "objetivo": "Cómico de carencia (jueves). Situación que duele → remate, sin solución.",
+   "duracion": "12–15 s",
+   "gancho": "Dime que eres dueño de negocio sin decirme que no te has tomado vacaciones",
+   "ganchos": [
+    {
+     "tipo": "B probado · POV / identificación (familia propia: los POV tienen 36-45 % de salto)",
+     "txt": "POV: te fuiste de vacaciones, pero tu negocio no."
+    },
+    {
+     "tipo": "POV (A)",
+     "txt": "Dime que eres dueño de negocio sin decirme que no te has tomado vacaciones"
+    },
+    {
+     "tipo": "POV (B)",
+     "txt": "POV: por fin te vas de vacaciones y tienes un negocio"
+    }
+   ],
+   "escenas": [
+    {
+     "t": "0 s",
+     "nombre": "Texto de entrada",
+     "digo": "",
+     "como": "Solo texto desde el segundo 0.",
+     "pantalla": "TÍTULO FIJO: Dime que eres dueño de negocio sin decirme que no te has tomado vacaciones"
+    },
+    {
+     "t": "1–4 s",
+     "nombre": "Escena 1",
+     "digo": "(al teléfono) ¿Cuánto se vendió hoy?",
+     "como": "Tú en modo vacaciones (gafas de sol, toalla al hombro) con el celular pegado.",
+     "pantalla": "Plano 1"
+    },
+    {
+     "t": "4–7 s",
+     "nombre": "Escena 2",
+     "digo": "No, no, la llave está donde siempre…",
+     "como": "Otro celular en la otra mano.",
+     "pantalla": "Plano 2"
+    },
+    {
+     "t": "7–10 s",
+     "nombre": "Escena 3",
+     "digo": "Ya voy, ya voy… (sin soltar el celular)",
+     "como": "Voz fuera de cámara: “¿Te vas a meter al agua o qué?”",
+     "pantalla": "Plano 3"
+    },
+    {
+     "t": "10–13 s",
+     "nombre": "Remate",
+     "digo": "(a cámara) Estoy descansando.",
+     "como": "Mirada al lente, sonrisa forzada, el celular vibrando.",
+     "pantalla": "Texto: “descansando” 🙃"
+    },
+    {
+     "t": "13–15 s",
+     "nombre": "Cierre",
+     "digo": "",
+     "como": "—",
+     "pantalla": "Mándaselo a ese amigo que tiene negocio"
+    }
+   ],
+   "textoPantalla": "TÍTULO FIJO: Dime que eres dueño de negocio sin decirme que no te has tomado vacaciones · Dime que eres dueño de negocio sin decirme que no te has tomado vacaciones · “descansando” 🙃 · Mándaselo a ese amigo que tiene negocio",
+   "edicion": "PRUEBA DE GANCHO: el gancho A es el título fijo de siempre; el B es «POV: te fuiste de vacaciones, pero tu negocio no.». En B-roll y cómicos solo cambia el texto del primer cuadro (y en el cómico, la primera escena si hace falta): Juli exporta las 2 versiones y la B sale como Reel de prueba. Gana la de menor tasa de omisión. RETENCIÓN (30 nov): título fijo arriba desde el cuadro 0 hasta el segundo 3 o más: «Dime que eres dueño de negocio sin decirme que no te has tomado vacaciones». Segundo 1: tú con gafas de sol y toalla, con el celular pegado a la oreja. Plano: de pie, pecho para arriba, la cara en la mitad de arriba. Subtítulos de 3-5 palabras debajo de la cara (nunca una palabra suelta). Algo cambia cada 2-3 s. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 15 s. Cómico o B-roll: el título puede ser una línea de meme más larga, pero que se lea en 2 s. | Antes: Cortes rápidos (cada 3 s). Audio sugerido: “La Mujer del Pelotero” o el audio cómico que esté sonando ese día (revisar uso comercial en TikTok).",
+   "stories": "",
+   "descripcion": "",
+   "estado": "listo",
+   "fecha": "",
+   "hora": "",
+   "notas": "Radar 23 nov: para el jueves 3 dic.\nRadar del 18 nov 2026 (01-Calendario/radar-semanal/2026-11-16.md). Necesita una segunda persona para la voz fuera de cámara (Juliana). Fecha propuesta: jueves 3 dic.\n\nJornada del 1 dic: #4 · sale jue 17.",
+   "links": {
+    "ig": "",
+    "tt": ""
+   },
+   "metricas": {},
+   "cat": "Carencia",
+   "etapa": "TOFU",
+   "reemplaza": [
+    "t-vacaciones-v2-ret",
+    "t-vacaciones-v2"
+   ],
+   "jornada": 4
+  },
+  {
+   "ganchos": [
+    {
+     "tipo": "B probado · POV / identificación (familia propia: los POV tienen 36-45 % de salto)",
+     "txt": "POV: preguntas cuánto se vendió hoy."
+    },
+    {
+     "tipo": "Situación tuya (A)",
+     "txt": "Si tienes vendedores, esta escena te la sabes."
+    },
+    {
+     "tipo": "POV / identificación (B)",
+     "txt": "Dime que tienes vendedores sin decirme…"
+    }
+   ],
+   "escenas": [
+    {
+     "t": "0 s",
+     "nombre": "Texto de entrada",
+     "digo": "Si tienes vendedores, esta escena te la sabes.",
+     "como": "Solo texto en pantalla desde el segundo 0.",
+     "pantalla": "TÍTULO FIJO: Si tienes vendedores, esta escena te la sabes · Texto A (o B: “Dime que tienes vendedores sin decirme…”)."
+    },
+    {
+     "t": "1–3 s",
+     "nombre": "Dueño",
+     "digo": "¿Cuánto se vendió hoy?",
+     "como": "Tú, de dueño.",
+     "pantalla": "Plano 1."
+    },
+    {
+     "t": "3–5 s",
+     "nombre": "Vendedor 1",
+     "digo": "Como 300… creo.",
+     "como": "Cambio de gorra o de plano.",
+     "pantalla": "Plano 2."
+    },
+    {
+     "t": "5–8 s",
+     "nombre": "Vendedor 2",
+     "digo": "Yo lo anoté en el cuaderno… ¿dónde está el cuaderno?",
+     "como": "Buscando el cuaderno.",
+     "pantalla": "Plano 3."
+    },
+    {
+     "t": "8–11 s",
+     "nombre": "Vendedor 3",
+     "digo": "Una transferencia no la anoté, pero me acuerdo.",
+     "como": "Muy seguro de sí.",
+     "pantalla": "Plano 4."
+    },
+    {
+     "t": "11–13 s",
+     "nombre": "Remate",
+     "digo": "(El dueño con sistema mira el celular, sonríe y ve la cifra exacta.)",
+     "como": "Sin hablar.",
+     "pantalla": "Celular con el reporte."
+    },
+    {
+     "t": "13–15 s",
+     "nombre": "Acción",
+     "digo": "Mándaselo al dueño que todavía pregunta.",
+     "como": "",
+     "pantalla": "Texto final."
+    }
+   ],
+   "links": {
+    "ig": "",
+    "tt": ""
+   },
+   "metricas": {},
+   "estado": "listo",
+   "formato": "Cómico",
+   "fecha": "",
+   "hora": "",
+   "textoPantalla": "TÍTULO FIJO: Si tienes vendedores, esta escena te la sabes · Si tienes vendedores, esta escena te la sabes · Mándaselo al dueño que todavía pregunta",
+   "edicion": "PRUEBA DE GANCHO: el gancho A es el título fijo de siempre; el B es «POV: preguntas cuánto se vendió hoy.». En B-roll y cómicos solo cambia el texto del primer cuadro (y en el cómico, la primera escena si hace falta): Juli exporta las 2 versiones y la B sale como Reel de prueba. Gana la de menor tasa de omisión. RETENCIÓN (30 nov): título fijo arriba desde el cuadro 0 hasta el segundo 3 o más: «Si tienes vendedores, esta escena te la sabes». Segundo 1: tú de dueño preguntando, ya en movimiento. Plano: de pie, pecho para arriba, la cara en la mitad de arriba. Subtítulos de 3-5 palabras debajo de la cara (nunca una palabra suelta). Algo cambia cada 2-3 s. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 15 s. | Antes: Tú haces todos los personajes con cambio de gorra o de plano. 15 s máximo.",
+   "stories": "",
+   "descripcion": "Si tienes vendedores, esta escena te la sabes 😅 ¿Cuánto se vendió hoy?\n\nMándaselo al dueño que todavía pregunta.\n\n#negocios #emprendimiento #humor",
+   "notas": "Radar 23 nov: para el jueves 26 nov.\nFuente: MÁSTER del 16 nov 2026 (00-Estrategia/marca-personal/06_MASTER_16nov.md), guion 5 (humor), ajustado a la sección 7: el máster cerraba con “Etiqueta al dueño que todavía pregunta”; la fórmula de humor pide “mándaselo a…”, así que quedó “Mándaselo al dueño que todavía pregunta” (puedes volver a “Etiqueta” si prefieres).\nRadar del 18 nov 2026 (01-Calendario/radar-semanal/2026-11-16.md). Fecha propuesta: jueves 26 nov.\n\nJornada del 1 dic: #10 · sale jue 24.",
+   "objetivo": "Cómico del jueves: se comparte entre dueños con vendedores. Sin solución; la acción es “mándaselo a…”.",
+   "duracion": "15 s",
+   "pilar": "IA para negocios",
+   "angulo": "",
+   "id": "m5-ret3",
+   "n": 52,
+   "titulo": "Máster 5 · “¿Cuánto se vendió hoy?” (sketch)",
+   "gancho": "Si tienes vendedores, esta escena te la sabes.",
+   "cat": "Carencia",
+   "etapa": "TOFU",
+   "reemplaza": [
+    "m5-ret",
+    "m5"
+   ],
+   "jornada": 10
+  },
+  {
+   "id": "t-pov-todo-ret3",
+   "n": 74,
+   "titulo": "POV: eres el dueño, el contador, el que contesta el WhatsApp y el que abre a las 7",
+   "pilar": "IA para negocios",
+   "angulo": "",
+   "formato": "POV con conocimiento",
+   "objetivo": "Envíos: el dueño que hace de todo se ve retratado, y se lleva un ejercicio de una semana para saber qué soltar primero.",
+   "duracion": "15–18 s",
+   "gancho": "(Sin hablar) Abres la reja a las 7 con el celular sonando…",
+   "ganchos": [
+    {
+     "tipo": "B probado · Niveles + “¿en cuál estás?” (@sanmunoz.ia, 4×)",
+     "txt": "Dueño, contador y el que contesta el WhatsApp. ¿Cuántos de estos eres tú?"
+    }
+   ],
+   "escenas": [
+    {
+     "t": "0–4 s",
+     "nombre": "Situación",
+     "digo": "(Sin hablar) Abres la reja a las 7 con el celular sonando, contestas un WhatsApp, cuadras la caja, cargas una caja. Un corte por segundo.",
+     "como": "Tomas cortas en movimiento, tú en todas. El celular siempre en la mano.",
+     "pantalla": "TÍTULO FIJO: POV: eres el dueño… y todo lo demás"
+    },
+    {
+     "t": "4–6 s",
+     "nombre": "Giro",
+     "digo": "Y después dicen que el dueño no trabaja.",
+     "como": "A cámara, de pie, cansado y con humor.",
+     "pantalla": "“El dueño no trabaja” 🙃"
+    },
+    {
+     "t": "6–14 s",
+     "nombre": "El tip",
+     "digo": "Haz esto una semana: anota todo lo que haces. Lo que repitas más de tres veces es lo primero que se delega o se automatiza.",
+     "como": "A cámara, contando con los dedos; corte a una libreta con la lista.",
+     "pantalla": "1 semana anotando · lo que repites más de 3 veces → se suelta primero"
+    },
+    {
+     "t": "14–17 s",
+     "nombre": "Acción",
+     "digo": "Mándaselo al que hace de todo en su negocio.",
+     "como": "Mirando al lente.",
+     "pantalla": "Mándaselo a…"
+    }
+   ],
+   "textoPantalla": "TÍTULO FIJO: POV: eres el dueño… y todo lo demás · “El dueño no trabaja” 🙃 · 1 semana anotando · lo que repites más de 3 veces → se suelta primero · Mándaselo a…",
+   "edicion": "RETENCIÓN (1 dic): título fijo arriba desde el cuadro 0. Segundo 1: tú abriendo la reja con el celular sonando. Un corte por segundo en la situación. Máximo 18 s. PRUEBA DE GANCHO: la B cambia el título fijo por «Dueño, contador y el que contesta el WhatsApp. ¿Cuántos de estos eres tú?»; sale como Reel de prueba.",
+   "stories": "",
+   "descripcion": "",
+   "estado": "listo",
+   "fecha": "",
+   "hora": "",
+   "notas": "Idea del banco TOFU del máster (18 nov 2026). Falta el guion completo con la fórmula de 7 bloques o su versión corta.\n\nJornada del 1 dic: #11 · sale vie 25.",
+   "links": {
+    "ig": "",
+    "tt": ""
+   },
+   "metricas": {},
+   "cat": "Carencia",
+   "etapa": "TOFU",
+   "reemplaza": [
+    "t-pov-todo-ret2",
+    "t-pov-todo-ret",
+    "t-pov-todo"
+   ],
+   "jornada": 11
   }
  ],
  "ideas": [],
@@ -3826,6 +3906,13 @@
   "t-chatgpt-negocios-v2-ret",
   "t-calendario-adviento-regalo-ret",
   "g50-ret",
-  "t-pov-todo-ret"
+  "t-pov-todo-ret",
+  "t-dictado-chatgpt-ret",
+  "t-negocio-al-lado-v2-ret",
+  "t-claude-apps-escritorio-ret",
+  "t-whatsapp-11pm-v2-ret",
+  "t-vacaciones-v2-ret",
+  "m5-ret",
+  "t-pov-todo-ret2"
  ]
 }

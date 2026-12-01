@@ -1,20 +1,20 @@
 /* Estrategia y material de consulta del Plan Maestro BONXAI (solo lectura).
    Los guiones NO están aquí: viven en data/db.json */
 const CAL = [
-  {d:"Lunes",    gd:1, pz:"Hablando a cámara · Problema", cat:"Problema",              fm:"Hablando a cámara",  ob:"Seguidores",  st:"Detrás de cámaras del caso + encuesta", col:"#D79A9A", quick:[["Reel","Instagram"],["Carrusel","Instagram"],["Stories","Instagram"]],
-    ideas:["Gancho: \"Si [situación], te está pasando esto y no lo ves\".","Caso fuerte en 7 bloques (35-45 s): tu prueba en pantalla real.","Si toca carrusel esta semana, sale el mismo día que un reel, nunca en su lugar."]},
-  {d:"Martes",   gd:2, pz:"B-roll con texto · Creencia", cat:"Creencia",        fm:"B-roll con texto",   ob:"Envíos",      st:"Sticker del día (encuesta o quiz)",      col:"#AEC38E", quick:[["Reel","Instagram"],["Stories","Instagram"]],
-    ideas:["Gancho: \"Crees que [creencia]. Yo también, hasta que [hecho]\".","Tomas tuyas (trabajando, en la calle, en los apartamentos) con el gancho y el valor en texto grande.","Cada toma se usa en un solo reel publicado: nunca repetir una toma."]},
-  {d:"Miércoles",gd:3, pz:"Hablando a cámara · Resultado (caso)", cat:"Resultado (caso)",              fm:"Hablando a cámara",  ob:"Seguidores",  st:"El CRM o el sistema por dentro",          col:"#D79A9A", quick:[["Reel","Instagram"],["Carrusel","Instagram"],["Stories","Instagram"]],
-    ideas:["Gancho: \"[Resultado concreto]. Así lo hicimos\". Aquí sí va DIAGNÓSTICO.","Otro caso fuerte en 7 bloques, con otra familia de gancho que el del lunes."]},
-  {d:"Jueves",   gd:4, pz:"Cómico · Carencia", cat:"Carencia",  fm:"Cómico",             ob:"Envíos",      st:"Caja de preguntas",                       col:"#F7D774", quick:[["Reel","Instagram"],["Stories","Instagram"]],
+  {d:"Lunes",    gd:1, pz:"Hablando a cámara · Problema", cat:"Problema", fm:"Hablando a cámara", ob:"Seguidores", st:"Detrás de cámaras del caso + encuesta", col:"#D79A9A", quick:[["Reel","Instagram"],["Carrusel","Instagram"],["Stories","Instagram"]],
+    ideas:["Gancho A: \"Si [situación], te está pasando esto y no lo ves\". Gancho B: uno del banco de ganchos probados.","Caso fuerte en 7 bloques (25-35 s), de pie, pecho para arriba, con la prueba en pantalla en el segundo 1.","Si toca carrusel esta semana, sale el mismo día que un reel, nunca en su lugar."]},
+  {d:"Martes",   gd:2, pz:"B-roll con texto · Creencia", cat:"Creencia", fm:"B-roll con texto", ob:"Envíos", st:"Sticker del día (encuesta o quiz)", col:"#AEC38E", quick:[["Reel","Instagram"],["Stories","Instagram"]],
+    ideas:["Gancho: \"Crees que [creencia]. Yo también, hasta que [hecho]\". Que nombre a alguien: \"si tienes vendedores…\".","Escena nueva cada vez (calle, tienda, apartamentos, carro, celular en mano). No el portátil con luz morada.","Cada toma se usa en un solo reel publicado: nunca repetir una toma."]},
+  {d:"Miércoles",gd:3, pz:"Demo o animado · Resultado", cat:"Resultado (caso)", fm:"Demo o animado", ob:"Seguidores", st:"El CRM o el sistema por dentro", col:"#9FC5E8", quick:[["Reel","Instagram"],["Carrusel","Instagram"],["Stories","Instagram"]],
+    ideas:["Resultado primero: lo que construí funcionando se ve en el segundo 1 (pantalla dividida o grabación de pantalla).","O el caso en 8 bits, 3D, clay o video animado (van por Solo voz).","Aquí sí puede ir DIAGNÓSTICO (máx. 1 BOFU cada 2 semanas)."]},
+  {d:"Jueves",   gd:4, pz:"Cómico · Carencia", cat:"Carencia", fm:"Cómico", ob:"Envíos", st:"Caja de preguntas", col:"#F7D774", quick:[["Reel","Instagram"],["Stories","Instagram"]],
     ideas:["Gancho: \"Dime que eres dueño de negocio sin decirme que…\" o un POV.","Humor de 7-15 s: situación que duele → remate. Sin solución.","Cierre: “mándaselo a…”."]},
-  {d:"Viernes",  gd:5, pz:"Hablando a cámara · Pregunta", cat:"Pregunta",              fm:"Hablando a cámara",  ob:"Seguidores",  st:"Caso de la tienda por partes",            col:"#D79A9A", quick:[["Reel","Instagram"],["Carrusel","Instagram"],["Stories","Instagram"]],
-    ideas:["Gancho: \"¿[Pregunta que me hacen]? Te doy la respuesta real\".","Tercer caso fuerte de la semana."]},
-  {d:"Sábado",   gd:6, pz:"B-roll con texto · Tendencia", cat:"Tendencia",        fm:"B-roll con texto",   ob:"Envíos",      st:"Prompt del día o detrás de cámaras",      col:"#AEC38E", quick:[["Reel","Instagram"],["Stories","Instagram"]],
-    ideas:["Gancho: \"[Novedad de IA de la semana]: lo que significa para tu negocio\". Se elige el lunes con el radar.","Primer cuadro en movimiento, gancho de 5-8 palabras, máximo 3 líneas por pantalla."]},
-  {d:"Domingo",  gd:0, pz:"Hablando a cámara · Resultado o Carencia (historia)", cat:"Resultado o Carencia (historia)",fm:"Hablando a cámara", ob:"Comentarios", st:"La época de Europa o una frase motivacional (van en Stories)", col:"#EBCB9D", quick:[["Reel","Instagram"],["Stories","Instagram"]],
-    ideas:["1 domingo de cada 2 puede ser BOFU (DIAGNÓSTICO).","Opinión (25-35 s), historia o lista para guardar.","Las frases motivacionales salen del feed: van en Stories."]}
+  {d:"Viernes",  gd:5, pz:"POV con conocimiento · Pregunta", cat:"Pregunta", fm:"POV con conocimiento", ob:"Envíos", st:"Caso de la tienda por partes", col:"#C9A7E8", quick:[["Reel","Instagram"],["Stories","Instagram"]],
+    ideas:["Como “Por qué la IA no me entiende: mis prompts” (37 % de salto): una situación que se entiende sin sonido y el tip encima.","10-20 s: situación → tip → acción (guardar o enviar).","Cuenta como conocimiento, no como humor."]},
+  {d:"Sábado",   gd:6, pz:"B-roll con texto · Tendencia", cat:"Tendencia", fm:"B-roll con texto", ob:"Envíos", st:"Prompt del día o detrás de cámaras", col:"#AEC38E", quick:[["Reel","Instagram"],["Stories","Instagram"]],
+    ideas:["Gancho: \"[Herramienta] ya puede [tarea concreta de tu negocio]\" (patrón probado). Nunca \"acaba de salir y cambió el juego\".","Se elige el lunes con el radar. Primer cuadro en movimiento, máximo 3 líneas por pantalla."]},
+  {d:"Domingo",  gd:0, pz:"Hablando corto · Resultado o Carencia", cat:"Resultado o Carencia (historia)", fm:"Hablando a cámara", ob:"Comentarios", st:"La época de Europa o una frase motivacional (van en Stories)", col:"#EBCB9D", quick:[["Reel","Instagram"],["Stories","Instagram"]],
+    ideas:["Máximo 25 s, título fijo, de pie.","Opinión, historia o resultado. 1 domingo de cada 2 puede ser BOFU (DIAGNÓSTICO).","Las frases motivacionales salen del feed: van en Stories."]}
 ];
 const FMTS = ["Reel","Video","Carrusel","Stories","Foto","Otro"];
 const PLATS = ["Instagram","TikTok","Ambas"];
@@ -325,10 +325,12 @@ const MASTER = {
   hueco: "Casi nadie muestra negocios reales de Colombia funcionando con IA. Ese contenido lo comparte un comerciante con otro, y ese es el cliente."
 };
 const SEMANA_META = [
-  {f:"Hablando a cámara", meta:4, que:"3 casos fuertes (7 bloques) + 1 de opinión, lista o emoción", col:"#D79A9A"},
-  {f:"B-roll con texto",  meta:2, que:"Lista corta, POV o tip con tus tomas; el valor va en pantalla", col:"#AEC38E"},
-  {f:"Cómico",            meta:1, que:"Sketch o POV de dueño de negocio, 7-15 s, “mándaselo a…”", col:"#F7D774"},
-  {f:"Carrusel",          meta:1, max:2, que:"Caso paso a paso o lista para guardar, el mismo día que un reel", col:"#F7B7A8"}
+  {f:"Hablando a cámara",    meta:2, que:"1 caso fuerte (7 bloques, 25-35 s) + 1 corto de opinión, resultado o historia (≤ 25 s)", col:"#D79A9A"},
+  {f:"B-roll con texto",     meta:2, que:"Lista corta, POV o tip con tomas nuevas; el valor va en pantalla", col:"#AEC38E"},
+  {f:"Demo o animado",       meta:1, que:"Lo construido funcionando en pantalla, o el caso en 8 bits, 3D, clay o animado", col:"#9FC5E8"},
+  {f:"POV con conocimiento", meta:1, que:"Situación que se entiende sin sonido + el tip, 10-20 s", col:"#C9A7E8"},
+  {f:"Cómico",               meta:1, que:"Sketch o POV de dueño de negocio, 7-15 s, “mándaselo a…”", col:"#F7D774"},
+  {f:"Carrusel",             meta:1, max:2, que:"Caso paso a paso o lista para guardar, el mismo día que un reel", col:"#F7B7A8"}
 ];
 const TIPOS_GUION = [
   ["Fuerte (caso real)", "25–35 s", "Los 7 bloques, con el conflicto en la primera frase"],
@@ -433,4 +435,19 @@ const CATS = ["Problema","Creencia","Carencia","Pregunta","Resultado","Tendencia
 const ETAPAS = [["TOFU","Darme a conocer"],["MOFU","Confianza"],["BOFU","Venta (DIAGNÓSTICO)"]];
 const CAT_COL = {Problema:"#D79A9A", Creencia:"#AEC38E", Carencia:"#F7D774", Pregunta:"#9EC1CF", Resultado:"#EBCB9D", Tendencia:"#C9B6E4"};
 // Cupo de una jornada de grabación (cubre 2 semanas del calendario): hablando 8, B-roll 4, cómico 2
-const JORNADA = [{f:"Hablando a cámara", n:8}, {f:"B-roll con texto", n:4}, {f:"Cómico", n:2}];
+const JORNADA = [{f:"Hablando a cámara", n:4}, {f:"Demo o animado", n:2}, {f:"POV con conocimiento", n:2}, {f:"B-roll con texto", n:4}, {f:"Cómico", n:2}];
+
+/* Ganchos probados en la competencia (1 dic 2026, 221 posts de Apify; rinde = veces la mediana de su propia cuenta) */
+const GANCHOS_PROBADOS = [
+  {p:"Curiosidad sin explicar + negocio etiquetado", o:"“Hasta yo me pongo nervioso 😆”", c:"@sanmunoz.ia · 59× · 1,2 M vistas", n:"Me falló tres veces antes de funcionar."},
+  {p:"Secreto peor guardado", o:"“Mi secreto peor guardado: enseñaba automatización con IA… y mis videos los editaba a mano.”", c:"@sanmunoz.ia · 22×", n:"Mi secreto peor guardado: antes de automatizar negocios, vendía tarjetas SIM tienda por tienda."},
+  {p:"Le hice [cosa] a [negocio] con IA", o:"“Le hice un sitio a un restaurante con IA”", c:"@sanmunoz.ia · 14× · con el restaurante etiquetado", n:"Le hice un sistema de ventas a una tienda de souvenirs."},
+  {p:"[Herramienta] ya puede [tarea concreta]", o:"“ChatGPT 6 ya puede editar tus videos con DaVinci Resolve”", c:"@sanmunoz.ia · 8×", n:"Claude ya puede cuadrarte la caja en una hoja de cálculo."},
+  {p:"Resultado + tiempo + sin código", o:"“Un chatbot de WhatsApp, hecho en una mañana. Sin escribir una línea de código.”", c:"@sanmunoz.ia · 7×", n:"Un CRM que parece videojuego. Lo hice con Claude, sin saber programar."},
+  {p:"Orden corta + “En serio.”", o:"“Deja de escribir prompts. En serio.”", c:"@sanmunoz.ia · 4×", n:"Deja de meterle IA a todo. En serio."},
+  {p:"Niveles + “¿en cuál estás?”", o:"“El creador de Claude Code describió los 4 niveles de la IA, ¿tú en cuál estás?”", c:"@sanmunoz.ia · 4×", n:"Hay 3 niveles de negocio con IA. ¿En cuál está el tuyo?"},
+  {p:"Construyendo en silencio", o:"“Llevo meses construyendo esto en silencio.”", c:"@sanmunoz.ia · 3×", n:"Llevo semanas publicando sin tocar el computador."},
+  {p:"Cultura pop + giro de IA", o:"Meme de X-Men, “Todo el mundo odia a Chris”, Snape", c:"@auramode.ai · 95-714× · hasta 6,6 M vistas", n:"Un meme o escena que todo el mundo reconoce, en 8 bits o 3D, con un dueño de negocio. Sin copiar personajes."},
+  {p:"Lo inesperado en el segundo 2", o:"“La criatura más tierna en la profesión más improbable”", c:"@auramode.ai · 16×", n:"La vaca (44 % de salto): algo inesperado entra a cuadro."}
+];
+const GANCHOS_HUNDEN = ["La noticia en tercera persona: “X acaba de hacer algo que ninguna red social había hecho…” (0,16×)", "“Acaba de salir y cambió el juego” sin decir qué hace (0,04×)", "La actualización propia: “Actualización de forja” (0,19×)", "La frase genérica: “Herramientas de IA no faltan…” (0,03×)", "La palabra de marca: “Comenta claude” (0,14×)"];

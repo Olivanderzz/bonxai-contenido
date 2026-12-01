@@ -46,10 +46,10 @@ async function loadDB(){
     const removidos = antes - DB.guiones.length;
     DB.borrados = [...new Set([...DB.borrados, ...base.borrados])];
     const ids = new Set(DB.guiones.map(g => g.id)), fuera = new Set(DB.borrados);
-    const nuevos = base.guiones.filter(g => !ids.has(g.id) && !fuera.has(g.id) && !(g.reemplaza && borradosAqui.has(g.reemplaza)));   // si aquí borraste el viejo, su versión nueva tampoco entra
+    const nuevos = base.guiones.filter(g => !ids.has(g.id) && !fuera.has(g.id) && !(g.reemplaza && borradosAqui.has([].concat(g.reemplaza)[0])));   // si aquí borraste el viejo, su versión nueva tampoco entra
     let heredados = 0;
     nuevos.forEach(g => {
-      const v = g.reemplaza && previos.get(g.reemplaza); if (!v) return;
+      const v = g.reemplaza && [].concat(g.reemplaza).map(id => previos.get(id)).find(Boolean); if (!v) return;   // lista: el primero que exista aquí (1 dic 2026)
       heredados++;
       // Una versión "solo voz" es otra grabación: no hereda el estado de la versión a cámara (29 nov 2026).
       if (!g.voz && ESTORD.indexOf(v.estado) > ESTORD.indexOf(g.estado)) g.estado = v.estado;

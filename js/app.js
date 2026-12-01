@@ -54,7 +54,7 @@ const VOZ_TIPS = ["Grabadora de voz del celular, no la cámara.", "Cuarto sin ec
 // En "Solo voz" se ven los de voz por grabar Y los que ya tienen la voz grabada (falta editar), para que no se pierdan de vista.
 const enVoz = g => esVoz(g) && estIdx(g.estado) < 3;
 const vistaDe = g => enVoz(g) ? "voz" : yaGrabado(g) ? "hechos" : "pend";
-const FORMATOS = ["Hablando a cámara","B-roll con texto","Cómico","Carrusel","Stories","Reel + TikTok","Otro"];
+const FORMATOS = ["Hablando a cámara","B-roll con texto","Demo o animado","POV con conocimiento","Cómico","Carrusel","Stories","Reel + TikTok","Otro"];
 const pilarCol = p => (PILARES.find(x => x.n === p) || {col:"#E8D5C0"}).col;
 const calOf = d => CAL.find(x => x.gd === d.getDay());
 const G = id => DB.guiones.find(g => g.id === id);
@@ -114,7 +114,7 @@ function semanaHTML(){
   const dom = new Date(lun); dom.setDate(lun.getDate() + 6);
   const k0 = ymd(lun), k1 = ymd(dom);
   const filas = SEMANA_META.map(m => {
-    const L = DB.guiones.filter(g => g.formato === m.f);
+    const L = DB.guiones.filter(g => m.f === "Demo o animado" ? (g.formato === m.f || esVoz(g)) : g.formato === m.f && !esVoz(g));   // 8 bits y 3D cuentan como animado (1 dic 2026)
     const pub = L.filter(g => g.estado === "publicado" && g.fecha >= k0 && g.fecha <= k1).length;
     const grab = L.filter(g => g.estado === "grabado" || g.estado === "editado").length;
     const falta = Math.max(0, m.meta - pub - grab), sig = L.filter(g => g.estado === "listo").sort((a, b) => (/^Máster/.test(b.titulo) - /^Máster/.test(a.titulo)) || byNum(a, b))[0];   // primero los del máster
@@ -149,7 +149,7 @@ function jornadaHTML(){
   if (!elegidos.length) return "";
   const txt = elegidos.map((g, i) => `${i + 1}. [${g.formato}${g.cat ? " · " + g.cat : ""}] ${g.titulo}`).join("\n");
   return `<section class="card"><div class="sec"><h3>Día de grabación (${elegidos.length} videos)</h3><button class="btn sm" data-copy="${esc(txt)}">${ic("copy")} Copiar lista</button></div>
-    <p class="sm muted" style="margin-top:4px">${fijos.length ? "Lista armada por el radar." : "Armada sola con los guiones listos."} Cubre 2 semanas: hasta 8 hablando, 4 B-roll y 2 cómicos. Graba en este orden, por formato, para no mover tanto el set. Lo que marques como grabado sale de la lista.</p>
+    <p class="sm muted" style="margin-top:4px">${fijos.length ? "Lista armada por el radar." : "Armada sola con los guiones listos."} Cubre 2 semanas: hasta 4 hablando, 2 demos, 2 POV con conocimiento, 4 B-roll y 2 cómicos. Graba el gancho A y el B de cada uno. Graba en este orden, por formato, para no mover tanto el set. Lo que marques como grabado sale de la lista.</p>
     <div class="pieces" style="margin-top:10px">${elegidos.map((g, i) => `<div class="copyline"><div><b class="sm">${i + 1}. ${esc(g.titulo)}</b><p class="sm muted">${esc(g.formato)}${g.cat ? " · " + esc(g.cat) : ""}${g.etapa ? " · " + esc(g.etapa) : ""}</p></div><button class="btn sm" data-go="guiones/${g.id}">Abrir</button></div>`).join("")}</div></section>`;
 }
 function vozHTML(){
@@ -420,9 +420,9 @@ const EST = {
       <p class="sm" style="margin-top:8px"><b>Avatar:</b> ${esc(AVATAR)}</p>
       <p class="sm muted" style="margin-top:4px">TOFU son temas amplios del mundo de tu avatar, para que quien se identifique sea un posible cliente. DIAGNÓSTICO se deja para reels de resultados y BOFU (máx. 1 reel cada 2 semanas).</p></section>
     <section class="card"><h3>Prueba C + I antes de grabar</h3>${lst(PRUEBA_CI)}<div style="margin-top:8px"><span class="lab">Cierres para ganar seguidores</span>${lst(CIERRES_TOFU)}</div></section>
-    <section><h2 style="margin-bottom:10px">La semana: 7 reels en 3 formatos + 1-2 carruseles</h2><div class="grid g2">${SEMANA_META.map(m => `<div class="tile"><div class="bar" style="--pc:${m.col}"></div><div class="sec"><b>${esc(m.f)}</b><span class="chip">${m.meta}${m.max ? "-" + m.max : ""} por semana</span></div><span class="sm">${esc(m.que)}</span></div>`).join("")}</div>
+    <section><h2 style="margin-bottom:10px">La semana: 7 reels en 5 formatos + 1-2 carruseles</h2><div class="grid g2">${SEMANA_META.map(m => `<div class="tile"><div class="bar" style="--pc:${m.col}"></div><div class="sec"><b>${esc(m.f)}</b><span class="chip">${m.meta}${m.max ? "-" + m.max : ""} por semana</span></div><span class="sm">${esc(m.que)}</span></div>`).join("")}</div>
       <div class="tw" style="margin-top:12px"><table class="cmp"><thead><tr><th>Día</th><th>Pieza</th><th>Para qué</th><th>Stories</th></tr></thead><tbody>${CAL.slice(0).sort((a, b) => ((a.gd + 6) % 7) - ((b.gd + 6) % 7)).map(c => `<tr><td><span class="dot" style="background:${objCol(c.ob)}"></span> ${esc(c.d)}</td><td data-l="Pieza">${esc(c.pz)}</td><td data-l="Para qué">${esc(c.ob)}</td><td data-l="Stories">${esc(c.st)}</td></tr>`).join("")}</tbody></table></div>
-      <p class="sm muted" style="margin-top:6px">Si a las 2 semanas las vistas o los seguidores por reel bajan frente al promedio, se pasa a 5 reels por semana (3 hablando, 1 B-roll, 1 cómico).</p></section>
+      <p class="sm muted" style="margin-top:6px">Desde el 1 dic: 2 hablando, 2 B-roll, 1 demo o animado, 1 POV con conocimiento y 1 cómico. Prueba hasta el 14 dic: que la mitad de los reels quede por debajo de 50 % de salto en 3 s. Si los hablados lo logran, vuelven a ser 3.</p></section>
     <section class="card"><h3>Diagnóstico del 30 nov: se decide en 3 segundos</h3><p class="sm muted" style="margin-top:4px">105 reels. Si se va menos de la mitad en 3 s, el reel sale de tus seguidores; si no, se queda en 200-300.</p>
       <div class="grid g2" style="margin-top:10px">${DIAG30.cifras.map(c => `<div class="tile"><span style="font:700 1.6rem/1 var(--display)">${esc(c[0])}</span><span class="sm">${esc(c[1])}</span></div>`).join("")}</div>
       <div style="margin-top:10px"><span class="lab">Por qué se van de los hablados</span>${lst(DIAG30.causas)}</div>
@@ -448,6 +448,9 @@ const EST = {
   ganchos: () => `
     <section><h2 style="margin-bottom:4px">Las 6 categorías del embudo</h2><p class="sm muted" style="margin-bottom:10px">Cada reel usa curiosidad (para que se quede) e identificación (para que sepa que es para él). Las ideas de cada categoría viven en Guiones: filtra por categoría.</p>
       <div class="grid g2">${TOFU_CAT.map(k => `<div class="tile"><div class="bar" style="--pc:${k.col}"></div><b>${esc(k.n)}</b><span class="sm muted">${esc(k.q)}</span><span class="sm"><b>Curiosidad:</b> ${esc(k.c)}</span><span class="sm"><b>Identificación:</b> ${esc(k.i)}</span><div class="copyline" style="border:0;padding:0"><span style="font:700 1rem/1.3 var(--display)">“${esc(k.g)}”</span><button class="btn sm ghost" data-copy="${esc(k.g)}">${ic("copy")}</button></div></div>`).join("")}</div></section>
+    <section><h2 style="margin-bottom:4px">Ganchos probados en la competencia</h2><p class="sm muted" style="margin-bottom:10px">221 posts de 5 cuentas (Apify). “×” = cuántas veces rindió frente a lo normal de esa misma cuenta. Cada guion trae uno de estos como gancho B: se graban los dos y el B sale como Reel de prueba. Toca para copiar nuestra versión.</p>
+      <div class="grid g2">${GANCHOS_PROBADOS.map(h => `<div class="tile"><b>${esc(h.p)}</b><span class="sm muted">${esc(h.o)} · ${esc(h.c)}</span><div class="copyline" style="border:0;padding:0"><span style="font:700 1rem/1.3 var(--display)">“${esc(h.n)}”</span><button class="btn sm ghost" data-copy="${esc(h.n)}">${ic("copy")}</button></div></div>`).join("")}</div>
+      <div class="card" style="margin-top:10px"><span class="lab">Lo que hunde un gancho (misma muestra)</span>${lst(GANCHOS_HUNDEN)}</div></section>
     <section><h2 style="margin-bottom:4px">Banco de ganchos del máster</h2><p class="sm muted" style="margin-bottom:10px">Rota 3-4 familias por semana y nunca la misma dos veces seguidas. Graba 2-3 aperturas por video y quédate con la más natural. Toca un ejemplo para copiarlo.</p>
       <div class="grid g2">${HOOK_FAM.map(f => `<div class="tile"><b>${esc(f.n)}</b><span class="sm muted">${esc(f.p)}</span>${f.ej.map(e => `<div class="copyline" style="border:0;padding:0"><span style="font:700 1rem/1.3 var(--display)">“${esc(e)}”</span><button class="btn sm ghost" data-copy="${esc(e)}">${ic("copy")}</button></div>`).join("")}</div>`).join("")}</div></section>
     <section><h2 style="margin-bottom:10px">Fórmulas anteriores</h2><div class="grid g2">${GANCHO_FORMULAS.map(f => `<div class="tile"><b>${esc(f.n)}</b><p style="font:700 1.05rem/1.3 var(--display)">“${esc(f.ej)}”</p><span class="sm muted">${esc(f.cuando)}</span></div>`).join("")}</div></section>

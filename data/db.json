@@ -1,6 +1,6 @@
 {
  "version": 3,
- "actualizado": "2026-11-30T13:08:22.000Z",
+ "actualizado": "2026-12-01T01:15:50.000Z",
  "inicioPlan": "",
  "guiones": [
   {
@@ -282,7 +282,7 @@
    "metricas": {},
    "cat": "Resultado",
    "etapa": "TOFU",
-   "jornada": 1
+   "jornada": 2
   },
   {
    "id": "g28",
@@ -1681,7 +1681,7 @@
    "gancho": "Si le metes IA a tu negocio desordenado, lo vas a empeorar.",
    "cat": "Creencia",
    "etapa": "TOFU",
-   "jornada": 4
+   "jornada": 5
   },
   {
    "ganchos": [
@@ -1769,7 +1769,7 @@
    "gancho": "Si tienes vendedores, esta escena te la sabes.",
    "cat": "Carencia",
    "etapa": "TOFU",
-   "jornada": 10
+   "jornada": 11
   },
   {
    "ganchos": [
@@ -1857,7 +1857,7 @@
    "gancho": "Tu equipo no lee tablas. Por eso le pedí a Claude un CRM que parece un videojuego.",
    "cat": "Resultado",
    "etapa": "TOFU",
-   "jornada": 3
+   "jornada": 4
   },
   {
    "ganchos": [
@@ -2374,7 +2374,7 @@
    "cat": "Problema",
    "etapa": "TOFU",
    "reemplaza": "t-whatsapp-11pm",
-   "jornada": 8
+   "jornada": 9
   },
   {
    "id": "t-control-crecio-v2-voz",
@@ -2607,7 +2607,7 @@
    "cat": "Creencia",
    "etapa": "TOFU",
    "reemplaza": "t-negocio-al-lado",
-   "jornada": 6
+   "jornada": 7
   },
   {
    "id": "t-vacaciones-v2",
@@ -2689,7 +2689,7 @@
    "cat": "Carencia",
    "etapa": "TOFU",
    "reemplaza": "t-vacaciones",
-   "jornada": 9
+   "jornada": 10
   },
   {
    "id": "t-pov-todo",
@@ -2985,7 +2985,7 @@
    "descripcion": "",
    "notas": "Radar 30 nov: para el viernes 18 dic (con Juli, lleva pantalla).\nCORREGIDO el 29 nov: fuera de EE. UU. solo pueden reclamar su perfil las tiendas en línea y los servicios digitales (desde el 19 nov); los locales físicos solo fichas de EE. UU.; hace falta sitio web; reclamar no garantiza más recomendaciones. Fuentes: https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt · https://openai.com/index/introducing-businesses-chatgpt/\nPalabra clave PERFIL + regalo (pasos para reclamar y revisar el perfil) = PROPUESTA.",
    "reemplaza": "t-chatgpt-negocios",
-   "jornada": 2
+   "jornada": 3
   },
   {
    "pilar": "IA para negocios",
@@ -3227,7 +3227,7 @@
    "cat": "Tendencia",
    "gancho": "Deja de escribirle a ChatGPT. Háblale.",
    "notas": "Radar 23 nov: para el sábado 19 dic.\nRadar 23 nov: para el sábado 19 dic (B-roll · tendencia) o antes si hay hueco. Gancho nuevo #20 para la lista de Juliana. FUENTE (confianza alta, oficial): notas de versión de ChatGPT, 18 nov 2026, https://help.openai.com/en/articles/6825453-chatgpt-release-notes (Live Dictation en todos los planes, iOS, Android, web y escritorio; sin el límite de 10 minutos).",
-   "jornada": 5
+   "jornada": 6
   },
   {
    "id": "t-claude-reuniones-v2",
@@ -3375,7 +3375,99 @@
    "metricas": {},
    "cat": "Tendencia",
    "etapa": "TOFU",
-   "jornada": 7
+   "jornada": 8
+  },
+  {
+   "id": "t-calendario-adviento-regalo",
+   "n": 88,
+   "pilar": "IA aplicada",
+   "angulo": "",
+   "stories": "",
+   "estado": "listo",
+   "fecha": "2026-12-01",
+   "hora": "13:00",
+   "links": {
+    "ig": "",
+    "tt": ""
+   },
+   "metricas": {},
+   "titulo": "Te regalo el regalo de diciembre: calendario de Adviento con Claude",
+   "formato": "Hablando a cámara",
+   "cat": "Resultado",
+   "etapa": "TOFU",
+   "duracion": "~40 s",
+   "objetivo": "Temporada (1 dic, doble Reel con el de noticias). Pantalla dividida: tú abajo, el kit animado arriba. Para tu pareja, nunca 'lo hice para mi novia'.",
+   "gancho": "Si no sabes qué regalarle a tu pareja, te lo regalo yo.",
+   "ganchos": [
+    {
+     "tipo": "Situación tuya (A)",
+     "txt": "Si no sabes qué regalarle a tu pareja, te lo regalo yo."
+    },
+    {
+     "tipo": "Resultado primero (B)",
+     "txt": "Tu pareja va a abrir un regalo cada día hasta Navidad."
+    },
+    {
+     "tipo": "Curiosidad (C)",
+     "txt": "Esto es lo que le vas a regalar a tu pareja este diciembre."
+    }
+   ],
+   "escenas": [
+    {
+     "t": "0–3 s",
+     "nombre": "Gancho",
+     "digo": "Si no sabes qué regalarle a tu pareja, te lo regalo yo.",
+     "como": "Mirando al lente, de pie. Graba los 3 ganchos seguidos.",
+     "pantalla": "Su regalo de diciembre, listo"
+    },
+    {
+     "t": "3–7 s",
+     "nombre": "Lo que te llevas",
+     "digo": "Un calendario de Adviento digital: 24 estampillas, y cada una guarda un regalo.",
+     "como": "Mismo plano (arriba va el álbum del kit).",
+     "pantalla": "24 regalos, uno por día"
+    },
+    {
+     "t": "7–13 s",
+     "nombre": "Cómo funciona",
+     "digo": "Se abre una por día, desde el celular. Y aunque cambie la hora del teléfono, no se puede adelantar.",
+     "como": "Mismo plano.",
+     "pantalla": "Sin trampa"
+    },
+    {
+     "t": "13–21 s",
+     "nombre": "Lo que hay adentro",
+     "digo": "Adentro: una foto de ustedes estilo Pixar, una nota de voz tuya, juegos, un cupón para una cena… y el 24, una carta.",
+     "como": "Mismo plano, más energía en 'y el 24, una carta'.",
+     "pantalla": "Fotos, voz, juegos… y una carta"
+    },
+    {
+     "t": "21–30 s",
+     "nombre": "Cómo lo haces",
+     "digo": "Lo armé con Claude Code y lo convertí en un kit. Con tu plan de Claude escribes \"armar calendario\", y Claude te pregunta todo, te arma los regalos y lo publica.",
+     "como": "Mismo plano. Di 'Claude' bien claro.",
+     "pantalla": "Sin saber programar"
+    },
+    {
+     "t": "30–36 s",
+     "nombre": "Giro",
+     "digo": "Lo publicas gratis en Cloudflare o en Vercel, o con tu propio dominio. Y si empiezas tarde, los días que ya pasaron se abren de una.",
+     "como": "Mismo plano.",
+     "pantalla": "Y si empiezas tarde…"
+    },
+    {
+     "t": "36–40 s",
+     "nombre": "Acción",
+     "digo": "Comenta REGALO y te mando el kit, la guía para instalarlo y las ideas de los 24 regalos.",
+     "como": "Mirando al lente. REGALO separado y con fuerza.",
+     "pantalla": "Comenta REGALO"
+    }
+   ],
+   "textoPantalla": "Su regalo de diciembre, listo · 24 regalos, uno por día · Sin trampa · Fotos, voz, juegos… y una carta · Sin saber programar · Y si empiezas tarde… · Comenta REGALO",
+   "edicion": "Estilo Pantalla dividida (video-editor-architect). Grabar CRUDO: sin subtítulos, sin música, sin cortes. Si te equivocas, repite la frase completa. No decir 'hoy' ni 'mañana'.",
+   "descripcion": "",
+   "notas": "Guion completo, caption y DM en la carpeta del PC: 02-Contenido/Instagram/Reels/videos hablando/Calendario Adviento - REGALO/. Lo edita Claude.",
+   "jornada": 1
   }
  ],
  "ideas": [],

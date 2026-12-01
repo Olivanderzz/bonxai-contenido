@@ -1,6 +1,6 @@
 {
  "version": 3,
- "actualizado": "2026-12-01T01:15:50.000Z",
+ "actualizado": "2026-12-01T01:55:49.000Z",
  "inicioPlan": "",
  "guiones": [
   {
@@ -560,10 +560,10 @@
    "edicion": "Solo voz para 3D: dices solo tus frases. Deja 1 s de silencio donde entra el chip; sus líneas (en \"Cómo\") las pone la IA con su voz. Sin cifras del negocio (solo los nombres de las fugas). Permiso del familiar confirmado el 23 nov.",
    "stories": "Antes: “¿Tu caja cuadra todos los días? Sí / A veces / Ni idea”. Después: invita a pedir el diagnóstico por DM.",
    "descripcion": "Encontré 3 fugas de dinero en una importadora con inteligencia artificial, en una sola llamada 💸 Comenta FUGAS\n\nVendía bien, pero la caja no cuadraba, los pedidos llegaban por WhatsApp y la factura era a mano. Grabé la llamada, la IA la transcribió y con Claude encontramos dónde se iba la plata y qué automatizar primero.\n\nComenta FUGAS y te mando las 3 preguntas que hago para encontrar fugas de dinero en cualquier negocio.\n\n#negocios #automatizacion #emprendimiento #inteligenciaartificial",
-   "estado": "listo",
-   "fecha": "",
+   "estado": "editado",
+   "fecha": "2026-12-16",
    "hora": "",
-   "notas": "Radar 30 nov: SOLO VOZ, 3D, para el miércoles 16 dic. Regalo FUGAS: el texto está en 02-Contenido/Instagram/Reels/guiones-app-nov-2026-v2-regalos.md del PC (no va aquí). Las líneas del chip son propuesta.",
+   "notas": "Radar 30 nov: SOLO VOZ, 3D, para el miércoles 16 dic. Regalo FUGAS: el texto está en 02-Contenido/Instagram/Reels/guiones-app-nov-2026-v2-regalos.md del PC (no va aquí). Las líneas del chip son propuesta.\n30 nov: voz grabada y video 3D terminado (gorra azul claro). Está en videos hablando del PC y en Drive \"Para mi celular\". Falta caption, manychat y programar con el sí de Felipe.",
    "links": {
     "ig": "",
     "tt": ""
@@ -1196,15 +1196,15 @@
     "tt": ""
    },
    "metricas": {},
-   "estado": "listo",
+   "estado": "editado",
    "formato": "Hablando a cámara",
-   "fecha": "",
+   "fecha": "2026-12-14",
    "hora": "",
    "textoPantalla": "Ventas que nadie reporta 💸 · Ventas sin reportar × venta promedio × 4 · ~3 fallas de dinero por semana · DIAGNÓSTICO",
    "edicion": "Solo voz para 8 bits: lee seguido y con energía; deja 1 s entre partes (el editor quita las pausas y acelera la voz x1.2). Ojo: el banco dice \"fallas de dinero\", no que todas sean transferencias. Sin montos en pesos. Cierre TOFU (guardar): esa semana ya tiene el BOFU del 20 dic.",
    "stories": "Semana 3: caja de preguntas “¿Qué tarea te quita más tiempo?” o encuesta “¿Tu caja cuadra todos los días?”.",
    "descripcion": "Cuánta plata pierde tu negocio por ventas por transferencia que nadie reporta 💸 Haz esta cuenta\n\nVentas sin reportar a la semana × lo que vale una venta promedio × 4 = lo que se te va al mes.\n\nEn una tienda con 2 vendedores, el sistema hoy detecta unas 3 fallas de dinero por semana que antes nadie veía. Con que una sola sea una venta que antes se perdía, el sistema empieza a pagarse solo.\n\nComenta DIAGNÓSTICO y hacemos la cuenta con tu negocio.\n\n#negocios #pymes #ventas #automatizacion",
-   "notas": "Radar 30 nov: SOLO VOZ, 8 bits, para el lunes 14 dic. Cierre cambiado de DIAGNÓSTICO a \"guárdalo\" (TOFU).",
+   "notas": "Radar 30 nov: SOLO VOZ, 8 bits, para el lunes 14 dic. Cierre cambiado de DIAGNÓSTICO a \"guárdalo\" (TOFU).\n30 nov: voz grabada y video 8 bits terminado (gorra verde). Está en videos hablando del PC y en Drive \"Para mi celular\". Falta caption, manychat y programar con el sí de Felipe.",
    "objetivo": "Valor (rueda, mes 3, semana 3): que el dueño haga la cuenta con sus números y vea el costo de no tener control.",
    "duracion": "30–35 s",
    "id": "g48-voz",
@@ -1579,7 +1579,7 @@
     "tt": ""
    },
    "metricas": {},
-   "estado": "listo",
+   "estado": "editado",
    "formato": "Hablando a cámara",
    "fecha": "",
    "hora": "",
@@ -1587,7 +1587,7 @@
    "edicion": "Solo voz para 8 bits: lee seguido y con energía; deja 1 s entre partes (el editor quita las pausas y acelera la voz x1.2). Cifras del banco: tienda 3 h a la semana; de ir todos los días a 2 veces por semana. Sin SISTEMAS (no hay entregable todavía).",
    "stories": "",
    "descripcion": "3 cosas que puedes automatizar en tu negocio esta semana con inteligencia artificial (yo ya las uso) 📌\n\n1. Reporte de ventas en vivo: una tienda dejó de pasar 3 horas a la semana a Excel.\n2. Avisos automáticos al equipo: pasé de ir todos los días a mis apartamentos a ir 2 veces por semana.\n3. Respuesta automática a clientes: el que escribe de noche no espera.\n\nGuárdalo y comenta SISTEMAS si quieres saber por cuál empezar.\n\n#automatizacion #negocios #pymes",
-   "notas": "Radar 30 nov: SOLO VOZ, 8 bits, para la semana del 21 dic (cuenta como el hablado del día). Antes era B-roll; el gancho ahora abre con el conflicto (\"si todo pasa por ti\").",
+   "notas": "Radar 30 nov: SOLO VOZ, 8 bits, para la semana del 21 dic (cuenta como el hablado del día). Antes era B-roll; el gancho ahora abre con el conflicto (\"si todo pasa por ti\").\n30 nov: voz grabada y video 8 bits terminado (gorra roja). Está en videos hablando del PC y en Drive \"Para mi celular\". Falta caption, manychat y programar con el sí de Felipe.",
    "objetivo": "Lista para guardar en formato B-roll (semana 2 del plan). El valor va en pantalla, no solo en el caption.",
    "duracion": "25–30 s",
    "pilar": "IA para negocios",
@@ -2442,10 +2442,10 @@
    "edicion": "Solo voz para 8 bits: lee seguido y con energía; deja 1 s entre partes (el editor quita las pausas y acelera la voz x1.2). Cifras del banco: 7 alojamientos, de ir todos los días a 2 veces por semana, limpieza que se reporta sola. El giro cambió frente a la versión a cámara: \"primero ordené, después automaticé\" se parecía mucho al 3D del 6 dic.",
    "stories": "",
    "descripcion": "",
-   "estado": "listo",
-   "fecha": "",
+   "estado": "editado",
+   "fecha": "2026-12-07",
    "hora": "",
-   "notas": "Radar 30 nov: SOLO VOZ, 8 bits, para el lunes 7 dic. Grabar ya en el celular y pasarlo al PC para editar en el estilo 8 bits.",
+   "notas": "Radar 30 nov: SOLO VOZ, 8 bits, para el lunes 7 dic. Grabar ya en el celular y pasarlo al PC para editar en el estilo 8 bits.\n30 nov: voz grabada y video 8 bits terminado (gorra azul claro). Está en videos hablando del PC y en Drive \"Para mi celular\". Falta caption, manychat y programar con el sí de Felipe.",
    "links": {
     "ig": "",
     "tt": ""
@@ -2806,10 +2806,10 @@
    "edicion": "Solo voz para 3D: dices solo tus frases. Deja 1 s de silencio donde entra el chip; sus líneas (en \"Cómo\") las pone la IA con su voz. Cifras del banco (Felipe confirmó el 18 nov que se muestran): implementación 1,5-3 M COP; cliente ideal 30 M COP/mes o más (2-3 días de ventas); tienda ≈12 fallas de dinero al mes.",
    "stories": "",
    "descripcion": "",
-   "estado": "listo",
-   "fecha": "",
+   "estado": "editado",
+   "fecha": "2026-12-11",
    "hora": "",
-   "notas": "Radar 30 nov: SOLO VOZ, 3D, para el viernes 11 dic. Las líneas del chip son propuesta: Felipe las aprueba en el editor (/reel-3d).",
+   "notas": "Radar 30 nov: SOLO VOZ, 3D, para el viernes 11 dic. Las líneas del chip son propuesta: Felipe las aprueba en el editor (/reel-3d).\n30 nov: voz grabada y video 3D terminado (gorra roja). Está en videos hablando del PC y en Drive \"Para mi celular\". Falta caption, manychat y programar con el sí de Felipe.",
    "links": {
     "ig": "",
     "tt": ""

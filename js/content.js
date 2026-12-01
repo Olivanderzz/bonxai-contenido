@@ -75,12 +75,12 @@ const REEL_DAY = [
 ];
 
 const STRUCT = [
-  {t:"0–2 s",   n:"Gancho",            q:"Atención", d:"Tú + situación concreta. Máximo 12 palabras habladas desde el primer cuadro y 5-8 en pantalla. Arranca en movimiento, mirando al lente.", col:"#6B1626", k:"#fff"},
-  {t:"2–7 s",   n:"Dolor",             q:"Problema · interés", d:"La escena exacta que vive, para que diga “ese soy yo”.", col:"#D79A9A", k:"#2B1710"},
-  {t:"7–12 s",  n:"Agitar",            q:"Agitar", d:"Lo que le cuesta: plata, clientes, noches. Funciona como re-gancho.", col:"#F9A08D", k:"#2B1710"},
-  {t:"12–17 s", n:"El después",        q:"Deseo · después", d:"Cómo se ve su día cuando está resuelto (“Imagínate…”).", col:"#F7D774", k:"#2B1710"},
-  {t:"17–32 s", n:"Puente con prueba", q:"Solución · puente", d:"Cómo lo logré yo, en pantalla real. Qué se hizo, no cómo se programa.", col:"#AEC38E", k:"#2B1710"},
-  {t:"32–38 s", n:"Giro",              q:"Deseo", d:"Resultado inesperado, error u opinión: lo que hace que lo reenvíen.", col:"#EBCB9D", k:"#2B1710"},
+  {t:"0–2 s",   n:"Gancho",            q:"Atención", d:"Tú + situación concreta. Máximo 12 palabras habladas desde el primer cuadro, título fijo de 5-8 palabras arriba y algo que se ve en el segundo 1. De pie, pecho para arriba, en movimiento, mirando al lente.", col:"#6B1626", k:"#fff"},
+  {t:"2–5 s",   n:"Dolor",             q:"Problema · interés", d:"La escena exacta que vive, para que diga “ese soy yo”.", col:"#D79A9A", k:"#2B1710"},
+  {t:"5–8 s",   n:"Agitar",            q:"Agitar", d:"Lo que le cuesta: plata, clientes, noches. Funciona como re-gancho.", col:"#F9A08D", k:"#2B1710"},
+  {t:"8–11 s",  n:"El después",        q:"Deseo · después", d:"Cómo se ve su día cuando está resuelto (“Imagínate…”).", col:"#F7D774", k:"#2B1710"},
+  {t:"11–22 s", n:"Puente con prueba", q:"Solución · puente", d:"Cómo lo logré yo, en pantalla real. Qué se hizo, no cómo se programa.", col:"#AEC38E", k:"#2B1710"},
+  {t:"22–27 s", n:"Giro",              q:"Deseo", d:"Resultado inesperado, error u opinión: lo que hace que lo reenvíen.", col:"#EBCB9D", k:"#2B1710"},
   {t:"Últimos 3 s", n:"Acción",        q:"Acción", d:"Una sola: enviar, guardar o palabra clave. Conecta con el gancho para que el video vuelva a empezar.", col:"#8FB07A", k:"#2B1710"}
 ];
 const TECNICAS = [
@@ -331,9 +331,10 @@ const SEMANA_META = [
   {f:"Carrusel",          meta:1, max:2, que:"Caso paso a paso o lista para guardar, el mismo día que un reel", col:"#F7B7A8"}
 ];
 const TIPOS_GUION = [
-  ["Fuerte (caso real)", "35–45 s", "Los 7 bloques, con el conflicto en la primera frase"],
-  ["Lista o tips", "25–40 s", "Gancho → dolor en 1 frase → cada punto con su mini-resultado → acción (guardar o enviar)"],
-  ["Opinión", "25–35 s", "Gancho contrario → por qué todos lo creen → por qué falla, con mi prueba → qué hacer → acción"],
+  ["Fuerte (caso real)", "25–35 s", "Los 7 bloques, con el conflicto en la primera frase"],
+  ["Lista o tips", "20–30 s", "Gancho → dolor en 1 frase → cada punto con su mini-resultado → acción (guardar o enviar)"],
+  ["Opinión", "20–25 s", "Gancho contrario → por qué todos lo creen → por qué falla, con mi prueba → qué hacer → acción"],
+  ["POV con conocimiento", "10–20 s", "Situación que se ve sin sonido (como “Por qué la IA no me entiende: mis prompts”, 37 % de salto) → el tip → acción. Cuenta como conocimiento, no como humor"],
   ["Humor / POV", "7–15 s", "Situación que duele → remate. Sin solución; la acción es “mándaselo a…”"]
 ];
 /* Orden de la historia: conflicto primero (29 nov 2026, máster sección 7) */
@@ -351,7 +352,27 @@ const HISTORIA = {
   ],
   estilos: "En 3D se pueden reordenar tus frases para que el conflicto abra. En 8 bits y en video animado basta una nota de voz de 5 s con la frase del conflicto. En pantalla dividida se graba otra toma del gancho."
 };
-const RETENCION = ["Lo prometido en el gancho llega antes del 60 % del video.", "Micro-gancho cada 5-7 s (“pero eso no es lo peor”).", "Cambio de plano cada 3-5 s: cara, pantalla, texto, acercamiento.", "Subtítulos siempre."];
+const RETENCION = ["Meta de cada reel: que se vaya menos del 50 % en 3 s (en Instagram: “tasa de omisión”). Con menos de 50 %, 21 de 29 reels pasaron de 1.000 de alcance; con más, 9 de 75.", "Título fijo arriba desde el cuadro 0 (5-8 palabras) y subtítulos de 3-5 palabras debajo de la cara.", "Segundo 1 visual: la pantalla con el resultado, el objeto, la escena o el antes. La cara sola no frena a nadie.", "Plano de pie, de pecho para arriba. Nunca cuerpo entero sentado.", "Del gancho al dolor sin “quédate hasta el final”: el regalo se anuncia solo en texto pequeño.", "Lo prometido en el gancho llega antes del 60 % del video.", "Micro-gancho cada 5-7 s (“pero eso no es lo peor”).", "Algo cambia cada 2-3 s: corte, zoom, pantalla, B-roll, texto.", "Hablados de 20-30 s hasta que el salto típico baje de 50 %. Nunca resubir un clip: para probar dos arranques, Reels de prueba."];
+/* Reglas de edición para Juliana (30 nov 2026, diagnóstico de retención) */
+const EDICION_JULI = [
+  ["Primer cuadro = primera palabra", "Corta todo lo de antes: respiración, “bueno”, mirada al lado. Nada de negro ni fundido al inicio (4 videos arrancaron con 0,1-0,3 s en negro)."],
+  ["Título fijo arriba, desde el cuadro 0", "La frase del gancho en 5-8 palabras, máximo 2 líneas, letra gruesa y grande, con sombra o franja. Se queda al menos hasta el segundo 3. Viene en cada guion como “TÍTULO FIJO”."],
+  ["Subtítulos de 3-5 palabras, debajo de la cara", "Nunca una palabra suelta en el centro del pecho. Resalta en color la palabra importante."],
+  ["Cara grande", "Si el plano viene abierto, acércalo hasta el pecho. La cara va en la mitad de arriba, centrada."],
+  ["Algo cambia cada 2-3 s", "Corte de salto quitando silencios, zoom de 110-120 % en la frase fuerte, la pantalla, un B-roll o un texto que entra."],
+  ["Lo visual del guion va al segundo 0-2", "Si hay pantalla, resultado u objeto, se muestra al inicio aunque después vuelva a salir."],
+  ["Respeta la duración del guion", "Si queda largo, se corta primero el bloque del problema, nunca el gancho ni el cierre."],
+  ["Música bien por debajo de la voz", "En los B-roll, máximo 3 líneas de texto por pantalla."],
+  ["Final que lleva al inicio", "Sin logo ni pantalla de cierre: la última frase corta y el video vuelve a empezar."],
+  ["Portada con el título centrado", "Que no la corte la cuadrícula del perfil."]
+];
+const PRUEBAS_JULI = ["Sin sonido: en 3 s se entiende de qué trata.", "Solo el primer cuadro: ¿frenaría el dedo? (no es negro, se lee el título).", "La primera palabra suena antes de 0,3 s.", "Nunca pasan más de 3 s sin un cambio.", "Dura lo que dice el guion."];
+/* Diagnóstico del 30 nov 2026 (105 reels, API de Instagram) */
+const DIAG30 = {
+  link: "https://claude.ai/artifact/CoVVvJdZQphUy5pLL1USg8",
+  cifras: [["72 %", "de los reels con menos de 50 % de salto pasaron de 1.000"], ["12 %", "de los reels con 50 % o más pasaron de 1.000"], ["1 de 24", "hablados a cámara pasó de 1.000; se ven 8 s de 40-70 s"]],
+  causas: ["La cara se ve pequeña: plano abierto, sentado.", "No hay título fijo: el subtítulo sale de a una palabra.", "Nada cambia: hasta 57 s en un mismo plano.", "El segundo 1 es igual al de todos: una cara diciendo una frase.", "Los segundos 3-7 se gastan en “quédate hasta el final”."]
+};
 const HOOK_FAM = [
   {n:"Situación tuya", p:"Si [situación concreta], [consecuencia]", ej:["Si tienes vendedores, se te está yendo plata y no sabes por dónde.","Si tienes un Airbnb, vives pegado al celular."]},
   {n:"Pérdida", p:"Estás perdiendo [plata/clientes/tiempo] por [cosa pequeña]", ej:["Estás perdiendo clientes por contestar el WhatsApp a las 9 de la noche."]},

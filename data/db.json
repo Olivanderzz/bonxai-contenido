@@ -1,6 +1,6 @@
 {
  "version": 3,
- "actualizado": "2026-12-05T21:45:40.000Z",
+ "actualizado": "2026-12-05T21:57:28.000Z",
  "inicioPlan": "",
  "guiones": [
   {
@@ -2145,7 +2145,7 @@
    "ganchos": [
     {
      "tipo": "T1 Objeto + número (A)",
-     "txt": "Arma con Claude un CRM que parece un videojuego. Son 3 pasos. Paso 1…"
+     "txt": "Arma con Claude un CRM que parece un videojuego, sin saber programar. Son 3 pasos. Paso 1…"
     },
     {
      "tipo": "Le pedí a Claude… (B, probado)",
@@ -2156,7 +2156,7 @@
     {
      "t": "0–3 s",
      "nombre": "Promesa",
-     "digo": "Arma con Claude un CRM que parece un videojuego. Son 3 pasos. Paso 1…",
+     "digo": "Arma con Claude un CRM que parece un videojuego, sin saber programar. Son 3 pasos. Paso 1…",
      "como": "Pantalla dividida desde el cuadro 0.",
      "pantalla": "TÍTULO FIJO: Tu CRM tipo videojuego en 3 pasos 🎮 · arriba: la ciudad del CRM moviéndose (montos tapados)"
     },
@@ -2201,19 +2201,20 @@
    "textoPantalla": "TÍTULO FIJO: Tu CRM tipo videojuego en 3 pasos 🎮 · Paso 1 Conecta lo que ya usas · Paso 2 Cada apartamento, un edificio · Paso 3 Lo tocas y ves su mes, en vivo · Guárdalo",
    "edicion": "SEGUNDO 1 (5 dic): arriba el CRM tipo videojuego moviéndose (datos ocultos). PLANTILLA: A · Lista con promesa grande · familia T1 (objeto + número). TÍTULO FIJO arriba desde el cuadro 0 hasta el segundo 3 o más: «Tu CRM tipo videojuego en 4 pasos 🎮». Pantalla dividida (R19) por defecto: arriba lo que se promete, funcionando desde el cuadro 0; abajo yo de pie, pecho para arriba, subtítulos de 3-5 palabras. Lo prometido empieza antes del segundo 3: nada de contexto, “quédate hasta el final” ni explicar la herramienta antes. Algo nuevo se ve cada 3-4 s. PRUEBA DE GANCHO: graba el A y el B («Le pedí a Claude un CRM y me hizo un videojuego.»); Juli exporta 2 versiones que solo cambian los primeros 3 s; la B sale como Reel de prueba y gana la de menor tasa de omisión. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 26–30 s. Nunca montos reales en pantalla: todas las cifras de plata del panel van tapadas o desenfocadas (Felipe, 5 dic). Separarlo al menos 1 semana del Máster 2 (mismo panel) y de «Cuánto me deja cada apartamento».",
    "stories": "",
-   "descripcion": "Arma con Claude un CRM que parece un videojuego, en 3 pasos 🎮\n\n1. Conecta lo que ya usas: el correo, el calendario y donde anotas los gastos.\n2. Pide que cada cosa que manejas sea un edificio.\n3. Tócalo y ves cuánto entró este mes, en vivo.\n\nYo lo uso con mis 7 alojamientos: cuando llega una reserva, la plata aparece sola en el edificio.\n\nGuárdalo para cuando armes el tuyo.\n\n#claude #inteligenciaartificial #crm",
-   "notas": "Radar 23 nov: para el domingo 13 dic.\nFuente: MÁSTER del 16 nov 2026 (00-Estrategia/marca-personal/06_MASTER_16nov.md), guion 6 (fuerte, ya en 7 bloques).\nOjo: es el mismo CRM del video animado de Ciudad Nido (publicado el 12 nov). Aquí va material nuevo: tú a cámara y la pantalla real, nunca clips del animado. El Eje Homes aparece solo como caso: sin direcciones, códigos de chapas, datos de huéspedes ni nombre o teléfono de la persona del aseo.\nRadar del 18 nov 2026 (01-Calendario/radar-semanal/2026-11-16.md). Fecha propuesta: miércoles 25 nov.\n\nJornada del 1 dic: #7 · sale dom 20.\n\n5 dic 2026 (auditoría de retención, aprobada por Felipe): reescrito con la fórmula TOFU de 4 tiempos (promesa → entrega antes del s3 → escalada → regalo), gancho de familia TOFU y segundo 1 que no es la cara. Informe: https://claude.ai/artifact/TyrUvnMgejrWd9eBbHLqU4 ANTES DE GRABAR: los 4 pasos son una propuesta armada con lo que dice el guion anterior; Felipe los ajusta a como lo hizo de verdad. Si tocaste código a mano, quita «sin saber programar».\n\n5 dic 2026 (respuestas de Felipe): pasos reescritos con el CRM real (Ciudad El Eje: lee el correo de Airbnb cada 5 minutos, los calendarios y el bot de gastos de Telegram; cada alojamiento es un edificio que abre su reporte). Felipe pidió menos pasos y más fáciles: quedaron 3. Se quitó «sin saber programar» (no confirmado). Nunca montos reales en pantalla: todas las cifras de plata del panel van tapadas o desenfocadas (Felipe, 5 dic).",
+   "descripcion": "Arma con Claude un CRM que parece un videojuego sin saber programar, en 3 pasos 🎮\n\n1. Conecta lo que ya usas: el correo, el calendario y donde anotas los gastos.\n2. Pide que cada cosa que manejas sea un edificio.\n3. Tócalo y ves cuánto entró este mes, en vivo.\n\nYo lo uso con mis 7 alojamientos: cuando llega una reserva, la plata aparece sola en el edificio.\n\nGuárdalo para cuando armes el tuyo.\n\n#claude #inteligenciaartificial #crm",
+   "notas": "Radar 23 nov: para el domingo 13 dic.\nFuente: MÁSTER del 16 nov 2026 (00-Estrategia/marca-personal/06_MASTER_16nov.md), guion 6 (fuerte, ya en 7 bloques).\nOjo: es el mismo CRM del video animado de Ciudad Nido (publicado el 12 nov). Aquí va material nuevo: tú a cámara y la pantalla real, nunca clips del animado. El Eje Homes aparece solo como caso: sin direcciones, códigos de chapas, datos de huéspedes ni nombre o teléfono de la persona del aseo.\nRadar del 18 nov 2026 (01-Calendario/radar-semanal/2026-11-16.md). Fecha propuesta: miércoles 25 nov.\n\nJornada del 1 dic: #7 · sale dom 20.\n\n5 dic 2026 (auditoría de retención, aprobada por Felipe): reescrito con la fórmula TOFU de 4 tiempos (promesa → entrega antes del s3 → escalada → regalo), gancho de familia TOFU y segundo 1 que no es la cara. Informe: https://claude.ai/artifact/TyrUvnMgejrWd9eBbHLqU4 ANTES DE GRABAR: los 4 pasos son una propuesta armada con lo que dice el guion anterior; Felipe los ajusta a como lo hizo de verdad. Si tocaste código a mano, quita «sin saber programar».\n\n5 dic 2026 (respuestas de Felipe): pasos reescritos con el CRM real (Ciudad El Eje: lee el correo de Airbnb cada 5 minutos, los calendarios y el bot de gastos de Telegram; cada alojamiento es un edificio que abre su reporte). Felipe pidió menos pasos y más fáciles: quedaron 3. Se quitó «sin saber programar» (no confirmado). Nunca montos reales en pantalla: todas las cifras de plata del panel van tapadas o desenfocadas (Felipe, 5 dic).\n\n5 dic 2026 (Felipe): confirmó que no sabe programar: vuelve «sin saber programar» al gancho y al caption.",
    "objetivo": "Caso fuerte (7 bloques): sistema propio en pantalla real.",
    "duracion": "26–30 s",
    "pilar": "IA para negocios",
    "angulo": "",
-   "id": "m6-g6",
+   "id": "m6-g7",
    "n": 53,
    "titulo": "Máster 6 · Tu CRM tipo videojuego en 3 pasos",
-   "gancho": "Arma con Claude un CRM que parece un videojuego. Son 3 pasos. Paso 1…",
+   "gancho": "Arma con Claude un CRM que parece un videojuego, sin saber programar. Son 3 pasos. Paso 1…",
    "cat": "Resultado",
    "etapa": "TOFU",
    "reemplaza": [
+    "m6-g6",
     "m6-g5",
     "m6-ret2",
     "m6-ret",
@@ -3366,22 +3367,22 @@
    "jornada": 5
   },
   {
-   "id": "t-whatsapp-11pm-v2-g5",
+   "id": "t-telegram-11pm-g6",
    "n": 67,
-   "titulo": "B-roll · Tu WhatsApp contesta solo a las 11 p. m.",
+   "titulo": "B-roll · Tu Telegram contesta solo a las 11 p. m.",
    "pilar": "IA para negocios",
    "angulo": "",
    "formato": "B-roll con texto",
    "objetivo": "B-roll de problema. El valor va en pantalla; el detalle, en el caption.",
    "duracion": "9–12 s",
-   "gancho": "Tu WhatsApp puede contestar solo a las 11 p. m.",
+   "gancho": "Tu Telegram contesta solo a las 11 p. m.",
    "ganchos": [
     {
      "tipo": "T8 Resultado primero (A)",
-     "txt": "Tu WhatsApp puede contestar solo a las 11 p. m."
+     "txt": "Tu Telegram contesta solo a las 11 p. m."
     },
     {
-     "tipo": "T9 Situación que se ve (B)",
+     "tipo": "T8 Resultado primero (B)",
      "txt": "11 p. m.: «¿precio?». Y se contestó solo."
     }
    ],
@@ -3391,14 +3392,14 @@
      "nombre": "Promesa",
      "digo": "",
      "como": "",
-     "pantalla": "TÍTULO FIJO: Tu WhatsApp puede contestar solo a las 11 p. m. · la respuesta automática entrando, hora 11 p. m. visible"
+     "pantalla": "TÍTULO FIJO: Tu Telegram contesta solo a las 11 p. m. · la respuesta automática entrando, hora 11 p. m. visible"
     },
     {
      "t": "3–6 s",
      "nombre": "Entrega",
      "digo": "",
      "como": "",
-     "pantalla": "WhatsApp Business → Mensaje de ausencia"
+     "pantalla": "Telegram → Ajustes → Telegram Business → Mensaje de ausencia"
     },
     {
      "t": "6–10 s",
@@ -3415,14 +3416,14 @@
      "pantalla": "Guárdalo 📌"
     }
    ],
-   "textoPantalla": "TÍTULO FIJO: Tu WhatsApp puede contestar solo a las 11 p. m. · WhatsApp Business → Mensaje de ausencia · Tu horario + qué hacer mientras · Guárdalo",
-   "edicion": "SEGUNDO 1 (5 dic): la respuesta automática entrando en el celular del cliente a las 11 p. m. (distinto del POV del celular vibrando en la cama). PLANTILLA: B-roll · resultado primero · familia T8 (resultado primero). TÍTULO FIJO arriba desde el cuadro 0 hasta el segundo 3 o más: «Tu WhatsApp puede contestar solo a las 11 p. m.». B-roll: la escena del segundo 1 es la del título (nunca el portátil con luz morada). Máximo 3 líneas por pantalla, un cambio cada 2-3 s. PRUEBA DE GANCHO: la B cambia solo el texto del primer cuadro por «11 p. m.: «¿precio?». Y se contestó solo.» y sale como Reel de prueba. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 9–12 s. Antes de grabar, confirmar en el celular la ruta exacta del mensaje de ausencia (Herramientas para la empresa) y que se pueda poner horario.",
+   "textoPantalla": "TÍTULO FIJO: Tu Telegram contesta solo a las 11 p. m. · Ajustes → Telegram Business → Mensaje de ausencia · Tu horario + qué hacer mientras · Guárdalo",
+   "edicion": "SEGUNDO 1 (5 dic): la respuesta automática entrando en el celular del cliente a las 11 p. m. (distinto del POV del celular vibrando en la cama). PLANTILLA: B-roll · resultado primero · familia T8 (resultado primero). TÍTULO FIJO arriba desde el cuadro 0 hasta el segundo 3 o más: «Tu Telegram puede contestar solo a las 11 p. m.». B-roll: la escena del segundo 1 es la del título (nunca el portátil con luz morada). Máximo 3 líneas por pantalla, un cambio cada 2-3 s. PRUEBA DE GANCHO: la B cambia solo el texto del primer cuadro por «11 p. m.: «¿precio?». Y se contestó solo.» y sale como Reel de prueba. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 9–12 s. Antes de grabar, confirmar en el celular la ruta exacta del mensaje de ausencia (Ajustes → Telegram Business; requiere Telegram Premium) y que se pueda poner horario.",
    "stories": "",
-   "descripcion": "",
+   "descripcion": "Tu Telegram puede contestar solo mientras duermes 🌙\n\nAjustes → Telegram Business → Mensaje de ausencia. Ponle tu horario y deja escrito qué hacer mientras: tu catálogo, tus precios y a qué hora respondes. (Necesita Telegram Premium.)\n\nGuárdalo para activarlo hoy.\n\n#telegram #automatizacion #emprendimiento",
    "estado": "listo",
    "fecha": "",
    "hora": "",
-   "notas": "Radar 23 nov: para el martes 15 dic.\nRadar del 18 nov 2026 (01-Calendario/radar-semanal/2026-11-16.md). Gancho nuevo #16 para la lista de Juliana. Tomas nuevas (nunca una toma ya publicada).\n\nJornada del 1 dic: #8 · sale mar 22.\n\n5 dic 2026 (auditoría de retención, aprobada por Felipe): reescrito con la fórmula TOFU de 4 tiempos (promesa → entrega antes del s3 → escalada → regalo), gancho de familia TOFU y segundo 1 que no es la cara. Informe: https://claude.ai/artifact/TyrUvnMgejrWd9eBbHLqU4 El título anterior («¿Contestas el WhatsApp a las 11 p. m.?») era dolor de dueño en TOFU (H4). Separarlo al menos una semana del POV «11 p. m. y otra vez ¿precio?».\n\nPENDIENTE (5 dic): Felipe aún no confirmó en su celular la ruta del Mensaje de ausencia ni que deje poner horario. Revisarlo el día que se grabe la pantalla.",
+   "notas": "Radar 23 nov: para el martes 15 dic.\nRadar del 18 nov 2026 (01-Calendario/radar-semanal/2026-11-16.md). Gancho nuevo #16 para la lista de Juliana. Tomas nuevas (nunca una toma ya publicada).\n\nJornada del 1 dic: #8 · sale mar 22.\n\n5 dic 2026 (auditoría de retención, aprobada por Felipe): reescrito con la fórmula TOFU de 4 tiempos (promesa → entrega antes del s3 → escalada → regalo), gancho de familia TOFU y segundo 1 que no es la cara. Informe: https://claude.ai/artifact/TyrUvnMgejrWd9eBbHLqU4 El título anterior («¿Contestas el WhatsApp a las 11 p. m.?») era dolor de dueño en TOFU (H4). Separarlo al menos una semana del POV «11 p. m. y otra vez ¿precio?».\n\nPENDIENTE (5 dic): Felipe aún no confirmó en su celular la ruta del Mensaje de ausencia ni que deje poner horario. Revisarlo el día que se grabe la pantalla.\n\n5 dic 2026 (Felipe): lo quiere por Telegram, no por WhatsApp. Ruta según Telegram (blog Telegram Business): Ajustes → Telegram Business → Mensaje de ausencia, con horario. Necesita Telegram Premium. Confirmar en el celular al grabar la pantalla.",
    "links": {
     "ig": "",
     "tt": ""
@@ -3431,6 +3432,7 @@
    "cat": "Problema",
    "etapa": "TOFU",
    "reemplaza": [
+    "t-whatsapp-11pm-v2-g5",
     "t-whatsapp-11pm-v2-ret3",
     "t-whatsapp-11pm-v2-ret",
     "t-whatsapp-11pm-v2"
@@ -3438,7 +3440,7 @@
    "jornada": 7,
    "plantilla": "B-roll · resultado primero",
    "familia": "T8",
-   "seg1": "La respuesta automática entrando en el celular del cliente a las 11 p. m."
+   "seg1": "La respuesta automática entrando en el Telegram del cliente a las 11 p. m."
   },
   {
    "id": "t-vacaciones-v2-g5",
@@ -4431,6 +4433,8 @@
   "t-vacaciones-v2-ret3",
   "t-whatsapp-11pm-v2-ret3",
   "m6-g5",
-  "t-cuanto-dejo-g5"
+  "t-cuanto-dejo-g5",
+  "m6-g6",
+  "t-whatsapp-11pm-v2-g5"
  ]
 }

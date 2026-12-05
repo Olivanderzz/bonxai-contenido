@@ -1,6 +1,6 @@
 {
  "version": 3,
- "actualizado": "2026-12-05T16:35:34.000Z",
+ "actualizado": "2026-12-05T21:45:40.000Z",
  "inicioPlan": "",
  "guiones": [
   {
@@ -1807,30 +1807,63 @@
    "seg1": "El reporte de ventas en vivo en tu mano, dentro de la tienda"
   },
   {
-   "id": "t-cuanto-dejo-g5",
+   "id": "t-cuanto-dejo-g6",
    "n": 75,
-   "titulo": "Cuánto me dejó cada apartamento, en una pantalla",
+   "titulo": "B-roll · Cuánto me deja cada apartamento, en vivo",
    "pilar": "IA para negocios",
    "angulo": "",
    "formato": "B-roll con texto",
    "objetivo": "",
-   "duracion": "",
-   "gancho": "Así veo cuánto me dejó cada apartamento el mes pasado.",
+   "duracion": "10–13 s",
+   "gancho": "Así veo cuánto me deja cada apartamento, en vivo.",
    "ganchos": [
     {
      "tipo": "T8 Resultado primero (A)",
-     "txt": "Así veo cuánto me dejó cada apartamento el mes pasado."
+     "txt": "Así veo cuánto me deja cada apartamento, en vivo."
+    },
+    {
+     "tipo": "T8 Resultado primero (B)",
+     "txt": "Llega una reserva y la plata aparece sola en el edificio."
     }
    ],
-   "escenas": [],
-   "textoPantalla": "TÍTULO FIJO: Cuánto me dejó cada apartamento, en una pantalla",
-   "edicion": "SEGUNDO 1 (5 dic): El panel con lo que dejó cada apartamento (cifras tapadas). PLANTILLA: B · Recorrido del sistema · familia T8 Resultado primero. Falta el guion completo con la fórmula TOFU de 4 tiempos (promesa → entrega antes del s3 → escalada → regalo).",
+   "escenas": [
+    {
+     "t": "0–3 s",
+     "nombre": "Promesa",
+     "digo": "",
+     "como": "",
+     "pantalla": "TÍTULO FIJO: Así veo cuánto me deja cada apartamento · la ciudad del CRM: un dedo toca un edificio y se abre su reporte (montos tapados)"
+    },
+    {
+     "t": "3–6 s",
+     "nombre": "Entrega",
+     "digo": "",
+     "como": "",
+     "pantalla": "Llega el correo de la reserva → la plata del mes sube sola (montos tapados)"
+    },
+    {
+     "t": "6–10 s",
+     "nombre": "Escalada",
+     "digo": "",
+     "como": "",
+     "pantalla": "Cada edificio, su mes: lo que entró, lo que salió y lo que queda"
+    },
+    {
+     "t": "10–12 s",
+     "nombre": "Cierre",
+     "digo": "",
+     "como": "",
+     "pantalla": "Guárdalo 📌"
+    }
+   ],
+   "textoPantalla": "TÍTULO FIJO: Así veo cuánto me deja cada apartamento · Llega la reserva → sube sola · Cada edificio, su mes · Guárdalo",
+   "edicion": "SEGUNDO 1 (5 dic): un dedo tocando un edificio de la ciudad y el reporte abriéndose. PLANTILLA: B · Recorrido del sistema · familia T8. TÍTULO FIJO arriba desde el cuadro 0: «Así veo cuánto me deja cada apartamento». B-roll: máximo 3 líneas por pantalla, un cambio cada 2-3 s. PRUEBA DE GANCHO: la B cambia solo el texto del primer cuadro por «Llega una reserva y la plata aparece sola en el edificio.» y sale como Reel de prueba. Grabar la pantalla del panel en el celular, no una captura. Nunca montos reales en pantalla: todas las cifras de plata del panel van tapadas o desenfocadas (Felipe, 5 dic). Separarlo al menos 1 semana del Máster 2 y del Máster 6 (mismo panel). Máximo 10–13 s.",
    "stories": "",
-   "descripcion": "",
-   "estado": "idea",
+   "descripcion": "Así veo cuánto me deja cada uno de mis 7 alojamientos, en vivo 🏡\n\nCuando llega una reserva, el sistema lee el correo de Airbnb y la plata del mes sube sola. Cada apartamento es un edificio: lo tocas y ves lo que entró, lo que salió y lo que queda.\n\nGuárdalo para cuando armes el tuyo.\n\n#airbnb #automatizacion #inteligenciaartificial",
+   "estado": "listo",
    "fecha": "",
    "hora": "",
-   "notas": "Idea del banco TOFU del máster (18 nov 2026). Falta el guion completo con la fórmula de 7 bloques o su versión corta.\n\n5 dic 2026 (auditoría de retención, aprobada por Felipe): reescrito con la fórmula TOFU de 4 tiempos (promesa → entrega antes del s3 → escalada → regalo), gancho de familia TOFU y segundo 1 que no es la cara. Informe: https://claude.ai/artifact/TyrUvnMgejrWd9eBbHLqU4 El gancho anterior terminaba en «Si no, te falta esto» (H5). Confirmar que el panel muestra ingresos por apartamento; si no, no se graba.",
+   "notas": "Idea del banco TOFU del máster (18 nov 2026). Falta el guion completo con la fórmula de 7 bloques o su versión corta.\n\n5 dic 2026 (auditoría de retención, aprobada por Felipe): reescrito con la fórmula TOFU de 4 tiempos (promesa → entrega antes del s3 → escalada → regalo), gancho de familia TOFU y segundo 1 que no es la cara. Informe: https://claude.ai/artifact/TyrUvnMgejrWd9eBbHLqU4 El gancho anterior terminaba en «Si no, te falta esto» (H5). Confirmar que el panel muestra ingresos por apartamento; si no, no se graba.\n\n5 dic 2026 (respuestas de Felipe): Felipe confirmó que el panel muestra lo que entra por apartamento y por mes, en vivo: lee el correo de la reserva y lo reporta solo. Pasa de idea a guion listo. Nunca montos reales en pantalla: todas las cifras de plata del panel van tapadas o desenfocadas (Felipe, 5 dic).",
    "links": {
     "ig": "",
     "tt": ""
@@ -1839,12 +1872,13 @@
    "cat": "Carencia",
    "etapa": "TOFU",
    "reemplaza": [
+    "t-cuanto-dejo-g5",
     "t-cuanto-dejo-ret",
     "t-cuanto-dejo"
    ],
    "plantilla": "B · Recorrido del sistema",
    "familia": "T8",
-   "seg1": "El panel con lo que dejó cada apartamento (cifras tapadas)"
+   "seg1": "Un dedo toca un edificio de la ciudad y se abre su reporte (montos tapados)"
   },
   {
    "id": "t-por-donde-ret",
@@ -2111,10 +2145,10 @@
    "ganchos": [
     {
      "tipo": "T1 Objeto + número (A)",
-     "txt": "Arma tu propio CRM tipo videojuego con Claude, sin saber programar. Paso 1…"
+     "txt": "Arma con Claude un CRM que parece un videojuego. Son 3 pasos. Paso 1…"
     },
     {
-     "tipo": "Resultado + sin código (B)",
+     "tipo": "Le pedí a Claude… (B, probado)",
      "txt": "Le pedí a Claude un CRM y me hizo un videojuego."
     }
    ],
@@ -2122,40 +2156,33 @@
     {
      "t": "0–3 s",
      "nombre": "Promesa",
-     "digo": "Arma tu propio CRM tipo videojuego con Claude, sin saber programar. Paso 1…",
+     "digo": "Arma con Claude un CRM que parece un videojuego. Son 3 pasos. Paso 1…",
      "como": "Pantalla dividida desde el cuadro 0.",
-     "pantalla": "TÍTULO FIJO: Tu CRM tipo videojuego en 4 pasos 🎮 · arriba: el CRM moviéndose (datos ocultos)"
+     "pantalla": "TÍTULO FIJO: Tu CRM tipo videojuego en 3 pasos 🎮 · arriba: la ciudad del CRM moviéndose (montos tapados)"
     },
     {
-     "t": "3–9 s",
-     "nombre": "Paso 1",
-     "digo": "Le haces a Claude la lista de lo que manejas. En mi caso, siete apartamentos.",
+     "t": "3–10 s",
+     "nombre": "Paso 1 · Conecta lo que ya usas",
+     "digo": "Paso uno: le dices a Claude de dónde sale la información. En mi caso, el correo de Airbnb, el calendario y el bot donde anoto los gastos.",
      "como": "",
-     "pantalla": "Paso 1 · La lista de lo que manejas"
+     "pantalla": "Paso 1 · Conecta lo que ya usas: correo · calendario · gastos"
     },
     {
-     "t": "9–15 s",
-     "nombre": "Paso 2",
-     "digo": "Le dices en qué estado puede estar cada uno: con huésped, por limpiar, listo.",
+     "t": "10–17 s",
+     "nombre": "Paso 2 · Cada cosa, un edificio",
+     "digo": "Paso dos: le pides que cada apartamento sea un edificio. Si hay huésped, se ve. Si toca limpieza, se ve.",
      "como": "",
-     "pantalla": "Paso 2 · Los estados"
+     "pantalla": "Paso 2 · Cada apartamento es un edificio · recorrido por la ciudad"
     },
     {
-     "t": "15–21 s",
-     "nombre": "Paso 3",
-     "digo": "Le pides que cada apartamento sea un edificio y que cada estado se vea, no que se lea.",
+     "t": "17–25 s",
+     "nombre": "Paso 3 · lo mejor",
+     "digo": "Paso tres: tocas el edificio y te dice cuánto entró este mes. Llega una reserva y la plata sube sola, en vivo.",
      "como": "",
-     "pantalla": "Paso 3 · Que se vea, no que se lea"
+     "pantalla": "Paso 3 · Lo tocas y ves su mes (montos tapados) · llega una reserva → sube en vivo"
     },
     {
-     "t": "21–27 s",
-     "nombre": "Paso 4 · lo mejor",
-     "digo": "Y lo pruebas con tu equipo. Si hay huésped, se ve. Si toca limpieza, se ve. Un sistema que nadie usa no sirve; este sí lo usan.",
-     "como": "",
-     "pantalla": "Paso 4 · Lo prueba tu equipo · recorrido por el CRM"
-    },
-    {
-     "t": "27–30 s",
+     "t": "25–28 s",
      "nombre": "Regalo",
      "digo": "Guárdalo para cuando armes el tuyo.",
      "como": "",
@@ -2171,22 +2198,23 @@
    "formato": "Demo o animado",
    "fecha": "",
    "hora": "",
-   "textoPantalla": "TÍTULO FIJO: Tu CRM tipo videojuego en 4 pasos 🎮 · Paso 1 La lista · Paso 2 Los estados · Paso 3 Que se vea · Paso 4 Lo prueba tu equipo · Guárdalo",
-   "edicion": "SEGUNDO 1 (5 dic): arriba el CRM tipo videojuego moviéndose (datos ocultos). PLANTILLA: A · Lista con promesa grande · familia T1 (objeto + número). TÍTULO FIJO arriba desde el cuadro 0 hasta el segundo 3 o más: «Tu CRM tipo videojuego en 4 pasos 🎮». Pantalla dividida (R19) por defecto: arriba lo que se promete, funcionando desde el cuadro 0; abajo yo de pie, pecho para arriba, subtítulos de 3-5 palabras. Lo prometido empieza antes del segundo 3: nada de contexto, “quédate hasta el final” ni explicar la herramienta antes. Algo nuevo se ve cada 3-4 s. PRUEBA DE GANCHO: graba el A y el B («Le pedí a Claude un CRM y me hizo un videojuego.»); Juli exporta 2 versiones que solo cambian los primeros 3 s; la B sale como Reel de prueba y gana la de menor tasa de omisión. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 28–32 s.",
+   "textoPantalla": "TÍTULO FIJO: Tu CRM tipo videojuego en 3 pasos 🎮 · Paso 1 Conecta lo que ya usas · Paso 2 Cada apartamento, un edificio · Paso 3 Lo tocas y ves su mes, en vivo · Guárdalo",
+   "edicion": "SEGUNDO 1 (5 dic): arriba el CRM tipo videojuego moviéndose (datos ocultos). PLANTILLA: A · Lista con promesa grande · familia T1 (objeto + número). TÍTULO FIJO arriba desde el cuadro 0 hasta el segundo 3 o más: «Tu CRM tipo videojuego en 4 pasos 🎮». Pantalla dividida (R19) por defecto: arriba lo que se promete, funcionando desde el cuadro 0; abajo yo de pie, pecho para arriba, subtítulos de 3-5 palabras. Lo prometido empieza antes del segundo 3: nada de contexto, “quédate hasta el final” ni explicar la herramienta antes. Algo nuevo se ve cada 3-4 s. PRUEBA DE GANCHO: graba el A y el B («Le pedí a Claude un CRM y me hizo un videojuego.»); Juli exporta 2 versiones que solo cambian los primeros 3 s; la B sale como Reel de prueba y gana la de menor tasa de omisión. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 26–30 s. Nunca montos reales en pantalla: todas las cifras de plata del panel van tapadas o desenfocadas (Felipe, 5 dic). Separarlo al menos 1 semana del Máster 2 (mismo panel) y de «Cuánto me deja cada apartamento».",
    "stories": "",
-   "descripcion": "Arma tu propio CRM tipo videojuego con Claude, sin saber programar 🎮\n\n1. Haz la lista de lo que manejas.\n2. Define en qué estado puede estar cada cosa.\n3. Pide que cada estado se vea, no que se lea.\n4. Pruébalo con tu equipo.\n\nGuárdalo para cuando armes el tuyo.\n\n#claude #inteligenciaartificial #crm",
-   "notas": "Radar 23 nov: para el domingo 13 dic.\nFuente: MÁSTER del 16 nov 2026 (00-Estrategia/marca-personal/06_MASTER_16nov.md), guion 6 (fuerte, ya en 7 bloques).\nOjo: es el mismo CRM del video animado de Ciudad Nido (publicado el 12 nov). Aquí va material nuevo: tú a cámara y la pantalla real, nunca clips del animado. El Eje Homes aparece solo como caso: sin direcciones, códigos de chapas, datos de huéspedes ni nombre o teléfono de la persona del aseo.\nRadar del 18 nov 2026 (01-Calendario/radar-semanal/2026-11-16.md). Fecha propuesta: miércoles 25 nov.\n\nJornada del 1 dic: #7 · sale dom 20.\n\n5 dic 2026 (auditoría de retención, aprobada por Felipe): reescrito con la fórmula TOFU de 4 tiempos (promesa → entrega antes del s3 → escalada → regalo), gancho de familia TOFU y segundo 1 que no es la cara. Informe: https://claude.ai/artifact/TyrUvnMgejrWd9eBbHLqU4 ANTES DE GRABAR: los 4 pasos son una propuesta armada con lo que dice el guion anterior; Felipe los ajusta a como lo hizo de verdad. Si tocaste código a mano, quita «sin saber programar».",
+   "descripcion": "Arma con Claude un CRM que parece un videojuego, en 3 pasos 🎮\n\n1. Conecta lo que ya usas: el correo, el calendario y donde anotas los gastos.\n2. Pide que cada cosa que manejas sea un edificio.\n3. Tócalo y ves cuánto entró este mes, en vivo.\n\nYo lo uso con mis 7 alojamientos: cuando llega una reserva, la plata aparece sola en el edificio.\n\nGuárdalo para cuando armes el tuyo.\n\n#claude #inteligenciaartificial #crm",
+   "notas": "Radar 23 nov: para el domingo 13 dic.\nFuente: MÁSTER del 16 nov 2026 (00-Estrategia/marca-personal/06_MASTER_16nov.md), guion 6 (fuerte, ya en 7 bloques).\nOjo: es el mismo CRM del video animado de Ciudad Nido (publicado el 12 nov). Aquí va material nuevo: tú a cámara y la pantalla real, nunca clips del animado. El Eje Homes aparece solo como caso: sin direcciones, códigos de chapas, datos de huéspedes ni nombre o teléfono de la persona del aseo.\nRadar del 18 nov 2026 (01-Calendario/radar-semanal/2026-11-16.md). Fecha propuesta: miércoles 25 nov.\n\nJornada del 1 dic: #7 · sale dom 20.\n\n5 dic 2026 (auditoría de retención, aprobada por Felipe): reescrito con la fórmula TOFU de 4 tiempos (promesa → entrega antes del s3 → escalada → regalo), gancho de familia TOFU y segundo 1 que no es la cara. Informe: https://claude.ai/artifact/TyrUvnMgejrWd9eBbHLqU4 ANTES DE GRABAR: los 4 pasos son una propuesta armada con lo que dice el guion anterior; Felipe los ajusta a como lo hizo de verdad. Si tocaste código a mano, quita «sin saber programar».\n\n5 dic 2026 (respuestas de Felipe): pasos reescritos con el CRM real (Ciudad El Eje: lee el correo de Airbnb cada 5 minutos, los calendarios y el bot de gastos de Telegram; cada alojamiento es un edificio que abre su reporte). Felipe pidió menos pasos y más fáciles: quedaron 3. Se quitó «sin saber programar» (no confirmado). Nunca montos reales en pantalla: todas las cifras de plata del panel van tapadas o desenfocadas (Felipe, 5 dic).",
    "objetivo": "Caso fuerte (7 bloques): sistema propio en pantalla real.",
-   "duracion": "28–32 s",
+   "duracion": "26–30 s",
    "pilar": "IA para negocios",
    "angulo": "",
-   "id": "m6-g5",
+   "id": "m6-g6",
    "n": 53,
-   "titulo": "Máster 6 · Arma tu CRM tipo videojuego en 4 pasos",
-   "gancho": "Arma tu propio CRM tipo videojuego con Claude, sin saber programar. Paso 1…",
+   "titulo": "Máster 6 · Tu CRM tipo videojuego en 3 pasos",
+   "gancho": "Arma con Claude un CRM que parece un videojuego. Son 3 pasos. Paso 1…",
    "cat": "Resultado",
    "etapa": "TOFU",
    "reemplaza": [
+    "m6-g5",
     "m6-ret2",
     "m6-ret",
     "m6"
@@ -3394,7 +3422,7 @@
    "estado": "listo",
    "fecha": "",
    "hora": "",
-   "notas": "Radar 23 nov: para el martes 15 dic.\nRadar del 18 nov 2026 (01-Calendario/radar-semanal/2026-11-16.md). Gancho nuevo #16 para la lista de Juliana. Tomas nuevas (nunca una toma ya publicada).\n\nJornada del 1 dic: #8 · sale mar 22.\n\n5 dic 2026 (auditoría de retención, aprobada por Felipe): reescrito con la fórmula TOFU de 4 tiempos (promesa → entrega antes del s3 → escalada → regalo), gancho de familia TOFU y segundo 1 que no es la cara. Informe: https://claude.ai/artifact/TyrUvnMgejrWd9eBbHLqU4 El título anterior («¿Contestas el WhatsApp a las 11 p. m.?») era dolor de dueño en TOFU (H4). Separarlo al menos una semana del POV «11 p. m. y otra vez ¿precio?».",
+   "notas": "Radar 23 nov: para el martes 15 dic.\nRadar del 18 nov 2026 (01-Calendario/radar-semanal/2026-11-16.md). Gancho nuevo #16 para la lista de Juliana. Tomas nuevas (nunca una toma ya publicada).\n\nJornada del 1 dic: #8 · sale mar 22.\n\n5 dic 2026 (auditoría de retención, aprobada por Felipe): reescrito con la fórmula TOFU de 4 tiempos (promesa → entrega antes del s3 → escalada → regalo), gancho de familia TOFU y segundo 1 que no es la cara. Informe: https://claude.ai/artifact/TyrUvnMgejrWd9eBbHLqU4 El título anterior («¿Contestas el WhatsApp a las 11 p. m.?») era dolor de dueño en TOFU (H4). Separarlo al menos una semana del POV «11 p. m. y otra vez ¿precio?».\n\nPENDIENTE (5 dic): Felipe aún no confirmó en su celular la ruta del Mensaje de ausencia ni que deje poner horario. Revisarlo el día que se grabe la pantalla.",
    "links": {
     "ig": "",
     "tt": ""
@@ -4048,6 +4076,226 @@
    "edicion": "SEGUNDO 1 (5 dic): la respuesta de Claude con la auditoría, en pantalla. PLANTILLA: C · El hallazgo · familia T8. Falta la respuesta real de Claude para completar los 4 tiempos.",
    "descripcion": "",
    "notas": "5 dic 2026: idea nueva, del gancho reescrito «Empezaste a trabajar con Claude y lo estás haciendo mal» (62,7 %, regaño H1). Solo se graba si Felipe lo hizo de verdad: falta la respuesta real de Claude y el prompt (si va regalo). 5 dic 2026 (auditoría de retención, aprobada por Felipe): reescrito con la fórmula TOFU de 4 tiempos (promesa → entrega antes del s3 → escalada → regalo), gancho de familia TOFU y segundo 1 que no es la cara. Informe: https://claude.ai/artifact/TyrUvnMgejrWd9eBbHLqU4"
+  },
+  {
+   "id": "t-cuanto-cuesta-sketch-g6",
+   "n": 94,
+   "titulo": "Sketch 11 dic · ¿Cuánto cuesta automatizar? (regrabar, 3D)",
+   "pilar": "IA para negocios",
+   "angulo": "",
+   "formato": "Hablando a cámara",
+   "objetivo": "Pregunta (viernes). Responde con las cifras del banco: precio, retorno y para quién sí.",
+   "duracion": "~35 s",
+   "gancho": "¿Cuánto cuesta automatizar un negocio? El número real.",
+   "ganchos": [],
+   "escenas": [
+    {
+     "t": "0–3 s",
+     "nombre": "1 · Claude",
+     "digo": "(Claude, voz sintética) Felipe, otro cliente preguntó cuánto cuesta automatizar. Le dije «depende».",
+     "como": "",
+     "pantalla": "Detalle del celular en la mano de Felipe: entra el chat del cliente «¿cuánto cuesta?» · lugar: la oficina, frente a la pantalla del CRM"
+    },
+    {
+     "t": "3–8 s",
+     "nombre": "2 · Felipe",
+     "digo": "No, Claude. Todo el mundo dice «depende» y la gente se queda igual. Dile el número real.",
+     "como": "Regañando suave",
+     "pantalla": "Felipe de cerca, levanta la vista del celular"
+    },
+    {
+     "t": "8–10 s",
+     "nombre": "3 · Claude",
+     "digo": "(Claude, voz sintética) Bueno... ¿cuál es?",
+     "como": "",
+     "pantalla": "Por encima del hombro de Felipe, hacia el chip"
+    },
+    {
+     "t": "10–15 s",
+     "nombre": "4 · Felipe",
+     "digo": "En los negocios donde he montado sistemas, entre 1,5 y 3 millones de pesos.",
+     "como": "Directo, a cámara",
+     "pantalla": "Plano medio; detrás, la pantalla con «1,5 – 3 M» (entra como tarjeta)"
+    },
+    {
+     "t": "15–17 s",
+     "nombre": "5 · Claude",
+     "digo": "(Claude, voz sintética) ¿Tanto? Yo cobro veinte dólares al mes.",
+     "como": "",
+     "pantalla": "El chip de cerca"
+    },
+    {
+     "t": "17–20 s",
+     "nombre": "6 · Felipe",
+     "digo": "Sí, pero tú solito no le cuadras la caja a nadie.",
+     "como": "Burla, sonriendo",
+     "pantalla": "Felipe de cerca, sonriendo"
+    },
+    {
+     "t": "20–29 s",
+     "nombre": "7 · Felipe",
+     "digo": "En una tienda con dos vendedores, el sistema detecta unas 12 fallas de dinero al mes. Con que una sea una venta perdida, ya empieza a pagarse.",
+     "como": "Explicando",
+     "pantalla": "Detalle de la pantalla: alerta «falla de dinero» × 12 · tarjeta «~12 fallas al mes»"
+    },
+    {
+     "t": "29–32 s",
+     "nombre": "8 · Claude",
+     "digo": "(Claude, voz sintética) Perfecto. Entonces se lo vendo a todo el mundo.",
+     "como": "",
+     "pantalla": "El chip, plano medio, emocionado"
+    },
+    {
+     "t": "32–40 s",
+     "nombre": "9 · Felipe",
+     "digo": "No. Tiene sentido si tu negocio vende 30 millones al mes o más: ahí son dos o tres días de ventas. Si vendes tú solo, todavía no.",
+     "como": "Firme",
+     "pantalla": "Felipe de frente, serio · tarjeta «30 M al mes = 2-3 días de ventas»"
+    },
+    {
+     "t": "40–42 s",
+     "nombre": "10 · Felipe",
+     "digo": "Guárdalo para cuando lo vayas a hacer.",
+     "como": "",
+     "pantalla": "Felipe guarda el celular en el bolsillo"
+    },
+    {
+     "t": "42–45 s",
+     "nombre": "11 · Claude",
+     "digo": "(Claude, voz sintética) Yo ya lo guardé. Y la próxima, digo el número.",
+     "como": "(guiño)",
+     "pantalla": "El chip de cerca, guiño"
+    }
+   ],
+   "textoPantalla": "TÍTULO FIJO desde el cuadro 0: «¿Cuánto cuesta automatizar? El número real»",
+   "edicion": "DECISIÓN (5 dic): se quedan en 3D. El 6 dic es el intento 1 del formato 3D y estos son el 2 y el 3: así el laboratorio compara el mismo formato (regla de 3 intentos). El editor 3D hoy tiene un solo cuarto, 3 planos y nada en las manos; Claude lo amplía cuando llegue la voz regrabada: lugar propio (oficina con la pantalla del CRM / bodega con cajas, mostrador y factura), objeto en la mano en el segundo 0 (celular, factura) y planos nuevos (detalle, por encima del hombro, medio). Mientras tanto sigue programado el video actual a la misma hora; el nuevo lo reemplaza solo con el «sí» de Felipe. Cómo grabar: nota de voz, cuarto callado, celular a un palmo, cada frase 2 veces con 2 s de silencio. Solo las líneas de Felipe; las de Claude las pone la voz sintética. Plan completo: 02-Contenido/Instagram/Reels/videos hablando/regrabar-R18-11-y-16-dic.md.",
+   "stories": "",
+   "descripcion": "",
+   "estado": "listo",
+   "fecha": "",
+   "hora": "",
+   "notas": "5 dic 2026: regrabación del sketch con Claude (R18) con la puesta en escena de la auditoría de retención: lugar reconocible, objeto en la mano en el segundo 0 y un plano distinto en cada línea. Reemplaza al video ya editado (t-cuanto-cuesta-v2-voz) solo cuando Felipe apruebe el nuevo. Pedido de Felipe: dejarlos en la app para revisarlos.",
+   "links": {
+    "ig": "",
+    "tt": ""
+   },
+   "metricas": {},
+   "cat": "Pregunta",
+   "etapa": "TOFU",
+   "voz": "3D",
+   "plantilla": "D · Sketch con Claude",
+   "familia": "T4",
+   "seg1": "Detalle del celular en la mano de Felipe: entra el chat del cliente «¿cuánto cuesta?»"
+  },
+  {
+   "id": "g31-sketch-g6",
+   "n": 95,
+   "titulo": "Sketch 16 dic · 3 fugas de dinero en 1 llamada (regrabar, 3D)",
+   "pilar": "IA para negocios",
+   "angulo": "Resultado primero",
+   "formato": "Hablando a cámara",
+   "objetivo": "Leads de BONXAI: dueños de comercio que sienten que pierden plata y no saben dónde.",
+   "duracion": "~38 s",
+   "gancho": "En una sola llamada encontramos tres fugas de dinero en un negocio que vende todos los días.",
+   "ganchos": [],
+   "escenas": [
+    {
+     "t": "0–5 s",
+     "nombre": "1 · Felipe",
+     "digo": "En una sola llamada encontramos tres fugas de dinero en un negocio que vende todos los días.",
+     "como": "Gancho, con fuerza",
+     "pantalla": "Detalle: Felipe con la factura a mano en una mano y el celular con la llamada en la otra · lugar: la bodega de la importadora (cajas, mostrador)"
+    },
+    {
+     "t": "5–7 s",
+     "nombre": "2 · Claude",
+     "digo": "(Claude, voz sintética) ¿Encontramos? Perdón... las encontré yo.",
+     "como": "",
+     "pantalla": "El chip aparece sobre el mostrador, de cerca"
+    },
+    {
+     "t": "7–10 s",
+     "nombre": "3 · Felipe",
+     "digo": "Claude, tú ni estabas en la llamada.",
+     "como": "Mirándolo, incrédulo",
+     "pantalla": "Felipe de cerca, incrédulo"
+    },
+    {
+     "t": "10–12 s",
+     "nombre": "4 · Claude",
+     "digo": "(Claude, voz sintética) Detalle. Cuenta el caso.",
+     "como": "",
+     "pantalla": "Por encima del hombro del chip"
+    },
+    {
+     "t": "12–19 s",
+     "nombre": "5 · Felipe",
+     "digo": "Una importadora al por mayor. Vende bien, pero la caja no cuadra. Los pedidos llegan por WhatsApp y la factura se hace a mano.",
+     "como": "Contando",
+     "pantalla": "Plano medio de la bodega · tarjetas: WhatsApp → factura a mano → caja que no cuadra"
+    },
+    {
+     "t": "19–21 s",
+     "nombre": "6 · Claude",
+     "digo": "(Claude, voz sintética) ¿Y nadie se daba cuenta?",
+     "como": "",
+     "pantalla": "El chip de cerca"
+    },
+    {
+     "t": "21–27 s",
+     "nombre": "7 · Felipe",
+     "digo": "Nadie, porque se pierde a poquito. Yo grabé la llamada, la IA la transcribió y ahí sí entraste tú.",
+     "como": "",
+     "pantalla": "Detalle de la transcripción corriendo en el celular"
+    },
+    {
+     "t": "27–32 s",
+     "nombre": "8 · Claude",
+     "digo": "(Claude, voz sintética) Y ordené todo: dónde se va la plata, cuánto al mes y qué automatizar primero. Un chatbot, obvio.",
+     "como": "",
+     "pantalla": "El chip con una lista: «fugas · cuánto al mes · qué primero»"
+    },
+    {
+     "t": "32–36 s",
+     "nombre": "9 · Felipe",
+     "digo": "No. Lo primero fue el cuadre de caja automático y las alertas.",
+     "como": "Cortándolo seco",
+     "pantalla": "Felipe de frente, corte seco · tarjeta «1° cuadre de caja + alertas»"
+    },
+    {
+     "t": "36–40 s",
+     "nombre": "10 · Felipe",
+     "digo": "Comenta FUGAS y te mando las tres preguntas que hago para encontrarlas.",
+     "como": "A cámara, CTA",
+     "pantalla": "Felipe a cámara · FUGAS grande"
+    },
+    {
+     "t": "40–42 s",
+     "nombre": "11 · Claude",
+     "digo": "(Claude, voz sintética) Esas sí las escribió él. Lo juro.",
+     "como": "(guiño)",
+     "pantalla": "El chip de cerca, guiño"
+    }
+   ],
+   "textoPantalla": "TÍTULO FIJO desde el cuadro 0: «3 fugas de dinero en 1 llamada»",
+   "edicion": "DECISIÓN (5 dic): se quedan en 3D. El 6 dic es el intento 1 del formato 3D y estos son el 2 y el 3: así el laboratorio compara el mismo formato (regla de 3 intentos). El editor 3D hoy tiene un solo cuarto, 3 planos y nada en las manos; Claude lo amplía cuando llegue la voz regrabada: lugar propio (oficina con la pantalla del CRM / bodega con cajas, mostrador y factura), objeto en la mano en el segundo 0 (celular, factura) y planos nuevos (detalle, por encima del hombro, medio). Mientras tanto sigue programado el video actual a la misma hora; el nuevo lo reemplaza solo con el «sí» de Felipe. Cómo grabar: nota de voz, cuarto callado, celular a un palmo, cada frase 2 veces con 2 s de silencio. Solo las líneas de Felipe; las de Claude las pone la voz sintética. Plan completo: 02-Contenido/Instagram/Reels/videos hablando/regrabar-R18-11-y-16-dic.md.",
+   "stories": "Antes: “¿Tu caja cuadra todos los días? Sí / A veces / Ni idea”. Después: invita a pedir el diagnóstico por DM.",
+   "descripcion": "Encontré 3 fugas de dinero en una importadora con inteligencia artificial, en una sola llamada 💸 Comenta FUGAS\n\nVendía bien, pero la caja no cuadraba, los pedidos llegaban por WhatsApp y la factura era a mano. Grabé la llamada, la IA la transcribió y con Claude encontramos dónde se iba la plata y qué automatizar primero.\n\nComenta FUGAS y te mando las 3 preguntas que hago para encontrar fugas de dinero en cualquier negocio.\n\n#negocios #automatizacion #emprendimiento #inteligenciaartificial",
+   "estado": "listo",
+   "fecha": "",
+   "hora": "",
+   "notas": "5 dic 2026: regrabación del sketch con Claude (R18) con la puesta en escena de la auditoría de retención: lugar reconocible, objeto en la mano en el segundo 0 y un plano distinto en cada línea. Reemplaza al video ya editado (g31-voz) solo cuando Felipe apruebe el nuevo. Pedido de Felipe: dejarlos en la app para revisarlos.",
+   "links": {
+    "ig": "",
+    "tt": ""
+   },
+   "metricas": {},
+   "cat": "Resultado",
+   "etapa": "TOFU",
+   "voz": "3D",
+   "plantilla": "D · Sketch con Claude",
+   "familia": "T8",
+   "seg1": "Detalle: Felipe con la factura a mano en una mano y el celular con la llamada en la otra"
   }
  ],
  "ideas": [],
@@ -4181,6 +4429,8 @@
   "t-otro-empleado-ret",
   "t-sin-programar-ret",
   "t-vacaciones-v2-ret3",
-  "t-whatsapp-11pm-v2-ret3"
+  "t-whatsapp-11pm-v2-ret3",
+  "m6-g5",
+  "t-cuanto-dejo-g5"
  ]
 }

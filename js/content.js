@@ -354,7 +354,7 @@ const HISTORIA = {
   ],
   estilos: "En 3D se pueden reordenar tus frases para que el conflicto abra. En 8 bits y en video animado basta una nota de voz de 5 s con la frase del conflicto. En pantalla dividida se graba otra toma del gancho."
 };
-const RETENCION = ["Meta de cada reel: que se vaya menos del 50 % en 3 s (en Instagram: “tasa de omisión”). Con menos de 50 %, 21 de 29 reels pasaron de 1.000 de alcance; con más, 9 de 75.", "Título fijo arriba desde el cuadro 0 (5-8 palabras) y subtítulos de 3-5 palabras debajo de la cara.", "Segundo 1 visual: la pantalla con el resultado, el objeto, la escena o el antes. La cara sola no frena a nadie.", "Plano de pie, de pecho para arriba. Nunca cuerpo entero sentado.", "Del gancho al dolor sin “quédate hasta el final”: el regalo se anuncia solo en texto pequeño.", "Lo prometido en el gancho llega antes del 60 % del video.", "Micro-gancho cada 5-7 s (“pero eso no es lo peor”).", "Algo cambia cada 2-3 s: corte, zoom, pantalla, B-roll, texto.", "Hablados de 20-30 s hasta que el salto típico baje de 50 %. Nunca resubir un clip: para probar dos arranques, Reels de prueba."];
+const RETENCION = ["Meta de cada reel: que se vaya menos del 50 % en 3 s (en Instagram: “tasa de omisión”). Con menos de 50 %, 21 de 29 reels pasaron de 1.000 de alcance; con más, 9 de 75.", "Título fijo arriba desde el cuadro 0 (5-8 palabras) y subtítulos de 3-5 palabras debajo de la cara.", "Segundo 1 visual: la pantalla con el resultado, el objeto, la escena o el antes. La cara sola no frena a nadie. Desde el 5 dic, en hablados: pantalla dividida (R19) por defecto.", "Plano de pie, de pecho para arriba. Nunca cuerpo entero sentado.", "Del gancho al dolor sin “quédate hasta el final”: el regalo se anuncia solo en texto pequeño.", "Lo prometido empieza antes del segundo 3 en TOFU (5 dic) y se completa antes del 60 % del video.", "Micro-gancho cada 5-7 s (“pero eso no es lo peor”).", "Algo cambia cada 2-3 s: corte, zoom, pantalla, B-roll, texto.", "Hablados de 20-35 s (recorrido hasta 45, sketch hasta 60) hasta que el salto típico baje de 50 %. Nunca resubir un clip: para probar dos arranques, Reels de prueba."];
 /* Reglas de edición para Juliana (30 nov 2026, diagnóstico de retención) */
 const EDICION_JULI = [
   ["Primer cuadro = primera palabra", "Corta todo lo de antes: respiración, “bueno”, mirada al lado. Nada de negro ni fundido al inicio (4 videos arrancaron con 0,1-0,3 s en negro)."],
@@ -369,6 +369,43 @@ const EDICION_JULI = [
   ["Portada con el título centrado", "Que no la corte la cuadrícula del perfil."]
 ];
 const PRUEBAS_JULI = ["Sin sonido: en 3 s se entiende de qué trata.", "Solo el primer cuadro: ¿frenaría el dedo? (no es negro, se lee el título).", "La primera palabra suena antes de 0,3 s.", "Nunca pasan más de 3 s sin un cambio.", "Dura lo que dice el guion."];
+/* Auditoría del 5 dic 2026: 24 reels propios + 4 referencias (Apify). Aprobada por Felipe. */
+const DIAG5 = {
+  link: "https://claude.ai/artifact/TyrUvnMgejrWd9eBbHLqU4",
+  cifras: [["0 de 11", "ganchos de regaño, «yo» cronológico o sin objeto bajaron de 50 % de salto"], ["62 % → 49 %", "«Tengo 7 alojamientos» con la cara vs. casi la misma frase con el pueblo animado"], ["9 s", "ve quien se queda; en los 7 bloques la prueba llega a los 11-22 s"]],
+  causas: ["El segundo 1 es una cara, no una cosa.", "La primera frase regaña, habla de mí o es vaga.", "Lo prometido llega tarde.", "El gancho le habla al dueño con un problema, no a cualquiera con ganas."],
+  reglas: ["Prueba del segundo 1: ¿qué se ve que no sea mi cara? Si nada, no se graba. En hablados, pantalla dividida (R19) por defecto.", "Gancho TOFU = un objeto que la persona quiere + número, o una escena en conflicto. Fuera: regaño, «yo» cronológico, frase sin objeto y «Si…» de apertura.", "Lo prometido empieza antes del segundo 3. TOFU va en 4 tiempos; los 7 bloques quedan para MOFU, BOFU y carruseles.", "El dolor del dueño se va al MOFU. En TOFU el negocio aparece como resultado que se ve.", "Cada guion anota segundo 1 y familia de gancho (columnas del catálogo). Se revisa con datos el lunes 21 dic."]
+};
+const TOFU4 = [
+  {t:"0–3 s", n:"Promesa", d:"Un objeto que la persona quiere + número, o un conflicto en escena. Dicho, en el título fijo y visto. Prueba del segundo 1: algo que no sea mi cara.", col:"#6B1626", k:"#fff"},
+  {t:"Antes del s3", n:"Entrega", d:"Empieza lo prometido: «Paso 1», la pantalla, la primera parada del recorrido, la primera respuesta de Claude. Sin contexto, sin «quédate hasta el final».", col:"#F9A08D", k:"#2B1710"},
+  {t:"Cada 3-4 s", n:"Escalada", d:"Cada paso o parada es un resultado nuevo; lo mejor va al final («y lo mejor…»). El «yo» entra aquí, como prueba.", col:"#F7D774", k:"#2B1710"},
+  {t:"Últimos 3-5 s", n:"Regalo", d:"El resultado final + una acción: comenta X (regalo real) o guárdalo. DIAGNÓSTICO solo en resultados o BOFU.", col:"#8FB07A", k:"#2B1710"}
+];
+const PLANTILLAS = [
+  {n:"A · Lista con promesa grande", ref:"@ortegoat, «Arma tu Jarvis en 9 pasos» (4,37 M)", t:"«Así armas tu ___ en N pasos» · Paso 1 antes del s3 · un paso cada 3-4 s, el último es el wow · resultado + comenta X. 25-40 s", s1:"Título con la promesa + el resultado (la app, el panel) arriba o en mano", ej:"Arma tu propio CRM tipo videojuego con Claude, sin saber programar. Paso 1…"},
+  {n:"B · Recorrido del sistema", ref:"@marketingconlaurita, la oficina virtual (69x)", t:"El sistema funcionando arriba + «Así se ve ___ por dentro» · una parte por parada, cada una un resultado · por qué importa · guía o DIAGNÓSTICO. 30-45 s", s1:"Pantalla dividida (R19): el sistema arriba desde el cuadro 0", ej:"Así manejo 7 alojamientos desde un solo panel."},
+  {n:"C · El hallazgo", ref:"@marketingconlaurita, generador de video gratis", t:"«Todo el mundo está pidiendo ___ y creo que encontré uno» · 3 cosas de menor a mayor · «y lo mejor…» · comenta X. 20-35 s", s1:"La herramienta funcionando en pantalla", ej:"Todo el mundo paga Claude y casi nadie instaló esto. Mira lo que hace solo."},
+  {n:"D · Sketch con Claude", ref:"@sanmunoz.ia (1 M) y @ramiro.cubria (48x)", t:"Pregunta a Claude en pleno conflicto, con un objeto en la mano · ping-pong de frases de 1-3 s · remate con cifra real. 35-60 s", s1:"Escena: un lugar, un objeto, cámara que cambia de plano. Nunca el avatar de frente en un cuarto vacío", ej:"Claude, ¿por qué la dueña de la tienda me está llamando?"}
+];
+const FAM_TOFU = [
+  ["T1", "Objeto + número", "Así armas tu [cosa que quieres] en N pasos", "Arma tu propio CRM tipo videojuego con Claude. Paso 1…"],
+  ["T2", "Recorrido", "Así se ve [mi negocio / el sistema de X] por dentro", "Así manejo 7 alojamientos desde un solo panel."],
+  ["T3", "Hallazgo", "Todo el mundo está pidiendo [X] y creo que encontré uno", "Todo el mundo paga Claude y casi nadie instaló esto."],
+  ["T4", "Conflicto con Claude", "Claude, ¿[pregunta en pleno problema]?", "Claude, ¿por qué la dueña de la tienda me está llamando?"],
+  ["T5", "Escena de un tercero", "Esta [tienda/dueña] [hace algo] y [resultado o conflicto]", "Esta dueña pasaba 3 horas a la semana del cuaderno a Excel. Hoy son cero."],
+  ["T6", "Lo inesperado entra a cuadro", "Frase corta sobre lo que se ve", "Esta vaca ni siquiera es real."],
+  ["T7", "Ganar o aprovechar lo que ya pagas", "N formas de [ganar plata / sacarle provecho a Claude] · nuestro B-roll llegó a 1.526", "Formas de sacarle más a tu suscripción de Claude."],
+  ["T8", "Resultado primero", "Así [resultado] sin [lo que cuesta]", "Así contesta mi Instagram mientras duermo."],
+  ["T9", "Situación que se ve (POV)", "POV: [escena]", "POV: preguntas cuánto se vendió hoy."]
+];
+const FAM_HUNDE = [
+  ["H1 · Regaño", "«Empezaste a trabajar con Claude y lo estás haciendo mal» (63 %) · «¡Deja de crear estos flyers con ChatGPT!» (65 %)", "Muestra el resultado bueno en vez de señalar el error."],
+  ["H2 · Yo en orden cronológico", "«Tengo 7 alojamientos en Airbnb y todo lo maneja Claude» (62 %) · «Hace cuatro años visitaba 40 tiendas al día» (62 %)", "Abre con lo que se ve de esa historia."],
+  ["H3 · Sin objeto", "«Esto es lo que construiría con Claude en un fin de semana» (61 %) · «Una skill en Claude te puede quitar un montón de tiempo» (70 %)", "Nombra la cosa y ponle número."],
+  ["H4 · Dolor de dueño en TOFU", "«5 señales de que tu negocio depende mucho de ti» (71 %) · «Si haces la misma tarea a mano todos los días» (57 %)", "Pásalo a carrusel MOFU o cuéntalo como escena de un tercero (T5)."],
+  ["H5 · «Si…» de apertura", "Los 5 Reels que abrieron con «Si…» quedaron entre 57 % y 74 %", "El «si» va después, cuando ya se ve algo."]
+];
 /* Diagnóstico del 30 nov 2026 (105 reels, API de Instagram) */
 const DIAG30 = {
   link: "https://claude.ai/artifact/CoVVvJdZQphUy5pLL1USg8",
@@ -376,12 +413,12 @@ const DIAG30 = {
   causas: ["La cara se ve pequeña: plano abierto, sentado.", "No hay título fijo: el subtítulo sale de a una palabra.", "Nada cambia: hasta 57 s en un mismo plano.", "El segundo 1 es igual al de todos: una cara diciendo una frase.", "Los segundos 3-7 se gastan en “quédate hasta el final”."]
 };
 const HOOK_FAM = [
-  {n:"Situación tuya", p:"Si [situación concreta], [consecuencia]", ej:["Si tienes vendedores, se te está yendo plata y no sabes por dónde.","Si tienes un Airbnb, vives pegado al celular."]},
-  {n:"Pérdida", p:"Estás perdiendo [plata/clientes/tiempo] por [cosa pequeña]", ej:["Estás perdiendo clientes por contestar el WhatsApp a las 9 de la noche."]},
+  {n:"Situación tuya · MOFU", p:"Si [situación concreta], [consecuencia]", ej:["Si tienes vendedores, se te está yendo plata y no sabes por dónde.","Si tienes un Airbnb, vives pegado al celular."]},
+  {n:"Pérdida · MOFU", p:"Estás perdiendo [plata/clientes/tiempo] por [cosa pequeña]", ej:["Estás perdiendo clientes por contestar el WhatsApp a las 9 de la noche."]},
   {n:"Dato que te afecta", p:"[Quién] te [castiga/premia] por [acción]", ej:["Instagram te quita alcance por subir el mismo video dos veces."]},
   {n:"Mándale esto a…", p:"Mándale esto a [persona] que [hábito]", ej:["Mándale esto a tu socio, el que todavía cuadra la caja en un cuaderno."]},
   {n:"POV / identificación", p:"POV: [escena] · Dime que eres… sin decirme…", ej:["Dime que tienes vendedores sin decirme que preguntas “¿cuánto se vendió hoy?”"]},
-  {n:"Contraste", p:"[Lo que todos creen] no va a [resolver X]. Esto sí", ej:["Contratar otro vendedor no va a arreglar tus ventas."]},
+  {n:"Contraste · MOFU", p:"[Lo que todos creen] no va a [resolver X]. Esto sí", ej:["Contratar otro vendedor no va a arreglar tus ventas."]},
   {n:"Resultado primero", p:"Muestro el final y luego el inicio", ej:["Así ve esta dueña sus ventas sin estar en la tienda."]},
   {n:"Pregunta que te hacen", p:"¿[Pregunta real]?", ej:["¿Cuánto cuesta automatizar un negocio pequeño?"]},
   {n:"Opinión impopular", p:"Opinión impopular: [afirmación]", ej:["Opinión impopular: la IA no le sirve a un negocio desordenado."]}

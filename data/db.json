@@ -1,6 +1,6 @@
 {
  "version": 3,
- "actualizado": "2026-12-10T21:40:21.000Z",
+ "actualizado": "2026-12-10T21:49:12.000Z",
  "inicioPlan": "",
  "guiones": [
   {
@@ -2648,13 +2648,13 @@
    },
    "metricas": {},
    "etapa": "TOFU",
-   "id": "v10-9-palabras-ia",
-   "titulo": "B-roll · 9 palabras de IA que ya deberías entender",
+   "id": "v10-9-palabras-ia-vo",
+   "titulo": "B-roll con voz · 9 palabras de IA que ya deberías entender",
    "formato": "B-roll con texto",
    "cat": "Pregunta",
    "jornada": 5,
    "objetivo": "Filtro viral 4/5. Estructura de @itsmariahbrunner, «9 terms you should know» (22 s, entre 12 y 14 veces su mediana). Se guarda y la gente comenta cuántas sabía.",
-   "duracion": "22–25 s",
+   "duracion": "25–28 s",
    "plantilla": "A · Lista con promesa grande",
    "familia": "T1",
    "seg1": "Felipe caminando con el celular en la mano; la tarjeta «1 · Prompt» ya está en pantalla",
@@ -2672,52 +2672,55 @@
    "escenas": [
     {
      "t": "0–2 s",
-     "nombre": "Gancho",
-     "digo": "(Sin hablar)",
+     "nombre": "Gancho (dicho)",
+     "digo": "¿Cuántas de estas nueve palabras de IA entiendes? Prompt: lo que le pides.",
      "como": "B-roll en movimiento: calle, carro o celular en mano.",
      "pantalla": "TÍTULO FIJO: 9 palabras de IA que ya deberías entender 🧠 · 1 · Prompt: lo que le pides"
     },
     {
      "t": "2–7 s",
      "nombre": "2 y 3",
-     "digo": "(Sin hablar)",
+     "digo": "Token: así cuenta lo que lees y escribes, y lo que te cobra. Alucinación: cuando inventa con toda seguridad.",
      "como": "Cambio de toma con cada tarjeta.",
      "pantalla": "2 · Token: así cuenta lo que lees y escribes (y lo que cobra) · 3 · Alucinación: cuando inventa con toda seguridad"
     },
     {
      "t": "7–12 s",
      "nombre": "4 y 5",
-     "digo": "(Sin hablar)",
+     "digo": "Contexto: lo que alcanza a recordar. Agente: una IA que hace la tarea por ti.",
      "como": "",
      "pantalla": "4 · Contexto: lo que alcanza a recordar de la conversación · 5 · Agente: una IA que hace la tarea por ti"
     },
     {
      "t": "12–17 s",
      "nombre": "6 y 7",
-     "digo": "(Sin hablar)",
+     "digo": "Skill: un trabajo que le enseñas una vez. MCP: el enchufe que la conecta a tus apps.",
      "como": "",
      "pantalla": "6 · Skill: un trabajo que le enseñas una vez · 7 · MCP: el enchufe que la conecta a tus apps"
     },
     {
      "t": "17–22 s",
      "nombre": "8 y 9",
-     "digo": "(Sin hablar)",
+     "digo": "Código abierto: un modelo que cualquiera descarga. Automatización: que pase sin que lo hagas tú.",
      "como": "",
      "pantalla": "8 · Código abierto: un modelo que cualquiera puede descargar · 9 · Automatización: que pase sin que tú lo hagas"
     },
     {
      "t": "22–24 s",
      "nombre": "Cierre",
-     "digo": "(Sin hablar)",
+     "digo": "¿Cuántas sabías? Comenta el número.",
      "como": "Corte seco para el loop.",
      "pantalla": "¿Cuántas sabías? Comenta el número 👇"
     }
    ],
    "textoPantalla": "TÍTULO FIJO: 9 palabras de IA que ya deberías entender 🧠 · 1 Prompt · 2 Token · 3 Alucinación · 4 Contexto · 5 Agente · 6 Skill · 7 MCP · 8 Código abierto · 9 Automatización · ¿Cuántas sabías? Comenta el número",
-   "edicion": "VIRAL (10 dic): referencia @itsmariahbrunner. Una tarjeta cada 2,3-2,5 s: la palabra en grande y la explicación debajo, máximo 2 líneas. B-roll nuevo (calle, carro, celular en mano), nunca el portátil con luz morada. Audio de B-roll del radar. Corte seco al final para que se repita.",
+   "edicion": "VOZ EN OFF (10 dic, pedido de Felipe): en la cuenta, las listas en B-roll sin voz pierden el 68 % en 3 s (la peor cifra); los POV y cómicos sin hablar, el 46 % (la mejor). Por eso aquí va tu voz: se graba con el celular, sin Juli, y el gancho se dice en el primer segundo, sin silencio. Las imágenes siguen siendo B-roll en movimiento (calle, carro, celular en mano; nunca el portátil con luz morada) y el texto en pantalla repite lo que dices. VIRAL (10 dic): referencia @itsmariahbrunner. Una tarjeta cada 2,3-2,5 s: la palabra en grande y la explicación debajo, máximo 2 líneas. B-roll nuevo (calle, carro, celular en mano), nunca el portátil con luz morada. Audio de B-roll del radar. Corte seco al final para que se repita.",
    "descripcion": "9 palabras de inteligencia artificial que ya deberías entender si usas ChatGPT o Claude 🧠\n\nPrompt, token, alucinación, contexto, agente, skill, MCP, código abierto y automatización. Guárdalo para la próxima vez que alguien las diga en una reunión.\n\n¿Cuántas sabías? Comenta el número.\n\n#InteligenciaArtificial #ChatGPT #Claude",
-   "notas": "Revisión viral 10 dic 2026 (00-Estrategia/filtro-viral-10dic.md · 01-Calendario/radar-semanal/2026-12-10-revision-viral.md). Sin palabra clave (TOFU: comentar el número y guardar). Son definiciones sencillas, sin cifras; Felipe revisa que esté cómodo con cada una. Ocupa el mar 22, que tenía «Mismo cliente, dos negocios» (tema de dueño, borrado).",
-   "n": 103
+   "notas": "Revisión viral 10 dic 2026 (00-Estrategia/filtro-viral-10dic.md · 01-Calendario/radar-semanal/2026-12-10-revision-viral.md). Sin palabra clave (TOFU: comentar el número y guardar). Son definiciones sencillas, sin cifras; Felipe revisa que esté cómodo con cada una. Ocupa el mar 22, que tenía «Mismo cliente, dos negocios» (tema de dueño, borrado).\n\n10 dic 2026: pasa a voz en off (antes era sin hablar).",
+   "n": 103,
+   "reemplaza": [
+    "v10-9-palabras-ia"
+   ]
   },
   {
    "pilar": "IA para negocios",
@@ -2809,13 +2812,13 @@
    },
    "metricas": {},
    "etapa": "TOFU",
-   "id": "v10-claude-design",
-   "titulo": "B-roll · Si pagas Claude, ya tienes un diseñador incluido",
+   "id": "v10-claude-design-vo",
+   "titulo": "B-roll con voz · Si pagas Claude, ya tienes un diseñador incluido",
    "formato": "B-roll con texto",
    "cat": "Tendencia",
    "jornada": 8,
    "objetivo": "Filtro viral 4/5 (la prueba llega cuando Felipe lo use de verdad). Estructura de hallazgo de @marketingconlaurita: 3 cosas y «lo mejor». Tendencia con fuente oficial: Claude Design ahora está dentro de Claude, en todos los planes (desde el 1 dic).",
-   "duracion": "15–20 s",
+   "duracion": "18–22 s",
    "plantilla": "C · El hallazgo",
    "familia": "[Herramienta] ya puede",
    "seg1": "La pantalla de Claude Design armando algo en vivo, acelerada",
@@ -2833,52 +2836,55 @@
    "escenas": [
     {
      "t": "0–3 s",
-     "nombre": "Gancho",
-     "digo": "(Sin hablar)",
+     "nombre": "Gancho (dicho)",
+     "digo": "Si pagas Claude, ya tienes un diseñador incluido.",
      "como": "Pantalla acelerada de Claude Design trabajando.",
      "pantalla": "TÍTULO FIJO: Si pagas Claude, ya tienes un diseñador 🎨"
     },
     {
      "t": "3–7 s",
      "nombre": "Uno",
-     "digo": "(Sin hablar)",
+     "digo": "Le pedí [PLACEHOLDER: lo primero] y me lo hizo.",
      "como": "Grabación real de lo que Felipe le pidió.",
      "pantalla": "1 · Le pedí [PLACEHOLDER: lo primero que le pidió Felipe]"
     },
     {
      "t": "7–11 s",
      "nombre": "Dos",
-     "digo": "(Sin hablar)",
+     "digo": "Después [PLACEHOLDER: lo segundo].",
      "como": "",
      "pantalla": "2 · [PLACEHOLDER: lo segundo, por ejemplo colores y letras de la marca]"
     },
     {
      "t": "11–15 s",
      "nombre": "Tres",
-     "digo": "(Sin hablar)",
+     "digo": "Y [PLACEHOLDER: lo tercero].",
      "como": "",
      "pantalla": "3 · [PLACEHOLDER: lo tercero, por ejemplo una portada con esa marca]"
     },
     {
      "t": "15–18 s",
      "nombre": "Lo mejor",
-     "digo": "(Sin hablar)",
+     "digo": "Y lo mejor: viene en todos los planes.",
      "como": "Felipe mirando el celular, sorprendido.",
      "pantalla": "Y lo mejor: viene en todos los planes 🤯"
     },
     {
      "t": "18–20 s",
      "nombre": "Regalo",
-     "digo": "(Sin hablar)",
+     "digo": "Comenta DISEÑO y te mando lo que le pedí.",
      "como": "",
      "pantalla": "Comenta DISEÑO y te mando lo que le pedí"
     }
    ],
    "textoPantalla": "TÍTULO FIJO: Si pagas Claude, ya tienes un diseñador 🎨 · 1 · [PLACEHOLDER] · 2 · [PLACEHOLDER] · 3 · [PLACEHOLDER] · Viene en todos los planes · Comenta DISEÑO",
-   "edicion": "ANTES DE GRABAR: Felipe hace el ejercicio de verdad en Claude Design y graba la pantalla mientras lo hace. Las tarjetas dicen lo que de verdad hizo; si algo no sale bien, se cuenta lo que sí salió. Fuente: https://claude.com/changelog/claude-design-has-moved-into-claude (alta). B-roll de pantalla acelerada + Felipe con el celular.",
+   "edicion": "VOZ EN OFF (10 dic, pedido de Felipe): en la cuenta, las listas en B-roll sin voz pierden el 68 % en 3 s (la peor cifra); los POV y cómicos sin hablar, el 46 % (la mejor). Por eso aquí va tu voz: se graba con el celular, sin Juli, y el gancho se dice en el primer segundo, sin silencio. Las imágenes siguen siendo B-roll en movimiento (calle, carro, celular en mano; nunca el portátil con luz morada) y el texto en pantalla repite lo que dices. ANTES DE GRABAR: Felipe hace el ejercicio de verdad en Claude Design y graba la pantalla mientras lo hace. Las tarjetas dicen lo que de verdad hizo; si algo no sale bien, se cuenta lo que sí salió. Fuente: https://claude.com/changelog/claude-design-has-moved-into-claude (alta). B-roll de pantalla acelerada + Felipe con el celular.",
    "descripcion": "Si pagas Claude, ya tienes un diseñador incluido y casi nadie lo ha abierto 🎨\n\nClaude Design ahora vive dentro de Claude, en todos los planes. Le pedí [PLACEHOLDER] y esto fue lo que hizo.\n\nComenta DISEÑO y te mando lo que le pedí, tal cual.\n\n#Claude #InteligenciaArtificial #DiseñoGrafico",
-   "notas": "Revisión viral 10 dic 2026 (00-Estrategia/filtro-viral-10dic.md · 01-Calendario/radar-semanal/2026-12-10-revision-viral.md). Reemplaza a g29 (manual de marca): es el mismo ejercicio con gancho de hallazgo. Regalo DISEÑO = los pedidos reales que hizo Felipe (no se inventan). Plan B si no da tiempo: «Claude ya instala tus apps en el computador» (queda en el banco sin fecha).\n\nFelipe (10 dic): el ejercicio lo hacemos juntos en una sesión con Claude antes de grabar.",
-   "n": 105
+   "notas": "Revisión viral 10 dic 2026 (00-Estrategia/filtro-viral-10dic.md · 01-Calendario/radar-semanal/2026-12-10-revision-viral.md). Reemplaza a g29 (manual de marca): es el mismo ejercicio con gancho de hallazgo. Regalo DISEÑO = los pedidos reales que hizo Felipe (no se inventan). Plan B si no da tiempo: «Claude ya instala tus apps en el computador» (queda en el banco sin fecha).\n\nFelipe (10 dic): el ejercicio lo hacemos juntos en una sesión con Claude antes de grabar.\n\n10 dic 2026: pasa a voz en off (antes era sin hablar).",
+   "n": 105,
+   "reemplaza": [
+    "v10-claude-design"
+   ]
   },
   {
    "pilar": "IA para negocios",
@@ -2893,13 +2899,13 @@
    },
    "metricas": {},
    "etapa": "TOFU",
-   "id": "v10-3-cosas-2027",
-   "titulo": "B-roll · Si en 2027 solo aprendes 3 cosas de IA",
+   "id": "v10-3-cosas-2027-vo",
+   "titulo": "B-roll con voz · Si en 2027 solo aprendes 3 cosas de IA",
    "formato": "B-roll con texto",
    "cat": "Creencia",
    "jornada": 11,
    "objetivo": "Filtro viral 4/5. Lista corta con fecha (cambio de año), como nuestros B-roll más guardados: «5 formas de ganar más dinero usando la IA» (43 guardados) y «Cómo aprovechar tu suscripción de Claude» (44).",
-   "duracion": "12–15 s",
+   "duracion": "14–17 s",
    "plantilla": "A · Lista con promesa grande",
    "familia": "T1",
    "seg1": "Felipe caminando con el celular; la tarjeta «2027» ya está en pantalla",
@@ -2917,45 +2923,48 @@
    "escenas": [
     {
      "t": "0–3 s",
-     "nombre": "Gancho",
-     "digo": "(Sin hablar)",
+     "nombre": "Gancho (dicho)",
+     "digo": "Si en 2027 solo aprendes tres cosas de IA, que sean estas.",
      "como": "B-roll en movimiento.",
      "pantalla": "TÍTULO FIJO: Si en 2027 solo aprendes 3 cosas de IA 📌"
     },
     {
      "t": "3–6 s",
      "nombre": "Uno",
-     "digo": "(Sin hablar)",
+     "digo": "Una: háblale en vez de escribirle.",
      "como": "Felipe dictándole al celular.",
      "pantalla": "1 · Háblale en vez de escribirle"
     },
     {
      "t": "6–9 s",
      "nombre": "Dos",
-     "digo": "(Sin hablar)",
+     "digo": "Dos: enséñale un trabajo una sola vez. Eso es una skill.",
      "como": "",
      "pantalla": "2 · Enséñale un trabajo una vez (skills)"
     },
     {
      "t": "9–12 s",
      "nombre": "Tres",
-     "digo": "(Sin hablar)",
+     "digo": "Tres: conéctala a tus apps para que haga la tarea.",
      "como": "",
      "pantalla": "3 · Conéctala a tus apps para que haga la tarea"
     },
     {
      "t": "12–14 s",
      "nombre": "Cierre",
-     "digo": "(Sin hablar)",
+     "digo": "Guárdalo para el primero de enero.",
      "como": "",
      "pantalla": "Guárdalo para el 1 de enero 📌"
     }
    ],
    "textoPantalla": "TÍTULO FIJO: Si en 2027 solo aprendes 3 cosas de IA 📌 · 1 · Háblale en vez de escribirle · 2 · Enséñale un trabajo una vez (skills) · 3 · Conéctala a tus apps para que haga la tarea · Guárdalo para el 1 de enero",
-   "edicion": "B-roll nuevo (calle, carro, celular en mano), nunca el portátil con luz morada. Una tarjeta cada 3 s. Audio de B-roll del radar.",
+   "edicion": "VOZ EN OFF (10 dic, pedido de Felipe): en la cuenta, las listas en B-roll sin voz pierden el 68 % en 3 s (la peor cifra); los POV y cómicos sin hablar, el 46 % (la mejor). Por eso aquí va tu voz: se graba con el celular, sin Juli, y el gancho se dice en el primer segundo, sin silencio. Las imágenes siguen siendo B-roll en movimiento (calle, carro, celular en mano; nunca el portátil con luz morada) y el texto en pantalla repite lo que dices. B-roll nuevo (calle, carro, celular en mano), nunca el portátil con luz morada. Una tarjeta cada 3 s. Audio de B-roll del radar.",
    "descripcion": "Si en 2027 solo vas a aprender 3 cosas de inteligencia artificial, que sean estas 📌\n\n1. Háblale en vez de escribirle.\n2. Enséñale un trabajo una vez (eso es una skill).\n3. Conéctala a tus apps para que haga la tarea.\n\nGuárdalo para el 1 de enero.\n\n#InteligenciaArtificial #Claude #ChatGPT",
-   "notas": "Revisión viral 10 dic 2026 (00-Estrategia/filtro-viral-10dic.md · 01-Calendario/radar-semanal/2026-12-10-revision-viral.md). Sin palabra clave (TOFU: guardar). Cada punto ya tiene un reel que lo explica más (dictado del 19, equipo de IA del 27). Ocupa el mar 29, que tenía «Tu Telegram contesta solo a las 11 p. m.» (tema de dueño, borrado).",
-   "n": 106
+   "notas": "Revisión viral 10 dic 2026 (00-Estrategia/filtro-viral-10dic.md · 01-Calendario/radar-semanal/2026-12-10-revision-viral.md). Sin palabra clave (TOFU: guardar). Cada punto ya tiene un reel que lo explica más (dictado del 19, equipo de IA del 27). Ocupa el mar 29, que tenía «Tu Telegram contesta solo a las 11 p. m.» (tema de dueño, borrado).\n\n10 dic 2026: pasa a voz en off (antes era sin hablar).",
+   "n": 106,
+   "reemplaza": [
+    "v10-3-cosas-2027"
+   ]
   },
   {
    "pilar": "IA para negocios",
@@ -3956,6 +3965,9 @@
   "g26-r7",
   "g43c-instagram-r7",
   "t-claude-apps-escritorio-r7",
-  "m6-r7"
+  "m6-r7",
+  "v10-9-palabras-ia",
+  "v10-claude-design",
+  "v10-3-cosas-2027"
  ]
 }

@@ -196,6 +196,11 @@ label.f{display:flex;flex-direction:column;gap:4px;font-weight:600;font-size:.86
 .tabs.vista button{padding:8px 6px;font-size:.88rem}
 .tabs.vista b{font:800 .9rem var(--display);margin-left:2px}
 .gi-grp{margin:8px 2px 0}
+/* 10 dic 2026: separar la lista por tipo de video */
+.tabs.tipos{flex-wrap:wrap;gap:6px}
+.tabs.tipos button{flex:0 1 auto;padding:5px 10px;font-size:.82rem;white-space:nowrap}
+.tabs.tipos b{font:800 .84rem var(--display);margin-left:2px}
+.gi-grp{font-size:.95rem;margin:16px 2px 2px;padding-bottom:4px;border-bottom:2px solid var(--ink)}
 .pil{border:2px solid var(--ink);border-radius:16px;overflow:hidden;background:var(--surface)}
 .pil .ph{background:var(--pc);padding:12px 14px;display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid var(--ink)}
 .pil .ph b{font:800 1.15rem var(--display)}

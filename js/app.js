@@ -53,6 +53,9 @@ const VOCES = [["", "Con Juli (cámara)"], ["8 bits", "Solo voz · 8 bits"], ["3
 const VOZ_TIPS = ["Grabadora de voz del celular, no la cámara.", "Cuarto sin eco (con cama, cortinas o ropa colgada), a un palmo de la boca.", "De pie y con energía. Arranca hablando, sin “bueno”.", "Deja 1 segundo de silencio entre una parte y otra. Si una frase sale mal, repítela entera.", "Graba 2 o 3 veces el gancho y quédate con la más natural.", "En 3D solo grabas tus frases: lo del chip lo pone la IA."];
 // En "Solo voz" se ven los de voz por grabar Y los que ya tienen la voz grabada (falta editar), para que no se pierdan de vista.
 const enVoz = g => esVoz(g) && estIdx(g.estado) < 3;
+// 10 dic 2026 (pedido de Felipe): la lista se separa por tipo de video. Los de "Solo voz" (8 bits o 3D) cuentan como animados.
+const TIPOS = [["hablando", "🎤 Hablando"], ["broll", "🎬 B-roll"], ["anim", "✨ Animados"], ["comico", "😂 Cómicos y POV"], ["otros", "📄 Otros"]];
+const tipoDe = g => g.voz || /animado|Demo/i.test(g.formato || "") ? "anim" : /Cómico|POV/i.test(g.formato || "") ? "comico" : /B-roll/i.test(g.formato || "") ? "broll" : /Hablando/i.test(g.formato || "") ? "hablando" : "otros";
 const vistaDe = g => enVoz(g) ? "voz" : yaGrabado(g) ? "hechos" : "pend";
 const FORMATOS = ["Hablando a cámara","B-roll con texto","Demo o animado","POV con conocimiento","Cómico","Carrusel","Stories","Reel + TikTok","Otro"];
 const pilarCol = p => (PILARES.find(x => x.n === p) || {col:"#E8D5C0"}).col;
@@ -67,7 +70,7 @@ function scriptText(g){
 }
 
 /* ---------- navegación ---------- */
-const UI = {vista:"pend", estado:"", pilar:"", cat:"", q:"", edit:false, wk:0, red:"ig", tab:"resumen", recI:0};
+const UI = {vista:"pend", tipo:"", estado:"", pilar:"", cat:"", q:"", edit:false, wk:0, red:"ig", tab:"resumen", recI:0};
 const VIEWS = [
   {id:"hoy", n:"Hoy", ic:"home", c:"#F7D774", title:"¿Qué grabamos hoy?", desc:"Lo que toca hoy, el siguiente guion listo y cómo va todo. Toca Grabar y listo."},
   {id:"guiones", n:"Guiones", ic:"clap", c:"#6B1626", k:"#fff", title:"Banco de guiones", desc:"Cada video con su gancho, escenas y estado. Léelo, edítalo o abre el modo grabar."},
@@ -204,11 +207,13 @@ V_.hoy = () => {
 };
 
 /* ================= GUIONES ================= */
+const enVista = g => UI.vista === "voz" ? enVoz(g) : UI.vista === "hechos" ? yaGrabado(g) && !enVoz(g) : !yaGrabado(g) && !esVoz(g);
 function filtered(){
   const q = UI.q.trim().toLowerCase();
   const hechos = UI.vista === "hechos", voz = UI.vista === "voz";
-  return DB.guiones.filter(g => (voz ? enVoz(g) : hechos ? yaGrabado(g) && !enVoz(g) : !yaGrabado(g) && !esVoz(g)) && (!UI.estado || g.estado === UI.estado) && (!UI.pilar || g.pilar === UI.pilar) && (!UI.cat || g.cat === UI.cat) && (!q || (g.titulo + " " + g.gancho + " " + g.notas).toLowerCase().includes(q)))
-    .sort((a, b) => hechos ? (estIdx(a.estado) - estIdx(b.estado)) || byNum(a, b) : voz ? (yaGrabado(a) - yaGrabado(b)) || ((a.jornada || 999) - (b.jornada || 999)) || byNum(a, b) : (grabarN(a) - grabarN(b)) || byNum(a, b));   // por grabar: primero el orden del día de grabación (radar)
+  const tIdx = g => TIPOS.findIndex(([k]) => k === tipoDe(g)), porTipo = !hechos && !voz && !UI.tipo;
+  return DB.guiones.filter(g => enVista(g) && (!UI.tipo || tipoDe(g) === UI.tipo) && (!UI.estado || g.estado === UI.estado) && (!UI.pilar || g.pilar === UI.pilar) && (!UI.cat || g.cat === UI.cat) && (!q || (g.titulo + " " + g.gancho + " " + g.notas).toLowerCase().includes(q)))
+    .sort((a, b) => hechos ? (estIdx(a.estado) - estIdx(b.estado)) || byNum(a, b) : voz ? (yaGrabado(a) - yaGrabado(b)) || ((a.jornada || 999) - (b.jornada || 999)) || byNum(a, b) : (porTipo ? tIdx(a) - tIdx(b) : 0) || (grabarN(a) - grabarN(b)) || byNum(a, b));   // por grabar: primero el orden del día de grabación (radar)
 }
 const grabarN = g => (g.estado === "listo" && g.jornada) ? g.jornada : 999;   // 23 nov 2026: lo que hay que grabar primero va arriba
 function giHTML(g, sel){
@@ -224,10 +229,12 @@ function listHTML(sel){
   if (!L.length) items = `<div class="empty">${hechos && !UI.estado && !UI.pilar && !UI.cat && !UI.q ? "Todavía no hay guiones grabados. Cuando marques uno como “Grabado”, aparece aquí." : "Ningún guion con ese filtro."}</div>`;
   else if (voz) { let last = ""; L.forEach(g => { if (VGRUPO(g) !== last) { last = VGRUPO(g); items += `<span class="lab gi-grp">${esc(last)}</span>`; } items += giHTML(g, sel); }); }
   else if (hechos) { let last = ""; L.forEach(g => { if (g.estado !== last) { last = g.estado; items += `<span class="lab gi-grp">${GRUPOS[g.estado] || estLabel(g.estado)}</span>`; } items += giHTML(g, sel); }); }
+  else if (!UI.tipo) { let last = ""; L.forEach(g => { const t = tipoDe(g); if (t !== last) { last = t; items += `<span class="lab gi-grp">${TIPOS.find(([k]) => k === t)[1]} · ${L.filter(x => tipoDe(x) === t).length}</span>`; } items += giHTML(g, sel); }); }
   else items = L.map(g => giHTML(g, sel)).join("");
   const pend = !hechos && !voz;
   if (voz && !L.length && !UI.estado && !UI.pilar && !UI.cat && !UI.q) items = `<div class="empty">No hay guiones de solo voz. Abre uno de “Por grabar” y en “Grabación” elige “Solo voz · 8 bits” o “Solo voz · 3D”.</div>`;
   return `<div class="filters"><div class="tabs vista" role="tablist" style="grid-template-columns:repeat(3,1fr)"><button role="tab" class="${pend ? "on" : ""}" aria-selected="${pend}" data-vista="pend">Con Juli <b>${nPend}</b></button><button role="tab" class="${voz ? "on" : ""}" aria-selected="${voz}" data-vista="voz">🎙️ Solo voz <b>${nVoz}</b></button><button role="tab" class="${hechos ? "on" : ""}" aria-selected="${hechos}" data-vista="hechos">Grabados <b>${nHechos}</b></button></div>
+    ${voz ? "" : (() => { const B = DB.guiones.filter(enVista), hay = TIPOS.filter(([k]) => B.some(g => tipoDe(g) === k)); return `<div class="tabs tipos" role="group" aria-label="Tipo de video"><button class="${!UI.tipo ? "on" : ""}" aria-pressed="${!UI.tipo}" data-tipo="">Todos <b>${B.length}</b></button>${hay.map(([k, n]) => `<button class="${UI.tipo === k ? "on" : ""}" aria-pressed="${UI.tipo === k}" data-tipo="${k}">${n} <b>${B.filter(g => tipoDe(g) === k).length}</b></button>`).join("")}</div>`; })()}
     ${voz ? `<details class="card" style="padding:10px 12px;background:#FFF6D9"><summary class="sm" style="cursor:pointer"><b>Se graba solo con tu voz, sin Juli.</b> Cómo grabarlo</summary><ul class="clean sm" style="margin-top:6px">${VOZ_TIPS.map(t => `<li>${esc(t)}</li>`).join("")}</ul></details>` : ""}
     ${hechos ? "" : `<button class="btn wine" data-new="1">${ic("plus")} Nuevo guion</button>`}
     <input type="search" placeholder="Buscar guion…" value="${esc(UI.q)}" data-ui="q">
@@ -513,11 +520,12 @@ function dataModal(){
 
 /* ================= EVENTOS ================= */
 document.addEventListener("click", e => {
-  const t = e.target.closest("[data-go],[data-vista],[data-rec],[data-new],[data-edit],[data-estado],[data-usehook],[data-copy],[data-copy-g],[data-dup],[data-del],[data-filter],[data-addsc],[data-delsc],[data-mvsc],[data-addhook],[data-delhook],[data-wk],[data-fill],[data-pickday],[data-assign],[data-quick],[data-close],[data-red],[data-recx],[data-recgo],[data-recn],[data-recf],[data-recdone],[data-data],[data-ghpush],[data-ghpull],[data-ghsave],[data-export]");
+  const t = e.target.closest("[data-go],[data-vista],[data-tipo],[data-rec],[data-new],[data-edit],[data-estado],[data-usehook],[data-copy],[data-copy-g],[data-dup],[data-del],[data-filter],[data-addsc],[data-delsc],[data-mvsc],[data-addhook],[data-delhook],[data-wk],[data-fill],[data-pickday],[data-assign],[data-quick],[data-close],[data-red],[data-recx],[data-recgo],[data-recn],[data-recf],[data-recdone],[data-data],[data-ghpush],[data-ghpull],[data-ghsave],[data-export]");
   if (!t) { if (REC && e.target.closest("#recStage") && !e.target.closest("input,label,button")) { const r = $("#recStage").getBoundingClientRect(); recGo(REC.i + (e.clientX < r.left + r.width / 3 ? -1 : 1)); } return; }
   const d = t.dataset;
   if (d.go != null) { if (d.go.startsWith("guiones")) UI.edit = false; closeModal(); go(d.go); return; }
-  if (d.vista) { UI.vista = d.vista; UI.estado = ""; const f = filtered()[0]; if (window.innerWidth > 900 && f) go("guiones/" + f.id); else if (route().a || route().v !== "guiones") go("guiones"); else refresh(); return; }
+  if (d.tipo != null) { UI.tipo = d.tipo; const f = filtered()[0]; if (window.innerWidth > 900 && f) go("guiones/" + f.id); else rerenderList(); return; }
+  if (d.vista) { UI.vista = d.vista; UI.estado = ""; UI.tipo = ""; const f = filtered()[0]; if (window.innerWidth > 900 && f) go("guiones/" + f.id); else if (route().a || route().v !== "guiones") go("guiones"); else refresh(); return; }
   if (d.rec) { go("grabar/" + d.rec); return; }
   if (d.new) { const g = newGuion(); UI.edit = true; UI.estado = ""; UI.vista = "pend"; go("guiones/" + g.id); return; }
   if (d.edit != null) { UI.edit = d.edit === "1"; refresh(); return; }

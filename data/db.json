@@ -1,6 +1,6 @@
 {
  "version": 3,
- "actualizado": "2026-12-15T04:28:05.000Z",
+ "actualizado": "2026-12-15T05:07:24.000Z",
  "inicioPlan": "",
  "guiones": [
   {
@@ -2059,7 +2059,7 @@
     "t-vacaciones-v2-ret",
     "t-vacaciones-v2"
    ],
-   "jornada": 11,
+   "jornada": 13,
    "plantilla": "D · Sketch (escena)",
    "familia": "T9",
    "seg1": "Tú de vacaciones con el celular en la oreja"
@@ -2222,181 +2222,6 @@
    "angulo": "",
    "stories": "",
    "estado": "listo",
-   "fecha": "2026-12-28",
-   "hora": "12:30",
-   "links": {
-    "ig": "",
-    "tt": ""
-   },
-   "metricas": {},
-   "etapa": "TOFU",
-   "id": "v10-radar-competencia",
-   "titulo": "Claude espía a mi competencia por 33 centavos",
-   "formato": "Hablando a cámara",
-   "cat": "Resultado",
-   "jornada": 4,
-   "objetivo": "Filtro viral 5/5. Estructura de @marketingconlaurita: 3 cosas de menor a mayor, «y lo mejor» y comenta X (151.766 vistas, más de 300 veces su mediana). Muestra el radar real de los lunes.",
-   "duracion": "28–32 s",
-   "plantilla": "C · El hallazgo",
-   "familia": "T8",
-   "seg1": "Arriba la tabla del radar con la columna «veces su mediana»; abajo Felipe de pie, de pecho para arriba",
-   "gancho": "Cada lunes Claude revisa 117 videos de mi competencia. Me cuesta 33 centavos de dólar.",
-   "ganchos": [
-    {
-     "tipo": "T8 Resultado primero (A) · estructura @marketingconlaurita",
-     "txt": "Cada lunes Claude revisa 117 videos de mi competencia. Me cuesta 33 centavos de dólar."
-    },
-    {
-     "tipo": "Curiosidad (B)",
-     "txt": "Claude me dice cada lunes qué video de mi competencia explotó. Y por qué."
-    }
-   ],
-   "escenas": [
-    {
-     "t": "0–3 s",
-     "nombre": "Promesa",
-     "digo": "Cada lunes Claude revisa 117 videos de mi competencia. Me cuesta 33 centavos de dólar.",
-     "como": "Pantalla dividida desde el cuadro 0: arriba la tabla del radar; abajo Felipe de pie.",
-     "pantalla": "TÍTULO FIJO: Claude espía a mi competencia 🕵️ (por 33 centavos)"
-    },
-    {
-     "t": "3–9 s",
-     "nombre": "Uno",
-     "digo": "Uno: trae todo lo que publicaron en dos semanas doce cuentas que hablan de IA.",
-     "como": "Arriba: la lista de reels que trae Apify, bajando rápido.",
-     "pantalla": "1 · 117 reels de 12 cuentas"
-    },
-    {
-     "t": "9–15 s",
-     "nombre": "Dos",
-     "digo": "Dos: me dice cuál se salió de lo normal. Esta semana uno hizo más de 300 veces lo que hace esa cuenta.",
-     "como": "Arriba: la tabla con la fila de más de 300 veces resaltada.",
-     "pantalla": "2 · Cuál explotó (y cuánto)"
-    },
-    {
-     "t": "15–22 s",
-     "nombre": "Tres",
-     "digo": "Tres: me lo desarma. Qué dice en los primeros tres segundos, cada cuánto corta y cómo cierra.",
-     "como": "Arriba: la transcripción con los tiempos y la hoja de cuadros.",
-     "pantalla": "3 · Por qué funcionó"
-    },
-    {
-     "t": "22–27 s",
-     "nombre": "Lo mejor",
-     "digo": "Y lo mejor: con esa estructura me escribe el guion. Este video salió de ahí.",
-     "como": "Arriba: la app de guiones abierta en este mismo guion.",
-     "pantalla": "Este video salió de ahí 👀"
-    },
-    {
-     "t": "27–31 s",
-     "nombre": "Regalo",
-     "digo": "Comenta RADAR y te mando cómo lo armé.",
-     "como": "",
-     "pantalla": "Comenta RADAR"
-    }
-   ],
-   "textoPantalla": "TÍTULO FIJO: Claude espía a mi competencia 🕵️ (por 33 centavos) · 1 · 117 reels de 12 cuentas · 2 · Cuál explotó (y cuánto) · 3 · Por qué funcionó · Este video salió de ahí 👀 · Comenta RADAR",
-   "edicion": "VIRAL (10 dic): filtro 5/5, referencia @marketingconlaurita. SEGUNDO 1: la tabla del radar (01-Calendario/radar-semanal/, sección Competencia), nunca la cara sola. PLANTILLA: C · El hallazgo · T8. Pantalla dividida (R19). TAPAR: el token de Apify y cualquier clave. Las cuentas se pueden ver porque son públicas, pero no se critica a nadie. PRUEBA DE GANCHO: graba A y B; la B sale como Reel de prueba. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 3 líneas por pantalla y algo nuevo cada 3-4 s. Máximo 32 s.",
-   "descripcion": "Así uso Claude para ver qué le funciona a mi competencia en Instagram 🕵️\n\nCada lunes revisa 117 reels de 12 cuentas que hablan de inteligencia artificial, me dice cuál se salió de lo normal y me lo desarma: qué dice en los primeros 3 segundos, cada cuánto corta y cómo cierra. Con eso escribo mis guiones. Me cuesta unos 33 centavos de dólar.\n\nComenta RADAR y te mando cómo lo armé.\n\n#Claude #InteligenciaArtificial #MarketingDigital #Instagram",
-   "notas": "Revisión viral 10 dic 2026 (00-Estrategia/filtro-viral-10dic.md · 01-Calendario/radar-semanal/2026-12-10-revision-viral.md). Cifras reales del radar del 7 dic: 12 cuentas, 117 reels, unos USD 0,33 de Apify. Si el radar más reciente da otras cifras, se dicen esas. Regalo RADAR = guía corta (PROPUESTA: se escribe antes de programar; ver 02-Contenido/Instagram/Reels/guiones-virales-dic-2026-regalos.md en el PC). Separar al menos 1 semana del sketch «Claude, ¿por qué me vibra el celular?» y del reel de los 4 millones: los tres muestran el sistema. Ocupa el lun 28, que tenía la presentación corta (sigue en el banco, sin fecha).\n\nRadar 14 dic 2026 (01-Calendario/radar-semanal/2026-12-14.md): Grabar #4.",
-   "n": 101
-  },
-  {
-   "pilar": "IA para negocios",
-   "angulo": "",
-   "stories": "",
-   "estado": "listo",
-   "fecha": "2026-12-27",
-   "hora": "12:30",
-   "links": {
-    "ig": "",
-    "tt": ""
-   },
-   "metricas": {},
-   "etapa": "TOFU",
-   "id": "v10-equipo-ia-5-pasos",
-   "titulo": "Arma tu equipo de IA en 5 pasos",
-   "formato": "Hablando a cámara",
-   "cat": "Resultado",
-   "jornada": 3,
-   "objetivo": "Filtro viral 5/5. Estructura del «Jarvis en 9 pasos» de @ortegoat (4,37 M de vistas, 361 veces su mediana): lista hablada con promesa grande, en una sola toma y con título fijo.",
-   "duracion": "30–35 s",
-   "plantilla": "A · Lista con promesa grande",
-   "familia": "T1",
-   "seg1": "Arriba el aviso de Telegram de las 8 a. m. con lo que sale hoy; abajo Felipe de pie",
-   "gancho": "Así armé un equipo de IA que publica, contesta y me avisa. Son 5 pasos.",
-   "ganchos": [
-    {
-     "tipo": "T1 Lista con promesa (A) · estructura @ortegoat 4,37 M",
-     "txt": "Así armé un equipo de IA que publica, contesta y me avisa. Son 5 pasos."
-    },
-    {
-     "tipo": "Curiosidad (B)",
-     "txt": "Mi Instagram tiene un equipo que no duerme. Lo armé en 5 pasos."
-    }
-   ],
-   "escenas": [
-    {
-     "t": "0–3 s",
-     "nombre": "Promesa",
-     "digo": "Así armé un equipo de IA que publica, contesta y me avisa. Son 5 pasos.",
-     "como": "Una sola toma. Arriba el aviso de Telegram de las 8 a. m.",
-     "pantalla": "TÍTULO FIJO: Tu equipo de IA en 5 pasos 🤖"
-    },
-    {
-     "t": "3–8 s",
-     "nombre": "Paso 1",
-     "digo": "Uno: dale una casa. Un servidor en la nube, un computador que nunca se apaga.",
-     "como": "Arriba: la terminal del servidor (IP y rutas tapadas).",
-     "pantalla": "1 · Una casa: un servidor"
-    },
-    {
-     "t": "8–12 s",
-     "nombre": "Paso 2",
-     "digo": "Dos: ponle un cerebro. Yo uso Claude.",
-     "como": "Arriba: Claude trabajando.",
-     "pantalla": "2 · Un cerebro: Claude"
-    },
-    {
-     "t": "12–19 s",
-     "nombre": "Paso 3",
-     "digo": "Tres: enséñale cómo trabajas, una sola vez. Eso es una skill. La mía escribe guiones y revisa a la competencia.",
-     "como": "Arriba: la carpeta de skills y una corriendo.",
-     "pantalla": "3 · Enséñale una vez (skills)"
-    },
-    {
-     "t": "19–24 s",
-     "nombre": "Paso 4",
-     "digo": "Cuatro: conéctalo a tus apps. El mío entra a Instagram, a Drive y a Telegram.",
-     "como": "Arriba: los tres íconos y un post que se programa.",
-     "pantalla": "4 · Conéctalo a tus apps"
-    },
-    {
-     "t": "24–30 s",
-     "nombre": "Paso 5",
-     "digo": "Cinco: que te hable. Cada mañana a las ocho me dice qué sale hoy y si algo va a fallar.",
-     "como": "Arriba: el aviso de Telegram, ahora completo.",
-     "pantalla": "5 · Que te avise"
-    },
-    {
-     "t": "30–34 s",
-     "nombre": "Regalo",
-     "digo": "Y no sé programar. Comenta EQUIPO y te mando la guía.",
-     "como": "",
-     "pantalla": "Comenta EQUIPO"
-    }
-   ],
-   "textoPantalla": "TÍTULO FIJO: Tu equipo de IA en 5 pasos 🤖 · 1 · Una casa: un servidor · 2 · Un cerebro: Claude · 3 · Enséñale una vez (skills) · 4 · Conéctalo a tus apps · 5 · Que te avise · Comenta EQUIPO",
-   "edicion": "VIRAL (10 dic): filtro 5/5, referencia @ortegoat (Jarvis). UNA SOLA TOMA, sin cortes, como la referencia: lo que cambia es la imagen de arriba en cada paso. SEGUNDO 1: el aviso de Telegram de las 8 a. m. Números de paso grandes. TAPAR: IP del servidor, rutas, .env y tokens. PRUEBA DE GANCHO: A y B. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 3 líneas por pantalla y algo nuevo cada 3-4 s.",
-   "descripcion": "Así armé un equipo de inteligencia artificial que publica en mi Instagram, contesta los comentarios y me avisa cada mañana 🤖\n\n1. Una casa: un servidor en la nube que nunca se apaga.\n2. Un cerebro: Claude.\n3. Enséñale una vez cómo trabajas (skills).\n4. Conéctalo a tus apps: Instagram, Drive, Telegram.\n5. Que te avise: cada mañana me dice qué sale y si algo va a fallar.\n\nNo sé programar. Comenta EQUIPO y te mando la guía.\n\n#Claude #InteligenciaArtificial #Automatizacion #AgentesIA",
-   "notas": "Revisión viral 10 dic 2026 (00-Estrategia/filtro-viral-10dic.md · 01-Calendario/radar-semanal/2026-12-10-revision-viral.md). Todo es real: el servidor de Hostinger (programar_vps.py y agenda.json), las skills radar-semanal y guion-reel, Instagram, Drive y Telegram, y aviso_diario.py a las 8 a. m. No se dice el costo del servidor porque no está en el banco de cifras. Regalo EQUIPO = guía (PROPUESTA). Ocupa el dom 27, que tenía el Máster 2 (7 alojamientos, tema de dueño, borrado).\n\nRadar 14 dic 2026 (01-Calendario/radar-semanal/2026-12-14.md): Grabar #3.",
-   "n": 102
-  },
-  {
-   "pilar": "IA para negocios",
-   "angulo": "",
-   "stories": "",
-   "estado": "listo",
    "fecha": "2026-12-22",
    "hora": "12:30",
    "links": {
@@ -2409,7 +2234,7 @@
    "titulo": "B-roll con voz · 9 palabras de IA que ya deberías entender",
    "formato": "B-roll con texto",
    "cat": "Pregunta",
-   "jornada": 6,
+   "jornada": 9,
    "objetivo": "Filtro viral 4/5. Estructura de @itsmariahbrunner, «9 terms you should know» (22 s, entre 12 y 14 veces su mediana). Se guarda y la gente comenta cuántas sabía.",
    "duracion": "25–28 s",
    "plantilla": "A · Lista con promesa grande",
@@ -2496,7 +2321,7 @@
    "titulo": "POV · En Navidad te preguntan a qué te dedicas",
    "formato": "POV con conocimiento",
    "cat": "Carencia",
-   "jornada": 10,
+   "jornada": 12,
    "objetivo": "Filtro viral 4/5. Apuesta propia sobre lo que mejor nos funciona: POV de gente que usa IA (unos 2.000 de alcance y 31-41 % de salto). Cae justo el 25 y se manda a la familia.",
    "duracion": "12–16 s",
    "plantilla": "D · Sketch (escena)",
@@ -2574,7 +2399,6 @@
    "formato": "Hablando a cámara",
    "voz": "3D",
    "cat": "Resultado",
-   "jornada": 1,
    "objetivo": "Filtro viral 5/5. Es el formato que más vistas sacó en toda la muestra: sketch con Claude como personaje (@sanmunoz.ia, 1 M, 38 veces su mediana; @ramiro.cubria, 67.877, con el mismo arranque: «Claude, el celular me estuvo vibrando todo el día»). Todo lo que dice Claude pasa de verdad.",
    "duracion": "40–48 s",
    "plantilla": "D · Sketch con Claude",
@@ -2985,7 +2809,7 @@
    "descripcion": "Pídele a Claude que cambie el color de un botón, dijeron 😅\n\nSi alguna vez le pediste un cambio pequeño a la inteligencia artificial y te devolvió otra app, ya sabes. Truco: dile qué archivo tocar y cuál no.\n\nMándaselo a quien está programando con IA.\n\n#Claude #InteligenciaArtificial #Programacion",
    "notas": "Revisión viral 10 dic 2026 (00-Estrategia/filtro-viral-10dic.md · 01-Calendario/radar-semanal/2026-12-10-revision-viral.md). Sin palabra clave. Para enero: la semana del 21 al 27 ya tiene humor.\n\nRadar 14 dic 2026 (01-Calendario/radar-semanal/2026-12-14.md): Grabar #12.",
    "n": 111,
-   "jornada": 12
+   "jornada": 14
   },
   {
    "id": "g26-v10",
@@ -3298,93 +3122,6 @@
   {
    "pilar": "IA para negocios",
    "angulo": "",
-   "stories": "",
-   "estado": "listo",
-   "fecha": "2026-12-29",
-   "hora": "12:30",
-   "links": {
-    "ig": "",
-    "tt": ""
-   },
-   "metricas": {},
-   "etapa": "TOFU",
-   "id": "v10-3-cosas-2027-r14",
-   "titulo": "B-roll con voz · 3 cosas de IA para 2027",
-   "formato": "B-roll con texto",
-   "cat": "Creencia",
-   "jornada": 8,
-   "objetivo": "Filtro viral 5/5. Estructura de @itsmariahbrunner (22,2x su mediana, 2.204 comentarios): la promesa dicha en el s0, el contador 1·2·3 en pantalla y una guía por palabra clave. La 3 es real nuestra: el radar de los lunes.",
-   "duracion": "20–25 s",
-   "plantilla": "A · Lista con promesa grande",
-   "familia": "T1",
-   "seg1": "Felipe caminando con la tarjeta «3 cosas de IA para 2027» y el contador 1 · 2 · 3 vacío ya en pantalla",
-   "gancho": "Si quieres ser muy bueno con la IA en 2027, solo necesitas aprender estas 3 cosas.",
-   "ganchos": [
-    {
-     "tipo": "T1 · N habilidades (A) · @itsmariahbrunner 22,2x",
-     "txt": "Si quieres ser muy bueno con la IA en 2027, solo necesitas aprender estas 3 cosas."
-    },
-    {
-     "tipo": "T1 (B)",
-     "txt": "3 cosas de IA que me hubiera gustado aprender en enero"
-    }
-   ],
-   "escenas": [
-    {
-     "t": "0–3 s",
-     "nombre": "Promesa",
-     "digo": "Si quieres ser muy bueno con la IA en 2027, solo necesitas aprender estas tres cosas.",
-     "como": "B-roll en movimiento, sin silencio al inicio.",
-     "pantalla": "TÍTULO FIJO: 3 cosas de IA para 2027 📌 · contador 1 · 2 · 3 vacío"
-    },
-    {
-     "t": "3–8 s",
-     "nombre": "Uno",
-     "digo": "Una: enséñale un trabajo una sola vez. Eso es una skill, y lo hace igual siempre.",
-     "como": "Se ve la skill de guiones en la pantalla del portátil o del celular.",
-     "pantalla": "1 · Enséñale un trabajo una vez (skills) ✅"
-    },
-    {
-     "t": "8–13 s",
-     "nombre": "Dos",
-     "digo": "Dos: conéctala a tus apps para que haga la tarea, no solo te diga cómo.",
-     "como": "Se ve el aviso de Telegram de las 8 a. m. llegando.",
-     "pantalla": "2 · Conéctala a tus apps ✅"
-    },
-    {
-     "t": "13–19 s",
-     "nombre": "Tres · lo mejor",
-     "digo": "Tres: ponla a buscar por ti. Yo tengo un agente que cada lunes revisa noticias y competencia y solo me trae lo que me sirve.",
-     "como": "Se ve el informe del radar en pantalla.",
-     "pantalla": "3 · Ponla a buscar por ti ✅"
-    },
-    {
-     "t": "19–22 s",
-     "nombre": "Lo más importante",
-     "digo": "Y lo más importante: aprende a ver cuándo se equivoca.",
-     "como": "Una respuesta de Claude que corregiste.",
-     "pantalla": "+ saber cuándo se equivoca"
-    },
-    {
-     "t": "22–25 s",
-     "nombre": "Regalo",
-     "digo": "Comenta 2027 y te mando cómo empezar con cada una.",
-     "como": "Mirando al lente o al celular.",
-     "pantalla": "Comenta 2027 📩"
-    }
-   ],
-   "textoPantalla": "TÍTULO FIJO: 3 cosas de IA para 2027 📌 · 1 · Enséñale un trabajo una vez (skills) · 2 · Conéctala a tus apps · 3 · Ponla a buscar por ti · + saber cuándo se equivoca · Comenta 2027",
-   "edicion": "SEGUNDO 1 (radar 14 dic): la tarjeta y el contador ya están en pantalla en el cuadro 0, y cada ✅ se llena cuando lo dices. PLANTILLA: A · familia T1. VOZ EN OFF (10 dic): el gancho se dice en el primer segundo, sin silencio. Cada número trae algo real en pantalla (skill, aviso de Telegram, radar). Referencia desarmada: 00-Estrategia/referencias-reels/2026-12-14-Dg562UNx1ES/.",
-   "descripcion": "Si en 2027 solo vas a aprender 3 cosas de inteligencia artificial, que sean estas 📌\n\n1. Háblale en vez de escribirle.\n2. Enséñale un trabajo una vez (eso es una skill).\n3. Conéctala a tus apps para que haga la tarea.\n\nGuárdalo para el 1 de enero.\n\n#InteligenciaArtificial #Claude #ChatGPT",
-   "notas": "Radar 14 dic 2026 (01-Calendario/radar-semanal/2026-12-14.md): ficha 1, actualiza el guion del 10 dic. Regalo 2027 escrito (guiones-virales-dic-2026-regalos.md, en el PC). Grabar #8.",
-   "n": 116,
-   "reemplaza": [
-    "v10-3-cosas-2027-vo"
-   ]
-  },
-  {
-   "pilar": "IA para negocios",
-   "angulo": "",
    "objetivo": "Tendencia de la semana contada en primera persona. Gemini Live (14 dic) sigue haciendo tareas después de colgar; ChatGPT pasó su voz a GPT-Live (11 dic). Filtro viral 4/5.",
    "duracion": "18–22 s",
    "ganchos": [
@@ -3454,7 +3191,7 @@
    "cat": "Tendencia",
    "gancho": "Le pedí tres cosas a la IA, colgué… y siguió trabajando.",
    "notas": "Radar 14 dic 2026 (01-Calendario/radar-semanal/2026-12-14.md): ficha 3, reemplaza «ChatGPT ya escribe mientras le hablas». Grabar #7.",
-   "jornada": 7,
+   "jornada": 10,
    "plantilla": "C · El hallazgo",
    "familia": "[Herramienta] ya puede · T6",
    "seg1": "Felipe camina, cuelga la llamada con la IA y al rato le llega la notificación «listo»"
@@ -3541,7 +3278,7 @@
     "tt": ""
    },
    "metricas": {},
-   "jornada": 13
+   "jornada": 15
   },
   {
    "ganchos": [
@@ -3604,7 +3341,7 @@
    "edicion": "SEGUNDO 1 (5 dic): grabación de pantalla real: alguien comenta de noche y el DM sale solo (sin nombres de seguidores). PLANTILLA: B · Recorrido del sistema · familia T8 (resultado primero). TÍTULO FIJO arriba desde el cuadro 0 hasta el segundo 3 o más: «Así contesta mi Instagram mientras duermo». Pantalla dividida (R19) por defecto: arriba lo que se promete, funcionando desde el cuadro 0; abajo yo de pie, pecho para arriba, subtítulos de 3-5 palabras. Lo prometido empieza antes del segundo 3: nada de contexto, “quédate hasta el final” ni explicar la herramienta antes. Algo nuevo se ve cada 3-4 s. PRUEBA DE GANCHO: graba el A y el B («Mi Instagram contesta solo. Y me falló tres veces.»); Juli exporta 2 versiones que solo cambian los primeros 3 s; la B sale como Reel de prueba y gana la de menor tasa de omisión. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 25–30 s. No hacerlo como sketch de «el celular vibra»: ese formato es de @ramiro.cubria.",
    "stories": "",
    "descripcion": "Así contesta mi Instagram mientras duermo: automatización con inteligencia artificial (y las 3 veces que me falló) 🌙\n\nComentas una palabra y en segundos te llega el mensaje, solo si me sigues. Lo mismo se le puede montar a un negocio en WhatsApp.\n\nComenta AUTO y te muestro cómo.\n\n#automatizacion #instagram #inteligenciaartificial",
-   "notas": "Radar 14 dic 2026 (01-Calendario/radar-semanal/2026-12-14.md): pasa al dom 3 ene. Gancho B nuevo con la estructura de @marketingconlaurita (8,4x). Grabar #5.",
+   "notas": "Radar 14 dic 2026 (01-Calendario/radar-semanal/2026-12-14.md): pasa al dom 3 ene. Gancho B nuevo con la estructura de @marketingconlaurita (8,4x). Grabar #5.\n\nHablados nuevos 15 dic 2026 (01-Calendario/radar-semanal/2026-12-15-hablados.md): Grabar #8.",
    "objetivo": "Caso fuerte (7 bloques): tu Instagram demuestra el servicio. El giro (los 3 errores) es lo que hace que lo reenvíen.",
    "duracion": "25–30 s",
    "pilar": "IA para negocios",
@@ -3618,7 +3355,7 @@
    "plantilla": "B · Recorrido del sistema",
    "familia": "T8",
    "seg1": "Grabación de pantalla: alguien comenta de noche y el DM sale solo",
-   "jornada": 5
+   "jornada": 8
   },
   {
    "pilar": "IA para negocios",
@@ -3637,7 +3374,7 @@
    "titulo": "B-roll con voz · Si pagas Claude, ya tienes un diseñador incluido",
    "formato": "B-roll con texto",
    "cat": "Tendencia",
-   "jornada": 9,
+   "jornada": 11,
    "objetivo": "Filtro viral 4/5 (la prueba llega cuando Felipe lo use de verdad). Estructura de hallazgo de @marketingconlaurita: 3 cosas y «lo mejor». Tendencia con fuente oficial: Claude Design ahora está dentro de Claude, en todos los planes (desde el 1 dic).",
    "duracion": "18–22 s",
    "plantilla": "C · El hallazgo",
@@ -3779,6 +3516,456 @@
    "plantilla": "A · Lista con promesa grande",
    "familia": "T1",
    "seg1": "Arriba el CRM tipo videojuego moviéndose"
+  },
+  {
+   "pilar": "IA para negocios",
+   "angulo": "",
+   "stories": "",
+   "estado": "listo",
+   "fecha": "2026-12-29",
+   "hora": "12:30",
+   "links": {
+    "ig": "",
+    "tt": ""
+   },
+   "metricas": {},
+   "etapa": "TOFU",
+   "id": "v10-3-cosas-2027-h15",
+   "titulo": "Hablado con diagrama · 3 cosas de IA para 2027",
+   "formato": "Hablando a cámara",
+   "cat": "Creencia",
+   "jornada": 5,
+   "objetivo": "Filtro viral 5/5. Copia la forma de @itsmariahbrunner (22,2x su mediana, 2.204 comentarios), que es un hablado: promesa dicha en el s0, diagrama que entra en el s3, contador 1·2·3 y una guía por palabra clave. Pasa de B-roll a hablado (decisión de Felipe, 15 dic).",
+   "duracion": "25–30 s",
+   "plantilla": "A · Lista con promesa grande",
+   "familia": "T1",
+   "seg1": "Pantalla dividida: arriba el diagrama «3 cosas de IA para 2027» con 3 casillas vacías ya en pantalla; abajo Felipe de pie, de pecho para arriba",
+   "gancho": "Si quieres ser muy bueno con la IA en 2027, solo necesitas aprender estas 3 cosas.",
+   "ganchos": [
+    {
+     "tipo": "T1 · N habilidades (A) · @itsmariahbrunner 22,2x",
+     "txt": "Si quieres ser muy bueno con la IA en 2027, solo necesitas aprender estas 3 cosas."
+    },
+    {
+     "tipo": "T1 (B)",
+     "txt": "3 cosas de IA que me hubiera gustado aprender en enero"
+    }
+   ],
+   "escenas": [
+    {
+     "t": "0–3 s",
+     "nombre": "Promesa",
+     "digo": "Si quieres ser muy bueno con la IA en 2027, solo necesitas aprender estas tres cosas.",
+     "como": "Pantalla dividida desde el cuadro 0. Arriba el diagrama con las 3 casillas vacías.",
+     "pantalla": "TÍTULO FIJO: 3 cosas de IA para 2027 📌 · contador 1 · 2 · 3 vacío"
+    },
+    {
+     "t": "3–9 s",
+     "nombre": "Uno",
+     "digo": "Una: enséñale un trabajo una sola vez. Eso es una skill. Lo único: la primera vez tienes que explicarle bien.",
+     "como": "Arriba: se llena la casilla 1 y aparece la skill de guiones corriendo.",
+     "pantalla": "1 · Skills: enséñale una vez ✅"
+    },
+    {
+     "t": "9–15 s",
+     "nombre": "Dos",
+     "digo": "Dos: conéctala a tus apps para que haga la tarea, no que te diga cómo. Lo único: empieza con una app, no con todas.",
+     "como": "Arriba: casilla 2 y el aviso de Telegram de las 8 a. m. llegando.",
+     "pantalla": "2 · Conéctala a tus apps ✅"
+    },
+    {
+     "t": "15–22 s",
+     "nombre": "Tres · lo mejor",
+     "digo": "Tres: ponla a buscar por ti. La mía revisa noticias y competencia cada lunes. Lo único: dile qué te sirve, o te llena de ruido.",
+     "como": "Arriba: casilla 3 y el informe del radar.",
+     "pantalla": "3 · Que busque por ti ✅"
+    },
+    {
+     "t": "22–25 s",
+     "nombre": "Lo más importante",
+     "digo": "Y lo más importante: aprende a ver cuándo se equivoca.",
+     "como": "Arriba: una respuesta de Claude tachada en rojo y corregida.",
+     "pantalla": "+ saber cuándo se equivoca"
+    },
+    {
+     "t": "25–28 s",
+     "nombre": "Regalo",
+     "digo": "Comenta 2027 y te mando cómo empezar con cada una.",
+     "como": "Mirando al lente.",
+     "pantalla": "Comenta 2027 📩"
+    }
+   ],
+   "textoPantalla": "TÍTULO FIJO: 3 cosas de IA para 2027 📌 · contador 1·2·3 · 1 · Skills: enséñale una vez · 2 · Conéctala a tus apps · 3 · Que busque por ti · + saber cuándo se equivoca · Comenta 2027",
+   "edicion": "SEGUNDO 1 (5 dic): el diagrama con las 3 casillas vacías, ya en el cuadro 0. PLANTILLA: A · T1. HABLADOS 15 DIC: pantalla dividida desde el cuadro 0 (nunca la cara sola ni en círculo). Contador en pantalla vacío desde el cuadro 0 que se llena con ✅ cuando lo digo. Cada punto dice su «lo único». De pie, pecho para arriba. Primera palabra antes de 0,3 s. El diagrama lo hago en código (Remotion) y se lo paso a Juli para la mitad de arriba. Referencia desarmada: 00-Estrategia/referencias-reels/2026-12-14-Dg562UNx1ES/. PRUEBA DE GANCHO: A y B. Máximo 30 s.",
+   "descripcion": "Si en 2027 vas a aprender solo 3 cosas de inteligencia artificial, que sean estas 📌\n\n1. Skills: enséñale un trabajo a Claude o a ChatGPT una sola vez.\n2. Conéctala a tus apps para que haga la tarea.\n3. Ponla a buscar por ti lo que te sirve.\n\nY revisa siempre lo que te entrega: a veces se equivoca.\n\nComenta 2027 y te mando cómo empezar con cada una.\n\n#InteligenciaArtificial #Claude #ChatGPT",
+   "notas": "Hablados nuevos 15 dic 2026 (01-Calendario/radar-semanal/2026-12-15-hablados.md): pasa de B-roll a hablado con diagrama. Regalo 2027 ya escrito (guiones-virales-dic-2026-regalos.md, en el PC), coincide con estos 3 puntos. Grabar #5.",
+   "n": 122,
+   "reemplaza": [
+    "v10-3-cosas-2027-r14"
+   ]
+  },
+  {
+   "pilar": "IA para negocios",
+   "angulo": "",
+   "stories": "",
+   "estado": "listo",
+   "fecha": "2026-12-28",
+   "hora": "12:30",
+   "links": {
+    "ig": "",
+    "tt": ""
+   },
+   "metricas": {},
+   "etapa": "TOFU",
+   "id": "v10-radar-competencia-h15",
+   "titulo": "Claude espía a mi competencia por 33 centavos",
+   "formato": "Hablando a cámara",
+   "cat": "Resultado",
+   "jornada": 4,
+   "objetivo": "Filtro viral 5/5. Estructura de @marketingconlaurita: 3 cosas de menor a mayor, «y lo mejor» y comenta X (151.766 vistas, más de 300 veces su mediana). Muestra el radar real de los lunes.",
+   "duracion": "28–32 s",
+   "plantilla": "C · El hallazgo",
+   "familia": "T8",
+   "seg1": "Arriba la tabla del radar con la columna «veces su mediana»; abajo Felipe de pie, de pecho para arriba",
+   "gancho": "Cada lunes Claude revisa 117 videos de mi competencia. Me cuesta 33 centavos de dólar.",
+   "ganchos": [
+    {
+     "tipo": "T8 Resultado primero (A) · estructura @marketingconlaurita",
+     "txt": "Cada lunes Claude revisa 117 videos de mi competencia. Me cuesta 33 centavos de dólar."
+    },
+    {
+     "tipo": "Curiosidad (B)",
+     "txt": "Claude me dice cada lunes qué video de mi competencia explotó. Y por qué."
+    }
+   ],
+   "escenas": [
+    {
+     "t": "0–3 s",
+     "nombre": "Promesa",
+     "digo": "Cada lunes Claude revisa 117 videos de mi competencia. Me cuesta 33 centavos de dólar.",
+     "como": "Pantalla dividida desde el cuadro 0: arriba la tabla del radar; abajo Felipe de pie.",
+     "pantalla": "TÍTULO FIJO: Claude espía a mi competencia 🕵️ (por 33 centavos) · contador 1 · 2 · 3 vacío"
+    },
+    {
+     "t": "3–9 s",
+     "nombre": "Uno",
+     "digo": "Uno: trae lo que publicaron en dos semanas doce cuentas que hablan de IA.",
+     "como": "Arriba: la lista de reels que trae Apify, bajando rápido.",
+     "pantalla": "1 · 117 reels de 12 cuentas ✅"
+    },
+    {
+     "t": "9–15 s",
+     "nombre": "Dos",
+     "digo": "Dos: me dice cuál se salió de lo normal. Una semana, uno hizo más de 300 veces lo que hace esa cuenta.",
+     "como": "Arriba: la tabla con la fila de más de 300 veces resaltada.",
+     "pantalla": "2 · Cuál explotó (y cuánto) ✅"
+    },
+    {
+     "t": "15–23 s",
+     "nombre": "Tres",
+     "digo": "Tres: me lo desarma. Qué dice en los primeros tres segundos y cómo cierra. Lo único: la idea nunca se copia, solo la estructura.",
+     "como": "Arriba: la transcripción con los tiempos y la hoja de cuadros.",
+     "pantalla": "3 · Por qué funcionó ✅ · «la idea no se copia»"
+    },
+    {
+     "t": "23–28 s",
+     "nombre": "Lo mejor",
+     "digo": "Y lo mejor: con esa estructura me escribe el guion. Este video salió de ahí.",
+     "como": "Arriba: la app de guiones abierta en este mismo guion.",
+     "pantalla": "Este video salió de ahí 👀"
+    },
+    {
+     "t": "28–32 s",
+     "nombre": "Regalo",
+     "digo": "Comenta RADAR y te mando cómo lo armé.",
+     "como": "",
+     "pantalla": "Comenta RADAR"
+    }
+   ],
+   "textoPantalla": "TÍTULO FIJO: Claude espía a mi competencia 🕵️ (por 33 centavos) · contador 1·2·3 · 1 · 117 reels de 12 cuentas · 2 · Cuál explotó (y cuánto) · 3 · Por qué funcionó · Este video salió de ahí 👀 · Comenta RADAR",
+   "edicion": "VIRAL (10 dic) + HABLADOS 15 DIC: pantalla dividida desde el cuadro 0 (nunca la cara sola ni en círculo). Contador en pantalla vacío desde el cuadro 0 que se llena con ✅ cuando lo digo. Cada punto dice su «lo único». De pie, pecho para arriba. Primera palabra antes de 0,3 s. · filtro 5/5, referencia @marketingconlaurita. SEGUNDO 1: la tabla del radar (01-Calendario/radar-semanal/, sección Competencia), nunca la cara sola. PLANTILLA: C · El hallazgo · T8. Pantalla dividida (R19). TAPAR: el token de Apify y cualquier clave. Las cuentas se pueden ver porque son públicas, pero no se critica a nadie. PRUEBA DE GANCHO: graba A y B; la B sale como Reel de prueba. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 3 líneas por pantalla y algo nuevo cada 3-4 s. Máximo 32 s.",
+   "descripcion": "Así uso Claude para ver qué le funciona a mi competencia en Instagram 🕵️\n\nCada lunes revisa 117 reels de 12 cuentas que hablan de inteligencia artificial, me dice cuál se salió de lo normal y me lo desarma: qué dice en los primeros 3 segundos, cada cuánto corta y cómo cierra. Con eso escribo mis guiones. Me cuesta unos 33 centavos de dólar.\n\nComenta RADAR y te mando cómo lo armé.\n\n#Claude #InteligenciaArtificial #MarketingDigital #Instagram",
+   "notas": "Revisión viral 10 dic 2026 (00-Estrategia/filtro-viral-10dic.md · 01-Calendario/radar-semanal/2026-12-10-revision-viral.md). Cifras reales del radar del 7 dic: 12 cuentas, 117 reels, unos USD 0,33 de Apify. Si el radar más reciente da otras cifras, se dicen esas. Regalo RADAR = guía corta (PROPUESTA: se escribe antes de programar; ver 02-Contenido/Instagram/Reels/guiones-virales-dic-2026-regalos.md en el PC). Separar al menos 1 semana del sketch «Claude, ¿por qué me vibra el celular?» y del reel de los 4 millones: los tres muestran el sistema. Ocupa el lun 28, que tenía la presentación corta (sigue en el banco, sin fecha).\n\nRadar 14 dic 2026 (01-Calendario/radar-semanal/2026-12-14.md): Grabar #4.\n\nHablados nuevos 15 dic 2026 (01-Calendario/radar-semanal/2026-12-15-hablados.md): sumado el contador 1·2·3 y el «lo único» del punto 3. Las cifras son las del radar del 7 dic (117 reels, 12 cuentas, unos USD 0,33, el de más de 300 veces); se dicen juntas porque son de la misma semana. Grabar #4.",
+   "n": 123,
+   "reemplaza": [
+    "v10-radar-competencia"
+   ]
+  },
+  {
+   "pilar": "IA para negocios",
+   "angulo": "",
+   "stories": "",
+   "estado": "listo",
+   "fecha": "2026-12-27",
+   "hora": "12:30",
+   "links": {
+    "ig": "",
+    "tt": ""
+   },
+   "metricas": {},
+   "etapa": "TOFU",
+   "id": "v10-equipo-ia-5-pasos-h15",
+   "titulo": "Arma tu equipo de IA en 5 pasos",
+   "formato": "Hablando a cámara",
+   "cat": "Resultado",
+   "jornada": 3,
+   "objetivo": "Filtro viral 5/5. Estructura del «Jarvis en 9 pasos» de @ortegoat (4,37 M de vistas, 361 veces su mediana): lista hablada con promesa grande, en una sola toma y con título fijo.",
+   "duracion": "30–35 s",
+   "plantilla": "A · Lista con promesa grande",
+   "familia": "T1",
+   "seg1": "Arriba el aviso de Telegram de las 8 a. m. con lo que sale hoy; abajo Felipe de pie",
+   "gancho": "Así armé un equipo de IA que publica, contesta y me avisa. Son 5 pasos.",
+   "ganchos": [
+    {
+     "tipo": "T1 Lista con promesa (A) · estructura @ortegoat 4,37 M",
+     "txt": "Así armé un equipo de IA que publica, contesta y me avisa. Son 5 pasos."
+    },
+    {
+     "tipo": "Curiosidad (B)",
+     "txt": "Mi Instagram tiene un equipo que no duerme. Lo armé en 5 pasos."
+    }
+   ],
+   "escenas": [
+    {
+     "t": "0–3 s",
+     "nombre": "Promesa",
+     "digo": "Así armé un equipo de IA que publica, contesta y me avisa. Son 5 pasos.",
+     "como": "Una sola toma. Arriba el aviso de Telegram de las 8 a. m.",
+     "pantalla": "TÍTULO FIJO: Tu equipo de IA en 5 pasos 🤖 · contador 1 a 5 vacío"
+    },
+    {
+     "t": "3–8 s",
+     "nombre": "Paso 1",
+     "digo": "Uno: dale una casa. Un servidor en la nube que nunca se apaga.",
+     "como": "Arriba: la terminal del servidor (IP y rutas tapadas).",
+     "pantalla": "1 · Una casa: un servidor ✅"
+    },
+    {
+     "t": "8–12 s",
+     "nombre": "Paso 2",
+     "digo": "Dos: ponle un cerebro. Yo uso Claude.",
+     "como": "Arriba: Claude trabajando.",
+     "pantalla": "2 · Un cerebro: Claude ✅"
+    },
+    {
+     "t": "12–19 s",
+     "nombre": "Paso 3",
+     "digo": "Tres: enséñale cómo trabajas una sola vez. Eso es una skill. Lo único: la primera vez explícale bien.",
+     "como": "Arriba: la carpeta de skills y una corriendo.",
+     "pantalla": "3 · Enséñale una vez (skills) ✅"
+    },
+    {
+     "t": "19–24 s",
+     "nombre": "Paso 4",
+     "digo": "Cuatro: conéctalo a Instagram, Drive y Telegram. Lo único: dale solo los permisos que necesita.",
+     "como": "Arriba: los tres íconos y un post que se programa.",
+     "pantalla": "4 · Conéctalo a tus apps ✅ · «solo los permisos que necesita»"
+    },
+    {
+     "t": "24–30 s",
+     "nombre": "Paso 5",
+     "digo": "Cinco: que te avise. Cada mañana me dice qué sale hoy y si algo va a fallar.",
+     "como": "Arriba: el aviso de Telegram, ahora completo.",
+     "pantalla": "5 · Que te avise ✅"
+    },
+    {
+     "t": "30–34 s",
+     "nombre": "Regalo",
+     "digo": "Y no sé programar. Comenta EQUIPO y te mando la guía.",
+     "como": "",
+     "pantalla": "Comenta EQUIPO"
+    }
+   ],
+   "textoPantalla": "TÍTULO FIJO: Tu equipo de IA en 5 pasos 🤖 · contador 1 a 5 · 1 · Una casa: un servidor · 2 · Un cerebro: Claude · 3 · Enséñale una vez (skills) · 4 · Conéctalo a tus apps · 5 · Que te avise · Comenta EQUIPO",
+   "edicion": "VIRAL (10 dic) + HABLADOS 15 DIC: pantalla dividida desde el cuadro 0 (nunca la cara sola ni en círculo). Contador en pantalla vacío desde el cuadro 0 que se llena con ✅ cuando lo digo. Cada punto dice su «lo único». De pie, pecho para arriba. Primera palabra antes de 0,3 s. · filtro 5/5, referencia @ortegoat (Jarvis). UNA SOLA TOMA, sin cortes, como la referencia: lo que cambia es la imagen de arriba en cada paso. SEGUNDO 1: el aviso de Telegram de las 8 a. m. Números de paso grandes. TAPAR: IP del servidor, rutas, .env y tokens. PRUEBA DE GANCHO: A y B. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 3 líneas por pantalla y algo nuevo cada 3-4 s.",
+   "descripcion": "Así armé un equipo de inteligencia artificial que publica en mi Instagram, contesta los comentarios y me avisa cada mañana 🤖\n\n1. Una casa: un servidor en la nube que nunca se apaga.\n2. Un cerebro: Claude.\n3. Enséñale una vez cómo trabajas (skills).\n4. Conéctalo a tus apps: Instagram, Drive, Telegram.\n5. Que te avise: cada mañana me dice qué sale y si algo va a fallar.\n\nNo sé programar. Comenta EQUIPO y te mando la guía.\n\n#Claude #InteligenciaArtificial #Automatizacion #AgentesIA",
+   "notas": "Revisión viral 10 dic 2026 (00-Estrategia/filtro-viral-10dic.md · 01-Calendario/radar-semanal/2026-12-10-revision-viral.md). Todo es real: el servidor de Hostinger (programar_vps.py y agenda.json), las skills radar-semanal y guion-reel, Instagram, Drive y Telegram, y aviso_diario.py a las 8 a. m. No se dice el costo del servidor porque no está en el banco de cifras. Regalo EQUIPO = guía (PROPUESTA). Ocupa el dom 27, que tenía el Máster 2 (7 alojamientos, tema de dueño, borrado).\n\nRadar 14 dic 2026 (01-Calendario/radar-semanal/2026-12-14.md): Grabar #3.\n\nHablados nuevos 15 dic 2026 (01-Calendario/radar-semanal/2026-12-15-hablados.md): sumado el contador 1 a 5 y el «lo único» en los pasos 3 y 4; frases recortadas para no pasar de 35 s. Grabar #3.",
+   "n": 124,
+   "reemplaza": [
+    "v10-equipo-ia-5-pasos"
+   ]
+  },
+  {
+   "pilar": "IA práctica",
+   "angulo": "",
+   "stories": "",
+   "estado": "listo",
+   "links": {
+    "ig": "",
+    "tt": ""
+   },
+   "metricas": {},
+   "etapa": "TOFU",
+   "id": "h-chats-largos-h15",
+   "n": 125,
+   "fecha": "2027-01-04",
+   "hora": "12:30",
+   "formato": "Hablando a cámara",
+   "cat": "Problema",
+   "titulo": "No estás loco: un chat largo te gasta el límite de Claude más rápido",
+   "objetivo": "Filtro viral 5/5. Gancho de @soyenriquerocha («No estás loco: tu Claude sí puede trabajar peor», 7,7x su mediana, 238 mil vistas) con estructura de @carlosai_ (problema → por qué → 3 formas con su «lo único» → trato «solo sígueme» → cierre en espejo). Tema «sácale provecho a lo que ya pagas», como el único hablado que funcionó (sub de Claude: 1.164 de alcance, 73 guardados). Prueba A/B de cierre: este va con «solo sígueme» y el de la memoria con «comenta X».",
+   "duracion": "30–34 s",
+   "plantilla": "C · El hallazgo",
+   "familia": "T7",
+   "seg1": "Pantalla dividida: arriba un chat largo que sube solo y una barra de límite que se vacía con cada mensaje (la hago en código); abajo Felipe de pie",
+   "gancho": "No estás loco: un chat largo te gasta el límite de Claude más rápido.",
+   "ganchos": [
+    {
+     "tipo": "T7 · «No estás loco» (A) · @soyenriquerocha 7,7x",
+     "txt": "No estás loco: un chat largo te gasta el límite de Claude más rápido."
+    },
+    {
+     "tipo": "T7 pregunta (B)",
+     "txt": "¿Se te acaba Claude a mitad del día? Es por esto."
+    }
+   ],
+   "escenas": [
+    {
+     "t": "0–3 s",
+     "nombre": "Promesa",
+     "digo": "No estás loco: un chat largo te gasta el límite de Claude más rápido.",
+     "como": "Pantalla dividida desde el cuadro 0. Arriba la animación del chat largo y la barra bajando.",
+     "pantalla": "TÍTULO FIJO: ¿Se te acaba Claude muy rápido? 🔋 · contador 1 · 2 · 3 vacío"
+    },
+    {
+     "t": "3–8 s",
+     "nombre": "Por qué",
+     "digo": "Cada vez que le escribes, Claude vuelve a leer todo el chat desde el principio.",
+     "como": "Arriba: una flecha recorre el chat entero hacia arriba con cada mensaje nuevo.",
+     "pantalla": "Cada mensaje = relee TODO el chat"
+    },
+    {
+     "t": "8–13 s",
+     "nombre": "Uno",
+     "digo": "Uno: un chat por tarea. Terminaste, abres otro. Lo único: el chat nuevo no sabe lo que hablaron.",
+     "como": "Arriba: el chat largo se cierra y se abre uno limpio; la barra vuelve a llenarse.",
+     "pantalla": "1 · Un chat por tarea ✅"
+    },
+    {
+     "t": "13–16 s",
+     "nombre": "Trato",
+     "digo": "Si te sirve, solo sígueme. Es lo único que te pido.",
+     "como": "Mirando al lente, más cerca.",
+     "pantalla": "Solo sígueme 🙏"
+    },
+    {
+     "t": "16–23 s",
+     "nombre": "Dos",
+     "digo": "Dos: antes de cerrar, pídele un resumen y pégalo en el chat nuevo. Lo único: revísalo, que a veces se le escapan detalles.",
+     "como": "Arriba: «Resúmeme lo que hicimos» y el resumen pasando al chat nuevo.",
+     "pantalla": "2 · Resumen → chat nuevo ✅"
+    },
+    {
+     "t": "23–29 s",
+     "nombre": "Tres",
+     "digo": "Tres: lo que le repites siempre, ponlo en un proyecto. Lo único: ahí va lo fijo, no la conversación.",
+     "como": "Arriba: un proyecto con las instrucciones y los archivos; cada chat nuevo ya los tiene.",
+     "pantalla": "3 · Lo fijo, en un proyecto ✅"
+    },
+    {
+     "t": "29–32 s",
+     "nombre": "Cierre espejo",
+     "digo": "Así que no, no estás loco. Ahora ya sabes por qué se te acababa.",
+     "como": "Arriba vuelve la barra, ahora llena.",
+     "pantalla": "No estás loco 😉"
+    }
+   ],
+   "textoPantalla": "TÍTULO FIJO: ¿Se te acaba Claude muy rápido? 🔋 · contador 1·2·3 · Cada mensaje = relee TODO el chat · 1 · Un chat por tarea · Solo sígueme · 2 · Resumen → chat nuevo · 3 · Lo fijo, en un proyecto · No estás loco",
+   "edicion": "SEGUNDO 1 (5 dic): la animación del chat largo con la barra de límite bajando, nunca la cara sola. PLANTILLA: C · T7. HABLADOS 15 DIC: pantalla dividida desde el cuadro 0 (nunca la cara sola ni en círculo). Contador en pantalla vacío desde el cuadro 0 que se llena con ✅ cuando lo digo. Cada punto dice su «lo único». De pie, pecho para arriba. Primera palabra antes de 0,3 s. La mitad de arriba la hago en código (Remotion): chat, barra, resumen, proyecto. No mostrar el aviso real de límite de Claude con texto inventado: la barra es una ilustración. Trato «solo sígueme» a la mitad (estructura @carlosai_), sin palabra clave ni regalo: es la mitad A de la prueba de cierres. PRUEBA DE GANCHO: A y B. Máximo 34 s.",
+   "descripcion": "Si a mitad del día se te acaba el límite de Claude, no estás loco 🔋\n\nEn un chat largo, cada mensaje nuevo hace que Claude vuelva a leer todo desde el principio. Por eso una pregunta corta al final de un chat de horas te gasta más que la misma pregunta en un chat nuevo.\n\nLo que hago yo:\n1. Un chat por tarea.\n2. Antes de cerrar, le pido un resumen y lo pego en el chat nuevo.\n3. Lo que le repito siempre va en un proyecto.\n\nSi te sirve, sígueme para más trucos de inteligencia artificial.\n\n#Claude #InteligenciaArtificial #ClaudeAI",
+   "notas": "Hablados nuevos 15 dic 2026 (01-Calendario/radar-semanal/2026-12-15-hablados.md): verificado en fuentes de Anthropic el 15 dic. (1) academy.claude.com/tutorials/parametric-memory-and-context: cada mensaje vuelve a enviar toda la conversación, así que una pregunta corta al final de un chat largo puede costar más que en uno nuevo; empezar un chat nuevo puede ser lo más barato y rápido; la compactación «todavía puede perder detalles». (2) support.claude.com/en/articles/11647753: recomienda un chat nuevo si te acercas al límite en un chat largo, y usar proyectos. OJO: Anthropic NO dice que responda peor en chats largos; por eso el gancho habla del límite, no de la calidad. Sin regalo (prueba «solo sígueme»). Grabar #6.",
+   "jornada": 6
+  },
+  {
+   "pilar": "IA práctica",
+   "angulo": "",
+   "stories": "",
+   "estado": "listo",
+   "links": {
+    "ig": "",
+    "tt": ""
+   },
+   "metricas": {},
+   "etapa": "TOFU",
+   "id": "h-claude-olvida-h15",
+   "n": 126,
+   "fecha": "2027-01-10",
+   "hora": "12:30",
+   "formato": "Hablando a cámara",
+   "cat": "Carencia",
+   "titulo": "Claude se olvida de ti cada vez que abres un chat",
+   "objetivo": "Filtro viral 5/5. Estructura de @carlosai_ («Cierras el portátil y Claude se para»: problema en 2.ª persona → «no hace falta» → 3 formas con su «lo único» → trampa → cierre en espejo), con un tema que todos sienten. Mitad B de la prueba de cierres: este va con «comenta MEMORIA».",
+   "duracion": "30–35 s",
+   "plantilla": "C · El hallazgo",
+   "familia": "T7",
+   "seg1": "Pantalla dividida: arriba un chat nuevo en blanco («¿En qué te ayudo?») y alguien escribiendo otra vez «Tengo un negocio de…»; abajo Felipe de pie",
+   "gancho": "Cada vez que abres un chat nuevo, Claude se olvida de quién eres.",
+   "ganchos": [
+    {
+     "tipo": "T7 problema en 2.ª persona (A) · estructura @carlosai_",
+     "txt": "Cada vez que abres un chat nuevo, Claude se olvida de quién eres."
+    },
+    {
+     "tipo": "T4 conflicto con Claude (B)",
+     "txt": "Claude, ¿otra vez te tengo que explicar mi negocio?"
+    }
+   ],
+   "escenas": [
+    {
+     "t": "0–3 s",
+     "nombre": "Problema",
+     "digo": "Cada vez que abres un chat nuevo, Claude se olvida de quién eres.",
+     "como": "Pantalla dividida desde el cuadro 0. Arriba el chat en blanco y el texto que se vuelve a escribir.",
+     "pantalla": "TÍTULO FIJO: Claude se olvida de ti 🫠 · contador 1 · 2 · 3 vacío"
+    },
+    {
+     "t": "3–7 s",
+     "nombre": "No hace falta",
+     "digo": "Y le vuelves a explicar tu negocio. No hace falta: hay tres formas de que se acuerde.",
+     "como": "Arriba: el texto repetido se tacha.",
+     "pantalla": "3 formas de que se acuerde"
+    },
+    {
+     "t": "7–14 s",
+     "nombre": "Uno",
+     "digo": "Uno: la memoria. Se activa en ajustes y recuerda lo que le cuentas entre chats. Lo único: mira de vez en cuando qué guardó.",
+     "como": "Arriba: la pantalla de ajustes con la memoria activada.",
+     "pantalla": "1 · Memoria (en ajustes) ✅"
+    },
+    {
+     "t": "14–21 s",
+     "nombre": "Dos",
+     "digo": "Dos: un proyecto. Le subes tus archivos e instrucciones una vez y cada chat del proyecto ya los tiene. Lo único: un proyecto por tema.",
+     "como": "Arriba: un proyecto con instrucciones y archivos; se abre un chat dentro y ya sabe del negocio.",
+     "pantalla": "2 · Proyecto: archivos + instrucciones ✅"
+    },
+    {
+     "t": "21–27 s",
+     "nombre": "Tres",
+     "digo": "Tres: una skill. Le enseñas un trabajo una vez y lo hace igual siempre. Lo único: sirve para lo que repites.",
+     "como": "Arriba: la skill de guiones corriendo.",
+     "pantalla": "3 · Skill: un trabajo, siempre igual ✅"
+    },
+    {
+     "t": "27–30 s",
+     "nombre": "Trampa",
+     "digo": "Y ojo: si le das datos viejos, se acuerda de los viejos. Actualízalo.",
+     "como": "Arriba: una instrucción vieja tachada y la nueva.",
+     "pantalla": "Ojo: actualízalo"
+    },
+    {
+     "t": "30–34 s",
+     "nombre": "Cierre espejo + regalo",
+     "digo": "Así, cuando abras un chat nuevo, ya sabe quién eres. Comenta MEMORIA y te mando qué escribirle.",
+     "como": "Arriba: chat nuevo que saluda por el nombre del negocio.",
+     "pantalla": "Comenta MEMORIA 📩"
+    }
+   ],
+   "textoPantalla": "TÍTULO FIJO: Claude se olvida de ti 🫠 · contador 1·2·3 · 3 formas de que se acuerde · 1 · Memoria (en ajustes) · 2 · Proyecto: archivos + instrucciones · 3 · Skill: un trabajo, siempre igual · Ojo: actualízalo · Comenta MEMORIA",
+   "edicion": "SEGUNDO 1 (5 dic): el chat en blanco con el texto repetido, nunca la cara sola. PLANTILLA: C · T7. HABLADOS 15 DIC: pantalla dividida desde el cuadro 0 (nunca la cara sola ni en círculo). Contador en pantalla vacío desde el cuadro 0 que se llena con ✅ cuando lo digo. Cada punto dice su «lo único». De pie, pecho para arriba. Primera palabra antes de 0,3 s. Arriba: grabaciones de pantalla reales de Claude (memoria en ajustes, un proyecto y la skill de guiones) o, si no se puede, la animación en código. TAPAR datos de clientes. Mitad B de la prueba de cierres (comenta MEMORIA). PRUEBA DE GANCHO: A y B. Máximo 35 s.",
+   "descripcion": "Si cada vez que abres un chat le vuelves a explicar tu negocio a Claude, esto es para ti 🫠\n\nHay 3 formas de que se acuerde de quién eres:\n1. La memoria, que se activa en ajustes.\n2. Un proyecto con tus archivos e instrucciones.\n3. Una skill para los trabajos que repites.\n\nY si algo cambia en tu negocio, actualízalo, o te va a responder con datos viejos.\n\nComenta MEMORIA y te mando qué escribirle en cada una.\n\n#Claude #InteligenciaArtificial #ClaudeAI",
+   "notas": "Hablados nuevos 15 dic 2026 (01-Calendario/radar-semanal/2026-12-15-hablados.md): memoria en ajustes y proyectos según academy.claude.com/tutorials/parametric-memory-and-context y support.claude.com/en/articles/11647753 (15 dic). Antes de grabar, confirmar en la cuenta de Felipe dónde está la memoria en ajustes y grabar esa pantalla real. No se dice en qué planes está cada cosa porque no se verificó. Regalo MEMORIA = PROPUESTA en guiones-virales-dic-2026-regalos.md (en el PC), hasta que Felipe lo apruebe. Grabar #7.",
+   "jornada": 7
   }
  ],
  "ideas": [],
@@ -3968,6 +4155,9 @@
   "m7-r7",
   "v10-claude-design-vo",
   "m6-v10",
-  "h-animados-sin-editor-r7"
+  "h-animados-sin-editor-r7",
+  "v10-3-cosas-2027-r14",
+  "v10-radar-competencia",
+  "v10-equipo-ia-5-pasos"
  ]
 }

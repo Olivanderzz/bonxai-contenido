@@ -1,6 +1,6 @@
 {
  "version": 3,
- "actualizado": "2026-12-10T21:49:12.000Z",
+ "actualizado": "2026-12-15T04:28:05.000Z",
  "inicioPlan": "",
  "guiones": [
   {
@@ -1909,89 +1909,6 @@
    "seg1": "Detalle: Felipe con la factura a mano en una mano y el celular con la llamada en la otra"
   },
   {
-   "ganchos": [
-    {
-     "tipo": "T8 Resultado primero (A)",
-     "txt": "Así contesta mi Instagram mientras duermo."
-    },
-    {
-     "tipo": "Curiosidad sin explicar (B)",
-     "txt": "Mi Instagram contesta solo. Y me falló tres veces."
-    }
-   ],
-   "escenas": [
-    {
-     "t": "0–3 s",
-     "nombre": "Promesa",
-     "digo": "Así contesta mi Instagram mientras duermo.",
-     "como": "Pantalla dividida desde el cuadro 0.",
-     "pantalla": "TÍTULO FIJO: Así contesta mi Instagram mientras duermo · arriba: alguien comenta una palabra (hora de noche visible) y el DM sale solo"
-    },
-    {
-     "t": "3–9 s",
-     "nombre": "Entrega",
-     "digo": "Alguien comenta una palabra a las once de la noche… y en segundos le llega el mensaje.",
-     "como": "",
-     "pantalla": "Comentario → DM en segundos"
-    },
-    {
-     "t": "9–15 s",
-     "nombre": "Escalada",
-     "digo": "Antes de entregar el regalo revisa que me siga. Si no me sigue, le pide que me siga primero.",
-     "como": "",
-     "pantalla": "¿Te sigue? → sí: regalo · no: «sígueme y escribe listo»"
-    },
-    {
-     "t": "15–23 s",
-     "nombre": "Escalada · el giro",
-     "digo": "Pero me falló tres veces: el PC se durmió y no publicó, la palabra «Negocio» no coincidía con NEGOCIOS y un post salió duplicado.",
-     "como": "",
-     "pantalla": "Texto de cada error, uno cada 2 s"
-    },
-    {
-     "t": "23–27 s",
-     "nombre": "Regalo",
-     "digo": "Lo mismo se le monta a un negocio en WhatsApp. Comenta AUTO y te muestro cómo.",
-     "como": "",
-     "pantalla": "AUTO"
-    }
-   ],
-   "links": {
-    "ig": "",
-    "tt": ""
-   },
-   "metricas": {},
-   "estado": "listo",
-   "formato": "Hablando a cámara",
-   "fecha": "2026-12-13",
-   "hora": "12:30",
-   "textoPantalla": "TÍTULO FIJO: Así contesta mi Instagram mientras duermo · Comentario → DM en segundos · Solo si me sigues · Me falló 3 veces · AUTO",
-   "edicion": "SEGUNDO 1 (5 dic): grabación de pantalla real: alguien comenta de noche y el DM sale solo (sin nombres de seguidores). PLANTILLA: B · Recorrido del sistema · familia T8 (resultado primero). TÍTULO FIJO arriba desde el cuadro 0 hasta el segundo 3 o más: «Así contesta mi Instagram mientras duermo». Pantalla dividida (R19) por defecto: arriba lo que se promete, funcionando desde el cuadro 0; abajo yo de pie, pecho para arriba, subtítulos de 3-5 palabras. Lo prometido empieza antes del segundo 3: nada de contexto, “quédate hasta el final” ni explicar la herramienta antes. Algo nuevo se ve cada 3-4 s. PRUEBA DE GANCHO: graba el A y el B («Mi Instagram contesta solo. Y me falló tres veces.»); Juli exporta 2 versiones que solo cambian los primeros 3 s; la B sale como Reel de prueba y gana la de menor tasa de omisión. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 25–30 s. No hacerlo como sketch de «el celular vibra»: ese formato es de @ramiro.cubria.",
-   "stories": "",
-   "descripcion": "Así contesta mi Instagram mientras duermo: automatización con inteligencia artificial (y las 3 veces que me falló) 🌙\n\nComentas una palabra y en segundos te llega el mensaje, solo si me sigues. Lo mismo se le puede montar a un negocio en WhatsApp.\n\nComenta AUTO y te muestro cómo.\n\n#automatizacion #instagram #inteligenciaartificial",
-   "notas": "Fuente: MÁSTER del 16 nov 2026 (00-Estrategia/marca-personal/06_MASTER_16nov.md), guion 7 (fuerte, ya en 7 bloques). AUTO necesita su manychat.txt (qué se entrega) antes de publicar.\nOjo: el 15 nov salió “Automatizar Instagram desde cero” (guion 25), con el mismo flujo. Graba material nuevo (sin clips de ese video) y deja al menos una semana entre los dos (el plan lo pone en la semana 2).\nRadar del 18 nov 2026 (01-Calendario/radar-semanal/2026-11-16.md). Fecha propuesta: miércoles 2 dic.\n\n5 dic 2026 (auditoría de retención, aprobada por Felipe): reescrito con la fórmula TOFU de 4 tiempos (promesa → entrega antes del s3 → escalada → regalo), gancho de familia TOFU y segundo 1 que no es la cara. Informe: https://claude.ai/artifact/TyrUvnMgejrWd9eBbHLqU4\n\nRadar 7 dic 2026 (01-Calendario/radar-semanal/2026-12-07.md): Grabar #2 · sale dom 13 dic. Felipe eligió esta opción para el dom 13 (el R07 pasa al mié 23). Antes de programar: manychat.txt de AUTO (qué se entrega).",
-   "objetivo": "Caso fuerte (7 bloques): tu Instagram demuestra el servicio. El giro (los 3 errores) es lo que hace que lo reenvíen.",
-   "duracion": "25–30 s",
-   "pilar": "IA para negocios",
-   "angulo": "",
-   "id": "m7-r7",
-   "n": 54,
-   "titulo": "Máster 7 · Mi Instagram contesta mientras duermo",
-   "gancho": "Así contesta mi Instagram mientras duermo.",
-   "cat": "Resultado",
-   "etapa": "TOFU",
-   "reemplaza": [
-    "m7-g5",
-    "m7-ret2",
-    "m7-ret",
-    "m7"
-   ],
-   "plantilla": "B · Recorrido del sistema",
-   "familia": "T8",
-   "seg1": "Grabación de pantalla: alguien comenta de noche y el DM sale solo",
-   "jornada": 1
-  },
-  {
    "id": "pov-chatgpt-igual-r7",
    "n": 89,
    "titulo": "POV · ChatGPT te responde lo mismo que a todo el mundo",
@@ -2046,7 +1963,7 @@
    "estado": "listo",
    "fecha": "2026-12-18",
    "hora": "12:30",
-   "notas": "\n\nJornada del 1 dic: #5 · sale vie 18.\n\nRadar 7 dic 2026 (01-Calendario/radar-semanal/2026-12-07.md): Grabar #3 · sale vie 18 dic.",
+   "notas": "\n\nJornada del 1 dic: #5 · sale vie 18.\n\nRadar 7 dic 2026 (01-Calendario/radar-semanal/2026-12-07.md): Grabar #3 · sale vie 18 dic.\n\nRadar 14 dic 2026 (01-Calendario/radar-semanal/2026-12-14.md): Grabar #2.",
    "links": {
     "ig": "",
     "tt": ""
@@ -2056,82 +1973,6 @@
    "reemplaza": [
     "pov-chatgpt-igual"
    ]
-  },
-  {
-   "pilar": "IA para negocios",
-   "angulo": "",
-   "objetivo": "B-roll de tendencia. El valor va en pantalla; el detalle, en el caption.",
-   "duracion": "10–13 s",
-   "ganchos": [
-    {
-     "tipo": "[Herramienta] ya puede (A)",
-     "txt": "ChatGPT ya escribe mientras le hablas"
-    },
-    {
-     "tipo": "T8 Resultado primero (B)",
-     "txt": "Este mensaje lo dicté caminando. ChatGPT lo escribió solo."
-    }
-   ],
-   "escenas": [
-    {
-     "t": "0–3 s",
-     "nombre": "Promesa",
-     "digo": "",
-     "como": "",
-     "pantalla": "TÍTULO FIJO: ChatGPT ya escribe mientras le hablas 🎙️ · la pantalla escribiendo sola mientras hablas"
-    },
-    {
-     "t": "3–6 s",
-     "nombre": "Entrega",
-     "digo": "",
-     "como": "",
-     "pantalla": "Gratis, en todos los planes · sin límite de 10 minutos"
-    },
-    {
-     "t": "6–10 s",
-     "nombre": "Escalada",
-     "digo": "",
-     "como": "",
-     "pantalla": "Dicta el cierre del día y pide el resumen · Dicta la respuesta a un cliente y pide que la ordene"
-    },
-    {
-     "t": "10–13 s",
-     "nombre": "Cierre",
-     "digo": "",
-     "como": "",
-     "pantalla": "Guárdalo 📌"
-    }
-   ],
-   "textoPantalla": "TÍTULO FIJO: ChatGPT ya escribe mientras le hablas 🎙️ · Gratis, en todos los planes · Sin límite de 10 minutos · Dicta el cierre del día · Dicta la respuesta a un cliente · Guárdalo",
-   "edicion": "SEGUNDO 1 (5 dic): la pantalla de ChatGPT escribiendo sola mientras hablas (grabación real). PLANTILLA: B-roll · hallazgo · familia [Herramienta] ya puede. TÍTULO FIJO arriba desde el cuadro 0 hasta el segundo 3 o más: «ChatGPT ya escribe mientras le hablas 🎙️». B-roll: la escena del segundo 1 es la del título (nunca el portátil con luz morada). Máximo 3 líneas por pantalla, un cambio cada 2-3 s. PRUEBA DE GANCHO: la B cambia solo el texto del primer cuadro por «Este mensaje lo dicté caminando. ChatGPT lo escribió solo.» y sale como Reel de prueba. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 10–13 s.",
-   "stories": "",
-   "descripcion": "ChatGPT ya escribe mientras le hablas, gratis 🎙️\n\nDesde el 18 de noviembre el dictado en vivo de ChatGPT está en todos los planes, también en el gratis, y ya no tiene el límite de 10 minutos.\n\nDos usos para tu negocio: dicta el cierre del día y pide el resumen, o dicta la respuesta a un cliente y pide que la ordene.\n\nY desde el 11 de diciembre la voz de ChatGPT es una sola: se apagan la estándar y la avanzada, y todo pasa a GPT-Live. Tus conversaciones de antes no se pierden.\n\n#chatgpt #inteligenciaartificial #productividad",
-   "estado": "listo",
-   "fecha": "2026-12-19",
-   "hora": "12:30",
-   "links": {
-    "ig": "",
-    "tt": ""
-   },
-   "metricas": {},
-   "etapa": "TOFU",
-   "id": "t-dictado-chatgpt-r7",
-   "n": 86,
-   "titulo": "B-roll · ChatGPT ya escribe mientras le hablas",
-   "formato": "B-roll con texto",
-   "cat": "Tendencia",
-   "gancho": "ChatGPT ya escribe mientras le hablas",
-   "notas": "Radar 23 nov: para el sábado 19 dic.\nRadar 23 nov: para el sábado 19 dic (B-roll · tendencia) o antes si hay hueco. Gancho nuevo #20 para la lista de Juliana. FUENTE (confianza alta, oficial): notas de versión de ChatGPT, 18 nov 2026, https://help.openai.com/en/articles/6825453-chatgpt-release-notes (Live Dictation en todos los planes, iOS, Android, web y escritorio; sin el límite de 10 minutos).\n\nJornada del 1 dic: #2 · sale sáb 12.\n\n5 dic 2026 (auditoría de retención, aprobada por Felipe): reescrito con la fórmula TOFU de 4 tiempos (promesa → entrega antes del s3 → escalada → regalo), gancho de familia TOFU y segundo 1 que no es la cara. Informe: https://claude.ai/artifact/TyrUvnMgejrWd9eBbHLqU4 El título anterior («Deja de escribirle…») era un regaño (H1).\n\nRadar 7 dic 2026 (01-Calendario/radar-semanal/2026-12-07.md): Grabar #4 · sale sáb 19 dic. Se suma la noticia del 11 dic: ChatGPT retira las voces Advanced y Standard y pasa todo a GPT-Live (fuente oficial, confianza alta: https://help.openai.com/en/articles/20001638). Video en vivo y compartir pantalla siguen con la voz anterior por ahora. ANTES DE DECIRLO EN PANTALLA: confirmar en la app que GPT-Live esté en Colombia y en qué planes. En pantalla va solo el dictado (ya confirmado); GPT-Live va en el caption.",
-   "reemplaza": [
-    "t-dictado-chatgpt-g5",
-    "t-dictado-chatgpt-ret3",
-    "t-dictado-chatgpt-ret",
-    "t-dictado-chatgpt"
-   ],
-   "jornada": 3,
-   "plantilla": "B-roll · hallazgo",
-   "familia": "[Herramienta] ya puede",
-   "seg1": "La pantalla de ChatGPT escribiendo sola mientras se habla"
   },
   {
    "id": "t-vacaciones-v2-r7",
@@ -2204,7 +2045,7 @@
    "estado": "listo",
    "fecha": "2026-12-24",
    "hora": "12:30",
-   "notas": "Radar 23 nov: para el jueves 3 dic.\nRadar del 18 nov 2026 (01-Calendario/radar-semanal/2026-11-16.md). Necesita una segunda persona para la voz fuera de cámara (Juliana). Fecha propuesta: jueves 3 dic.\n\nJornada del 1 dic: #4 · sale jue 17.\n\n5 dic 2026 (auditoría de retención, aprobada por Felipe): reescrito con la fórmula TOFU de 4 tiempos (promesa → entrega antes del s3 → escalada → regalo), gancho de familia TOFU y segundo 1 que no es la cara. Informe: https://claude.ai/artifact/TyrUvnMgejrWd9eBbHLqU4 El título anterior tenía 14 palabras: no se lee en 3 s.\n\nRadar 7 dic 2026 (01-Calendario/radar-semanal/2026-12-07.md): Grabar #7 · sale jue 24 dic. Se mueve del jue 17 (ya tiene el cómico de vibecodiando) al jue 24: cae en Nochebuena. Audio sugerido: Chopin Nocturne No. 2 Piano Mono (uso comercial, tendencia en TikTok CO 7 dic).",
+   "notas": "Radar 23 nov: para el jueves 3 dic.\nRadar del 18 nov 2026 (01-Calendario/radar-semanal/2026-11-16.md). Necesita una segunda persona para la voz fuera de cámara (Juliana). Fecha propuesta: jueves 3 dic.\n\nJornada del 1 dic: #4 · sale jue 17.\n\n5 dic 2026 (auditoría de retención, aprobada por Felipe): reescrito con la fórmula TOFU de 4 tiempos (promesa → entrega antes del s3 → escalada → regalo), gancho de familia TOFU y segundo 1 que no es la cara. Informe: https://claude.ai/artifact/TyrUvnMgejrWd9eBbHLqU4 El título anterior tenía 14 palabras: no se lee en 3 s.\n\nRadar 7 dic 2026 (01-Calendario/radar-semanal/2026-12-07.md): Grabar #7 · sale jue 24 dic. Se mueve del jue 17 (ya tiene el cómico de vibecodiando) al jue 24: cae en Nochebuena. Audio sugerido: Chopin Nocturne No. 2 Piano Mono (uso comercial, tendencia en TikTok CO 7 dic).\n\nRadar 14 dic 2026 (01-Calendario/radar-semanal/2026-12-14.md): Grabar #11.",
    "links": {
     "ig": "",
     "tt": ""
@@ -2218,7 +2059,7 @@
     "t-vacaciones-v2-ret",
     "t-vacaciones-v2"
    ],
-   "jornada": 6,
+   "jornada": 11,
    "plantilla": "D · Sketch (escena)",
    "familia": "T9",
    "seg1": "Tú de vacaciones con el celular en la oreja"
@@ -2291,90 +2132,6 @@
    },
    "metricas": {},
    "notas": "Radar 7 dic 2026 (01-Calendario/radar-semanal/2026-12-07.md): ficha 2, aceptada por Felipe el 7 dic. Sale mié 23 dic. NO se graba con Juli: se genera. Referencia: @soydiegoosorio, «Este video costó 9,40 dólares. No lo grabé: lo hizo Claude…» (22,8 y 8,5 veces su mediana la misma semana, sin voz, 127 s; JSON en 05-Inteligencia-Competencia/2026-12-07-radar/). El reel más visto de la cuenta (8.334) también era «mira lo que hice con IA». ANTES DE PRODUCIR: cotizar los créditos en Higgsfield (plan básico) o Kie y que Felipe apruebe el gasto. El costo en pantalla sale del recibo real, nunca inventado. Palabra clave VIDEO y su guía: propuesta hasta que Felipe la apruebe. Gorra del avatar: color distinto al del último reel."
-  },
-  {
-   "id": "h-animados-sin-editor-r7",
-   "n": 97,
-   "titulo": "Hallazgo · Videos animados sin editor",
-   "pilar": "IA para negocios",
-   "angulo": "",
-   "formato": "Demo o animado",
-   "cat": "Resultado",
-   "etapa": "TOFU",
-   "objetivo": "Plantilla C (hallazgo), la que más rindió en la competencia: 3 cosas que hace, de menor a mayor, y «lo mejor…». R08 intento 3.",
-   "duracion": "30–35 s",
-   "plantilla": "C · El hallazgo",
-   "familia": "T3",
-   "seg1": "Arriba el video animado de la tienda (8 bits) o el 3D corriendo desde el cuadro 0",
-   "gancho": "Todo el mundo me pregunta cómo hago los videos animados sin editor. Te muestro.",
-   "ganchos": [
-    {
-     "tipo": "T3 Hallazgo (A) · @marketingconlaurita 476×",
-     "txt": "Todo el mundo me pregunta cómo hago los videos animados sin editor. Te muestro."
-    },
-    {
-     "tipo": "Resultado + sin código (B, probado: @sanmunoz.ia 7×)",
-     "txt": "Un video animado, sin editor y sin saber programar. Lo hice con Claude."
-    }
-   ],
-   "escenas": [
-    {
-     "t": "0–4 s",
-     "nombre": "Promesa",
-     "digo": "Todo el mundo me pregunta cómo hago los videos animados sin editor. Te muestro.",
-     "como": "Pantalla dividida desde el cuadro 0: arriba el animado corriendo; abajo Felipe de pie, pecho para arriba.",
-     "pantalla": "TÍTULO FIJO: Videos animados sin editor 🎬"
-    },
-    {
-     "t": "4–11 s",
-     "nombre": "Uno",
-     "digo": "Uno: le cuento a Claude la idea y me escribe el guion, escena por escena.",
-     "como": "Arriba: el chat con el guion saliendo.",
-     "pantalla": "1 · Claude escribe el guion"
-    },
-    {
-     "t": "11–18 s",
-     "nombre": "Dos",
-     "digo": "Dos: lo anima con código. Lo que digo aparece en pantalla, con mis colores.",
-     "como": "Arriba: el estudio de Remotion con la escena moviéndose.",
-     "pantalla": "2 · Lo anima con código"
-    },
-    {
-     "t": "18–25 s",
-     "nombre": "Tres",
-     "digo": "Tres: le pone mi voz, subtítulos que se van pintando y música hecha a la medida.",
-     "como": "Arriba: los subtítulos karaoke y la música sonando.",
-     "pantalla": "3 · Mi voz + subtítulos + música"
-    },
-    {
-     "t": "25–30 s",
-     "nombre": "Lo mejor",
-     "digo": "Y lo mejor: no sé programar. Este video lo hice así.",
-     "como": "Arriba: el animado terminado, a pantalla completa.",
-     "pantalla": "Sin editor · sin saber programar"
-    },
-    {
-     "t": "30–34 s",
-     "nombre": "Regalo",
-     "digo": "Comenta ANIMADO y te paso cómo lo hago.",
-     "como": "",
-     "pantalla": "Comenta ANIMADO 🎬"
-    }
-   ],
-   "textoPantalla": "TÍTULO FIJO: Videos animados sin editor 🎬 · 1 Claude escribe el guion · 2 Lo anima con código · 3 Mi voz + subtítulos + música · Sin saber programar · Comenta ANIMADO",
-   "edicion": "SEGUNDO 1: arriba el animado de la tienda (8 bits) o el 3D corriendo, nunca la cara sola. NO usar clips de Ciudad Nido: su resubida sale al día siguiente (jue 31). PLANTILLA: C · El hallazgo · familia T3. Pantalla dividida (R19). Lo prometido empieza antes del segundo 3 («Uno…» a los 4 s como máximo). PRUEBA DE GANCHO: graba el A y el B («Un video animado, sin editor y sin saber programar. Lo hice con Claude.»); Juli exporta 2 versiones que solo cambian los primeros 3 s; la B sale como Reel de prueba. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 3 líneas por pantalla, algo nuevo cada 3-4 s. Máximo 35 s.",
-   "stories": "",
-   "descripcion": "Videos animados sin editor, hechos con inteligencia artificial 🎬\n\nAsí los hago:\n1. Le cuento a Claude la idea y me escribe el guion, escena por escena.\n2. Lo anima con código: lo que digo aparece en pantalla, con mis colores.\n3. Le pone mi voz, subtítulos que se van pintando y música hecha a la medida.\n\nNo sé programar. Comenta ANIMADO y te paso cómo lo hago.\n\n#Claude #InteligenciaArtificial #VideosAnimados",
-   "estado": "listo",
-   "fecha": "2026-12-30",
-   "hora": "12:30",
-   "links": {
-    "ig": "",
-    "tt": ""
-   },
-   "metricas": {},
-   "jornada": 12,
-   "notas": "Radar 7 dic 2026 (01-Calendario/radar-semanal/2026-12-07.md): ficha 3, aceptada por Felipe el 7 dic. Grabar #13 · sale mié 30 dic. Referencia: @marketingconlaurita, «Todo el mundo está pidiendo un generador de videos con IA gratis y creo que encontré uno» (151.766 vistas, 14.200 comentarios, 476 veces su mediana; desarmado en 00-Estrategia/referencias-reels/2026-12-07-DgXYebSIshd/). Se copia la estructura (3 cosas de menor a mayor, «y lo mejor…», comenta X), no el contenido. Los 3 pasos son el método real de la skill video-animado (Ciudad Nido, 3 nov). Palabra clave ANIMADO y su guía: propuesta; la guía se escribe antes de programar."
   },
   {
    "id": "b-5cosas-12dic",
@@ -2477,7 +2234,7 @@
    "titulo": "Claude espía a mi competencia por 33 centavos",
    "formato": "Hablando a cámara",
    "cat": "Resultado",
-   "jornada": 10,
+   "jornada": 4,
    "objetivo": "Filtro viral 5/5. Estructura de @marketingconlaurita: 3 cosas de menor a mayor, «y lo mejor» y comenta X (151.766 vistas, más de 300 veces su mediana). Muestra el radar real de los lunes.",
    "duracion": "28–32 s",
    "plantilla": "C · El hallazgo",
@@ -2541,7 +2298,7 @@
    "textoPantalla": "TÍTULO FIJO: Claude espía a mi competencia 🕵️ (por 33 centavos) · 1 · 117 reels de 12 cuentas · 2 · Cuál explotó (y cuánto) · 3 · Por qué funcionó · Este video salió de ahí 👀 · Comenta RADAR",
    "edicion": "VIRAL (10 dic): filtro 5/5, referencia @marketingconlaurita. SEGUNDO 1: la tabla del radar (01-Calendario/radar-semanal/, sección Competencia), nunca la cara sola. PLANTILLA: C · El hallazgo · T8. Pantalla dividida (R19). TAPAR: el token de Apify y cualquier clave. Las cuentas se pueden ver porque son públicas, pero no se critica a nadie. PRUEBA DE GANCHO: graba A y B; la B sale como Reel de prueba. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 3 líneas por pantalla y algo nuevo cada 3-4 s. Máximo 32 s.",
    "descripcion": "Así uso Claude para ver qué le funciona a mi competencia en Instagram 🕵️\n\nCada lunes revisa 117 reels de 12 cuentas que hablan de inteligencia artificial, me dice cuál se salió de lo normal y me lo desarma: qué dice en los primeros 3 segundos, cada cuánto corta y cómo cierra. Con eso escribo mis guiones. Me cuesta unos 33 centavos de dólar.\n\nComenta RADAR y te mando cómo lo armé.\n\n#Claude #InteligenciaArtificial #MarketingDigital #Instagram",
-   "notas": "Revisión viral 10 dic 2026 (00-Estrategia/filtro-viral-10dic.md · 01-Calendario/radar-semanal/2026-12-10-revision-viral.md). Cifras reales del radar del 7 dic: 12 cuentas, 117 reels, unos USD 0,33 de Apify. Si el radar más reciente da otras cifras, se dicen esas. Regalo RADAR = guía corta (PROPUESTA: se escribe antes de programar; ver 02-Contenido/Instagram/Reels/guiones-virales-dic-2026-regalos.md en el PC). Separar al menos 1 semana del sketch «Claude, ¿por qué me vibra el celular?» y del reel de los 4 millones: los tres muestran el sistema. Ocupa el lun 28, que tenía la presentación corta (sigue en el banco, sin fecha).",
+   "notas": "Revisión viral 10 dic 2026 (00-Estrategia/filtro-viral-10dic.md · 01-Calendario/radar-semanal/2026-12-10-revision-viral.md). Cifras reales del radar del 7 dic: 12 cuentas, 117 reels, unos USD 0,33 de Apify. Si el radar más reciente da otras cifras, se dicen esas. Regalo RADAR = guía corta (PROPUESTA: se escribe antes de programar; ver 02-Contenido/Instagram/Reels/guiones-virales-dic-2026-regalos.md en el PC). Separar al menos 1 semana del sketch «Claude, ¿por qué me vibra el celular?» y del reel de los 4 millones: los tres muestran el sistema. Ocupa el lun 28, que tenía la presentación corta (sigue en el banco, sin fecha).\n\nRadar 14 dic 2026 (01-Calendario/radar-semanal/2026-12-14.md): Grabar #4.",
    "n": 101
   },
   {
@@ -2561,7 +2318,7 @@
    "titulo": "Arma tu equipo de IA en 5 pasos",
    "formato": "Hablando a cámara",
    "cat": "Resultado",
-   "jornada": 9,
+   "jornada": 3,
    "objetivo": "Filtro viral 5/5. Estructura del «Jarvis en 9 pasos» de @ortegoat (4,37 M de vistas, 361 veces su mediana): lista hablada con promesa grande, en una sola toma y con título fijo.",
    "duracion": "30–35 s",
    "plantilla": "A · Lista con promesa grande",
@@ -2632,7 +2389,7 @@
    "textoPantalla": "TÍTULO FIJO: Tu equipo de IA en 5 pasos 🤖 · 1 · Una casa: un servidor · 2 · Un cerebro: Claude · 3 · Enséñale una vez (skills) · 4 · Conéctalo a tus apps · 5 · Que te avise · Comenta EQUIPO",
    "edicion": "VIRAL (10 dic): filtro 5/5, referencia @ortegoat (Jarvis). UNA SOLA TOMA, sin cortes, como la referencia: lo que cambia es la imagen de arriba en cada paso. SEGUNDO 1: el aviso de Telegram de las 8 a. m. Números de paso grandes. TAPAR: IP del servidor, rutas, .env y tokens. PRUEBA DE GANCHO: A y B. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 3 líneas por pantalla y algo nuevo cada 3-4 s.",
    "descripcion": "Así armé un equipo de inteligencia artificial que publica en mi Instagram, contesta los comentarios y me avisa cada mañana 🤖\n\n1. Una casa: un servidor en la nube que nunca se apaga.\n2. Un cerebro: Claude.\n3. Enséñale una vez cómo trabajas (skills).\n4. Conéctalo a tus apps: Instagram, Drive, Telegram.\n5. Que te avise: cada mañana me dice qué sale y si algo va a fallar.\n\nNo sé programar. Comenta EQUIPO y te mando la guía.\n\n#Claude #InteligenciaArtificial #Automatizacion #AgentesIA",
-   "notas": "Revisión viral 10 dic 2026 (00-Estrategia/filtro-viral-10dic.md · 01-Calendario/radar-semanal/2026-12-10-revision-viral.md). Todo es real: el servidor de Hostinger (programar_vps.py y agenda.json), las skills radar-semanal y guion-reel, Instagram, Drive y Telegram, y aviso_diario.py a las 8 a. m. No se dice el costo del servidor porque no está en el banco de cifras. Regalo EQUIPO = guía (PROPUESTA). Ocupa el dom 27, que tenía el Máster 2 (7 alojamientos, tema de dueño, borrado).",
+   "notas": "Revisión viral 10 dic 2026 (00-Estrategia/filtro-viral-10dic.md · 01-Calendario/radar-semanal/2026-12-10-revision-viral.md). Todo es real: el servidor de Hostinger (programar_vps.py y agenda.json), las skills radar-semanal y guion-reel, Instagram, Drive y Telegram, y aviso_diario.py a las 8 a. m. No se dice el costo del servidor porque no está en el banco de cifras. Regalo EQUIPO = guía (PROPUESTA). Ocupa el dom 27, que tenía el Máster 2 (7 alojamientos, tema de dueño, borrado).\n\nRadar 14 dic 2026 (01-Calendario/radar-semanal/2026-12-14.md): Grabar #3.",
    "n": 102
   },
   {
@@ -2652,7 +2409,7 @@
    "titulo": "B-roll con voz · 9 palabras de IA que ya deberías entender",
    "formato": "B-roll con texto",
    "cat": "Pregunta",
-   "jornada": 5,
+   "jornada": 6,
    "objetivo": "Filtro viral 4/5. Estructura de @itsmariahbrunner, «9 terms you should know» (22 s, entre 12 y 14 veces su mediana). Se guarda y la gente comenta cuántas sabía.",
    "duracion": "25–28 s",
    "plantilla": "A · Lista con promesa grande",
@@ -2716,7 +2473,7 @@
    "textoPantalla": "TÍTULO FIJO: 9 palabras de IA que ya deberías entender 🧠 · 1 Prompt · 2 Token · 3 Alucinación · 4 Contexto · 5 Agente · 6 Skill · 7 MCP · 8 Código abierto · 9 Automatización · ¿Cuántas sabías? Comenta el número",
    "edicion": "VOZ EN OFF (10 dic, pedido de Felipe): en la cuenta, las listas en B-roll sin voz pierden el 68 % en 3 s (la peor cifra); los POV y cómicos sin hablar, el 46 % (la mejor). Por eso aquí va tu voz: se graba con el celular, sin Juli, y el gancho se dice en el primer segundo, sin silencio. Las imágenes siguen siendo B-roll en movimiento (calle, carro, celular en mano; nunca el portátil con luz morada) y el texto en pantalla repite lo que dices. VIRAL (10 dic): referencia @itsmariahbrunner. Una tarjeta cada 2,3-2,5 s: la palabra en grande y la explicación debajo, máximo 2 líneas. B-roll nuevo (calle, carro, celular en mano), nunca el portátil con luz morada. Audio de B-roll del radar. Corte seco al final para que se repita.",
    "descripcion": "9 palabras de inteligencia artificial que ya deberías entender si usas ChatGPT o Claude 🧠\n\nPrompt, token, alucinación, contexto, agente, skill, MCP, código abierto y automatización. Guárdalo para la próxima vez que alguien las diga en una reunión.\n\n¿Cuántas sabías? Comenta el número.\n\n#InteligenciaArtificial #ChatGPT #Claude",
-   "notas": "Revisión viral 10 dic 2026 (00-Estrategia/filtro-viral-10dic.md · 01-Calendario/radar-semanal/2026-12-10-revision-viral.md). Sin palabra clave (TOFU: comentar el número y guardar). Son definiciones sencillas, sin cifras; Felipe revisa que esté cómodo con cada una. Ocupa el mar 22, que tenía «Mismo cliente, dos negocios» (tema de dueño, borrado).\n\n10 dic 2026: pasa a voz en off (antes era sin hablar).",
+   "notas": "Revisión viral 10 dic 2026 (00-Estrategia/filtro-viral-10dic.md · 01-Calendario/radar-semanal/2026-12-10-revision-viral.md). Sin palabra clave (TOFU: comentar el número y guardar). Son definiciones sencillas, sin cifras; Felipe revisa que esté cómodo con cada una. Ocupa el mar 22, que tenía «Mismo cliente, dos negocios» (tema de dueño, borrado).\n\n10 dic 2026: pasa a voz en off (antes era sin hablar).\n\nRadar 14 dic 2026 (01-Calendario/radar-semanal/2026-12-14.md): Grabar #6.",
    "n": 103,
    "reemplaza": [
     "v10-9-palabras-ia"
@@ -2739,7 +2496,7 @@
    "titulo": "POV · En Navidad te preguntan a qué te dedicas",
    "formato": "POV con conocimiento",
    "cat": "Carencia",
-   "jornada": 7,
+   "jornada": 10,
    "objetivo": "Filtro viral 4/5. Apuesta propia sobre lo que mejor nos funciona: POV de gente que usa IA (unos 2.000 de alcance y 31-41 % de salto). Cae justo el 25 y se manda a la familia.",
    "duracion": "12–16 s",
    "plantilla": "D · Sketch (escena)",
@@ -2796,175 +2553,8 @@
    "textoPantalla": "TÍTULO FIJO: POV: en Navidad te preguntan a qué te dedicas · «Automatizo negocios con IA» · «¿O sea que trabajas en ChatGPT?» · Sí, tía. En ChatGPT. · Mándaselo a quien tiene que explicarlo este año 🎄",
    "edicion": "Se entiende sin sonido: todo el diálogo va subtitulado grande y centrado. Juli hace la voz de la tía (fuera de cuadro o de espaldas). Corte seco en «En ChatGPT.» para el loop. Audio de fondo suave (Chopin Nocturne del radar del 7 dic o un villancico con uso comercial).",
    "descripcion": "Explicarle a la familia que trabajas con inteligencia artificial, edición Navidad 🎄\n\nPara que conste: automatizar un negocio es que las cosas pasen sin que el dueño las haga a mano. Por ejemplo, que la tienda sepa cuánto vendió sin abrir el cuaderno.\n\nMándaselo a quien le toca explicarlo este año.\n\n#InteligenciaArtificial #ChatGPT #Navidad",
-   "notas": "Revisión viral 10 dic 2026 (00-Estrategia/filtro-viral-10dic.md · 01-Calendario/radar-semanal/2026-12-10-revision-viral.md). Sin palabra clave. Esa semana ya hay un cómico (vacaciones, jue 24). Si Felipe quiere un solo humor, se queda este, que es más amplio. Ocupa el vie 25, que tenía «Eres el dueño, el contador…» (tema de dueño, borrado).",
+   "notas": "Revisión viral 10 dic 2026 (00-Estrategia/filtro-viral-10dic.md · 01-Calendario/radar-semanal/2026-12-10-revision-viral.md). Sin palabra clave. Esa semana ya hay un cómico (vacaciones, jue 24). Si Felipe quiere un solo humor, se queda este, que es más amplio. Ocupa el vie 25, que tenía «Eres el dueño, el contador…» (tema de dueño, borrado).\n\nRadar 14 dic 2026 (01-Calendario/radar-semanal/2026-12-14.md): Grabar #10.",
    "n": 104
-  },
-  {
-   "pilar": "IA para negocios",
-   "angulo": "",
-   "stories": "",
-   "estado": "listo",
-   "fecha": "2026-12-26",
-   "hora": "12:30",
-   "links": {
-    "ig": "",
-    "tt": ""
-   },
-   "metricas": {},
-   "etapa": "TOFU",
-   "id": "v10-claude-design-vo",
-   "titulo": "B-roll con voz · Si pagas Claude, ya tienes un diseñador incluido",
-   "formato": "B-roll con texto",
-   "cat": "Tendencia",
-   "jornada": 8,
-   "objetivo": "Filtro viral 4/5 (la prueba llega cuando Felipe lo use de verdad). Estructura de hallazgo de @marketingconlaurita: 3 cosas y «lo mejor». Tendencia con fuente oficial: Claude Design ahora está dentro de Claude, en todos los planes (desde el 1 dic).",
-   "duracion": "18–22 s",
-   "plantilla": "C · El hallazgo",
-   "familia": "[Herramienta] ya puede",
-   "seg1": "La pantalla de Claude Design armando algo en vivo, acelerada",
-   "gancho": "Si pagas Claude, ya tienes un diseñador incluido 🎨",
-   "ganchos": [
-    {
-     "tipo": "[Herramienta] ya puede (A) · estructura @marketingconlaurita",
-     "txt": "Si pagas Claude, ya tienes un diseñador incluido 🎨"
-    },
-    {
-     "tipo": "T3 Hallazgo (B)",
-     "txt": "Casi nadie ha abierto esto dentro de Claude"
-    }
-   ],
-   "escenas": [
-    {
-     "t": "0–3 s",
-     "nombre": "Gancho (dicho)",
-     "digo": "Si pagas Claude, ya tienes un diseñador incluido.",
-     "como": "Pantalla acelerada de Claude Design trabajando.",
-     "pantalla": "TÍTULO FIJO: Si pagas Claude, ya tienes un diseñador 🎨"
-    },
-    {
-     "t": "3–7 s",
-     "nombre": "Uno",
-     "digo": "Le pedí [PLACEHOLDER: lo primero] y me lo hizo.",
-     "como": "Grabación real de lo que Felipe le pidió.",
-     "pantalla": "1 · Le pedí [PLACEHOLDER: lo primero que le pidió Felipe]"
-    },
-    {
-     "t": "7–11 s",
-     "nombre": "Dos",
-     "digo": "Después [PLACEHOLDER: lo segundo].",
-     "como": "",
-     "pantalla": "2 · [PLACEHOLDER: lo segundo, por ejemplo colores y letras de la marca]"
-    },
-    {
-     "t": "11–15 s",
-     "nombre": "Tres",
-     "digo": "Y [PLACEHOLDER: lo tercero].",
-     "como": "",
-     "pantalla": "3 · [PLACEHOLDER: lo tercero, por ejemplo una portada con esa marca]"
-    },
-    {
-     "t": "15–18 s",
-     "nombre": "Lo mejor",
-     "digo": "Y lo mejor: viene en todos los planes.",
-     "como": "Felipe mirando el celular, sorprendido.",
-     "pantalla": "Y lo mejor: viene en todos los planes 🤯"
-    },
-    {
-     "t": "18–20 s",
-     "nombre": "Regalo",
-     "digo": "Comenta DISEÑO y te mando lo que le pedí.",
-     "como": "",
-     "pantalla": "Comenta DISEÑO y te mando lo que le pedí"
-    }
-   ],
-   "textoPantalla": "TÍTULO FIJO: Si pagas Claude, ya tienes un diseñador 🎨 · 1 · [PLACEHOLDER] · 2 · [PLACEHOLDER] · 3 · [PLACEHOLDER] · Viene en todos los planes · Comenta DISEÑO",
-   "edicion": "VOZ EN OFF (10 dic, pedido de Felipe): en la cuenta, las listas en B-roll sin voz pierden el 68 % en 3 s (la peor cifra); los POV y cómicos sin hablar, el 46 % (la mejor). Por eso aquí va tu voz: se graba con el celular, sin Juli, y el gancho se dice en el primer segundo, sin silencio. Las imágenes siguen siendo B-roll en movimiento (calle, carro, celular en mano; nunca el portátil con luz morada) y el texto en pantalla repite lo que dices. ANTES DE GRABAR: Felipe hace el ejercicio de verdad en Claude Design y graba la pantalla mientras lo hace. Las tarjetas dicen lo que de verdad hizo; si algo no sale bien, se cuenta lo que sí salió. Fuente: https://claude.com/changelog/claude-design-has-moved-into-claude (alta). B-roll de pantalla acelerada + Felipe con el celular.",
-   "descripcion": "Si pagas Claude, ya tienes un diseñador incluido y casi nadie lo ha abierto 🎨\n\nClaude Design ahora vive dentro de Claude, en todos los planes. Le pedí [PLACEHOLDER] y esto fue lo que hizo.\n\nComenta DISEÑO y te mando lo que le pedí, tal cual.\n\n#Claude #InteligenciaArtificial #DiseñoGrafico",
-   "notas": "Revisión viral 10 dic 2026 (00-Estrategia/filtro-viral-10dic.md · 01-Calendario/radar-semanal/2026-12-10-revision-viral.md). Reemplaza a g29 (manual de marca): es el mismo ejercicio con gancho de hallazgo. Regalo DISEÑO = los pedidos reales que hizo Felipe (no se inventan). Plan B si no da tiempo: «Claude ya instala tus apps en el computador» (queda en el banco sin fecha).\n\nFelipe (10 dic): el ejercicio lo hacemos juntos en una sesión con Claude antes de grabar.\n\n10 dic 2026: pasa a voz en off (antes era sin hablar).",
-   "n": 105,
-   "reemplaza": [
-    "v10-claude-design"
-   ]
-  },
-  {
-   "pilar": "IA para negocios",
-   "angulo": "",
-   "stories": "",
-   "estado": "listo",
-   "fecha": "2026-12-29",
-   "hora": "12:30",
-   "links": {
-    "ig": "",
-    "tt": ""
-   },
-   "metricas": {},
-   "etapa": "TOFU",
-   "id": "v10-3-cosas-2027-vo",
-   "titulo": "B-roll con voz · Si en 2027 solo aprendes 3 cosas de IA",
-   "formato": "B-roll con texto",
-   "cat": "Creencia",
-   "jornada": 11,
-   "objetivo": "Filtro viral 4/5. Lista corta con fecha (cambio de año), como nuestros B-roll más guardados: «5 formas de ganar más dinero usando la IA» (43 guardados) y «Cómo aprovechar tu suscripción de Claude» (44).",
-   "duracion": "14–17 s",
-   "plantilla": "A · Lista con promesa grande",
-   "familia": "T1",
-   "seg1": "Felipe caminando con el celular; la tarjeta «2027» ya está en pantalla",
-   "gancho": "Si en 2027 solo aprendes 3 cosas de IA, que sean estas",
-   "ganchos": [
-    {
-     "tipo": "T1 Objeto + número (A)",
-     "txt": "Si en 2027 solo aprendes 3 cosas de IA, que sean estas"
-    },
-    {
-     "tipo": "T1 (B)",
-     "txt": "3 cosas de IA que me hubiera gustado aprender en enero"
-    }
-   ],
-   "escenas": [
-    {
-     "t": "0–3 s",
-     "nombre": "Gancho (dicho)",
-     "digo": "Si en 2027 solo aprendes tres cosas de IA, que sean estas.",
-     "como": "B-roll en movimiento.",
-     "pantalla": "TÍTULO FIJO: Si en 2027 solo aprendes 3 cosas de IA 📌"
-    },
-    {
-     "t": "3–6 s",
-     "nombre": "Uno",
-     "digo": "Una: háblale en vez de escribirle.",
-     "como": "Felipe dictándole al celular.",
-     "pantalla": "1 · Háblale en vez de escribirle"
-    },
-    {
-     "t": "6–9 s",
-     "nombre": "Dos",
-     "digo": "Dos: enséñale un trabajo una sola vez. Eso es una skill.",
-     "como": "",
-     "pantalla": "2 · Enséñale un trabajo una vez (skills)"
-    },
-    {
-     "t": "9–12 s",
-     "nombre": "Tres",
-     "digo": "Tres: conéctala a tus apps para que haga la tarea.",
-     "como": "",
-     "pantalla": "3 · Conéctala a tus apps para que haga la tarea"
-    },
-    {
-     "t": "12–14 s",
-     "nombre": "Cierre",
-     "digo": "Guárdalo para el primero de enero.",
-     "como": "",
-     "pantalla": "Guárdalo para el 1 de enero 📌"
-    }
-   ],
-   "textoPantalla": "TÍTULO FIJO: Si en 2027 solo aprendes 3 cosas de IA 📌 · 1 · Háblale en vez de escribirle · 2 · Enséñale un trabajo una vez (skills) · 3 · Conéctala a tus apps para que haga la tarea · Guárdalo para el 1 de enero",
-   "edicion": "VOZ EN OFF (10 dic, pedido de Felipe): en la cuenta, las listas en B-roll sin voz pierden el 68 % en 3 s (la peor cifra); los POV y cómicos sin hablar, el 46 % (la mejor). Por eso aquí va tu voz: se graba con el celular, sin Juli, y el gancho se dice en el primer segundo, sin silencio. Las imágenes siguen siendo B-roll en movimiento (calle, carro, celular en mano; nunca el portátil con luz morada) y el texto en pantalla repite lo que dices. B-roll nuevo (calle, carro, celular en mano), nunca el portátil con luz morada. Una tarjeta cada 3 s. Audio de B-roll del radar.",
-   "descripcion": "Si en 2027 solo vas a aprender 3 cosas de inteligencia artificial, que sean estas 📌\n\n1. Háblale en vez de escribirle.\n2. Enséñale un trabajo una vez (eso es una skill).\n3. Conéctala a tus apps para que haga la tarea.\n\nGuárdalo para el 1 de enero.\n\n#InteligenciaArtificial #Claude #ChatGPT",
-   "notas": "Revisión viral 10 dic 2026 (00-Estrategia/filtro-viral-10dic.md · 01-Calendario/radar-semanal/2026-12-10-revision-viral.md). Sin palabra clave (TOFU: guardar). Cada punto ya tiene un reel que lo explica más (dictado del 19, equipo de IA del 27). Ocupa el mar 29, que tenía «Tu Telegram contesta solo a las 11 p. m.» (tema de dueño, borrado).\n\n10 dic 2026: pasa a voz en off (antes era sin hablar).",
-   "n": 106,
-   "reemplaza": [
-    "v10-3-cosas-2027"
-   ]
   },
   {
    "pilar": "IA para negocios",
@@ -3106,7 +2696,6 @@
    "titulo": "Le pasé a Claude un reel de 4 millones de vistas",
    "formato": "Demo o animado",
    "cat": "Resultado",
-   "jornada": 13,
    "objetivo": "Filtro viral 5/5. Regala una skill real, como @mate.jimenez («Comenta Skill», 13 veces su mediana) y @itsmariahbrunner («Showdown», 13,7 veces). Reemplaza a «La skill de Claude que me escribe los guiones» con un resultado concreto en el gancho.",
    "duracion": "28–32 s",
    "plantilla": "C · El hallazgo",
@@ -3190,7 +2779,6 @@
    "titulo": "Cobro entre 1,5 y 3 millones por automatizar un negocio",
    "formato": "Hablando a cámara",
    "cat": "Resultado",
-   "jornada": 14,
    "objetivo": "Filtro viral 5/5. Plata + Claude es lo que más sube en los hablados (@diego.vetencourt, «Tienes Claude y no lo usas para generar ingresos», 30 veces; @marketingconlaurita, «alguien va a ganar mucho dinero montándoselas», 139 mil). Nuestra mejor lista: «5 maneras de ganar dinero con Claude» (2.950, 100 guardados). Precio real del banco de cifras.",
    "duracion": "28–32 s",
    "plantilla": "B · Recorrido del sistema",
@@ -3274,7 +2862,6 @@
    "titulo": "Le pedí a Claude que me dijera qué patrón repito",
    "formato": "Hablando a cámara",
    "cat": "Resultado",
-   "jornada": 15,
    "objetivo": "Filtro viral 5/5 cuando exista la respuesta real. Estructura de @construyendoia, «ChatGPT puede detectar patrones en tu forma de pensar» (424 mil, 28 veces), y de @ortegoat, «Arregla tu vida con Claude» (347 mil, 29 veces). Reemplaza a «Le pedí a Claude una auditoría de mi vida».",
    "duracion": "25–30 s",
    "plantilla": "C · El hallazgo",
@@ -3339,8 +2926,8 @@
    "angulo": "",
    "stories": "",
    "estado": "listo",
-   "fecha": "",
-   "hora": "12:30",
+   "fecha": "2027-01-01",
+   "hora": "19:30",
    "links": {
     "ig": "",
     "tt": ""
@@ -3396,8 +2983,9 @@
    "textoPantalla": "TÍTULO FIJO: POV: le pides a Claude que cambie un botón · «También rehíce la app entera…» · ¿Y el botón? · «Sigue azul.»",
    "edicion": "Juli hace la voz de Claude, o va solo como chat en pantalla. Corte seco en «Sigue azul.» para el loop. Audio del cómico de la semana (radar).",
    "descripcion": "Pídele a Claude que cambie el color de un botón, dijeron 😅\n\nSi alguna vez le pediste un cambio pequeño a la inteligencia artificial y te devolvió otra app, ya sabes. Truco: dile qué archivo tocar y cuál no.\n\nMándaselo a quien está programando con IA.\n\n#Claude #InteligenciaArtificial #Programacion",
-   "notas": "Revisión viral 10 dic 2026 (00-Estrategia/filtro-viral-10dic.md · 01-Calendario/radar-semanal/2026-12-10-revision-viral.md). Sin palabra clave. Para enero: la semana del 21 al 27 ya tiene humor.",
-   "n": 111
+   "notas": "Revisión viral 10 dic 2026 (00-Estrategia/filtro-viral-10dic.md · 01-Calendario/radar-semanal/2026-12-10-revision-viral.md). Sin palabra clave. Para enero: la semana del 21 al 27 ya tiene humor.\n\nRadar 14 dic 2026 (01-Calendario/radar-semanal/2026-12-14.md): Grabar #12.",
+   "n": 111,
+   "jornada": 12
   },
   {
    "id": "g26-v10",
@@ -3469,9 +3057,9 @@
    "stories": "Antes: “¿A qué hora publicas? Cuando me acuerdo / Tengo hora fija”. Después: captura del aviso de hoy.",
    "descripcion": "Mis redes sociales publican solas aunque mi computador esté apagado ⚙️ Comenta PILOTO\n\nAntes tenía que estar pendiente de la hora para subir cada video. Ahora lo programo en un servidor en la nube: me avisa por Telegram qué sale, revisa que todo esté completo y publica solo. Automatización real para creadores y negocios.\n\nComenta PILOTO y te mando lo que necesitas para tener tus redes en piloto automático.\n\n#automatizacion #instagram #redessociales #inteligenciaartificial",
    "estado": "listo",
-   "fecha": "",
+   "fecha": "2026-12-20",
    "hora": "12:30",
-   "notas": "Estructura: Gancho → Lo que te llevas → Problema → Solución + regalo (enfoque «IA que consigue cosas», 6 nov 2026).\nRegalo: comenta PILOTO → BONXAI lo entrega por DM después de que te sigan. El texto del regalo no va aquí (este repo es público): está en 02-Contenido/Instagram/Reels/guiones-app-nov-2026-v2-regalos.md del PC.\nOjo: tapar la IP del servidor, rutas y cualquier archivo .env. No mostrar el bot de alertas con datos privados.\n\nJornada del 1 dic: #9 · sale mié 23.\n\n5 dic 2026 (auditoría de retención, aprobada por Felipe): reescrito con la fórmula TOFU de 4 tiempos (promesa → entrega antes del s3 → escalada → regalo), gancho de familia TOFU y segundo 1 que no es la cara. Informe: https://claude.ai/artifact/TyrUvnMgejrWd9eBbHLqU4\n\nRevisión viral 10 dic 2026 (00-Estrategia/filtro-viral-10dic.md · 01-Calendario/radar-semanal/2026-12-10-revision-viral.md). No salió el 9 dic (no se grabó). Queda sin fecha: lo graba Felipe solo (pantalla + voz). Separar al menos 1 semana del «equipo de IA en 5 pasos» (dom 27), que muestra el mismo servidor.",
+   "notas": "Estructura: Gancho → Lo que te llevas → Problema → Solución + regalo (enfoque «IA que consigue cosas», 6 nov 2026).\nRegalo: comenta PILOTO → BONXAI lo entrega por DM después de que te sigan. El texto del regalo no va aquí (este repo es público): está en 02-Contenido/Instagram/Reels/guiones-app-nov-2026-v2-regalos.md del PC.\nOjo: tapar la IP del servidor, rutas y cualquier archivo .env. No mostrar el bot de alertas con datos privados.\n\nJornada del 1 dic: #9 · sale mié 23.\n\n5 dic 2026 (auditoría de retención, aprobada por Felipe): reescrito con la fórmula TOFU de 4 tiempos (promesa → entrega antes del s3 → escalada → regalo), gancho de familia TOFU y segundo 1 que no es la cara. Informe: https://claude.ai/artifact/TyrUvnMgejrWd9eBbHLqU4\n\nRevisión viral 10 dic 2026 (00-Estrategia/filtro-viral-10dic.md · 01-Calendario/radar-semanal/2026-12-10-revision-viral.md). No salió el 9 dic (no se grabó). Queda sin fecha: lo graba Felipe solo (pantalla + voz). Separar al menos 1 semana del «equipo de IA en 5 pasos» (dom 27), que muestra el mismo servidor.\n\nRadar 14 dic 2026 (01-Calendario/radar-semanal/2026-12-14.md): Grabar #1.",
    "links": {
     "ig": "",
     "tt": ""
@@ -3481,7 +3069,8 @@
    "etapa": "TOFU",
    "plantilla": "B · Recorrido del sistema",
    "familia": "T8",
-   "seg1": "El celular con el aviso «publicado» y el computador apagado al lado"
+   "seg1": "El celular con el aviso «publicado» y el computador apagado al lado",
+   "jornada": 1
   },
   {
    "id": "t-chatgpt-negocios-v10",
@@ -3707,6 +3296,415 @@
    "etapa": "TOFU"
   },
   {
+   "pilar": "IA para negocios",
+   "angulo": "",
+   "stories": "",
+   "estado": "listo",
+   "fecha": "2026-12-29",
+   "hora": "12:30",
+   "links": {
+    "ig": "",
+    "tt": ""
+   },
+   "metricas": {},
+   "etapa": "TOFU",
+   "id": "v10-3-cosas-2027-r14",
+   "titulo": "B-roll con voz · 3 cosas de IA para 2027",
+   "formato": "B-roll con texto",
+   "cat": "Creencia",
+   "jornada": 8,
+   "objetivo": "Filtro viral 5/5. Estructura de @itsmariahbrunner (22,2x su mediana, 2.204 comentarios): la promesa dicha en el s0, el contador 1·2·3 en pantalla y una guía por palabra clave. La 3 es real nuestra: el radar de los lunes.",
+   "duracion": "20–25 s",
+   "plantilla": "A · Lista con promesa grande",
+   "familia": "T1",
+   "seg1": "Felipe caminando con la tarjeta «3 cosas de IA para 2027» y el contador 1 · 2 · 3 vacío ya en pantalla",
+   "gancho": "Si quieres ser muy bueno con la IA en 2027, solo necesitas aprender estas 3 cosas.",
+   "ganchos": [
+    {
+     "tipo": "T1 · N habilidades (A) · @itsmariahbrunner 22,2x",
+     "txt": "Si quieres ser muy bueno con la IA en 2027, solo necesitas aprender estas 3 cosas."
+    },
+    {
+     "tipo": "T1 (B)",
+     "txt": "3 cosas de IA que me hubiera gustado aprender en enero"
+    }
+   ],
+   "escenas": [
+    {
+     "t": "0–3 s",
+     "nombre": "Promesa",
+     "digo": "Si quieres ser muy bueno con la IA en 2027, solo necesitas aprender estas tres cosas.",
+     "como": "B-roll en movimiento, sin silencio al inicio.",
+     "pantalla": "TÍTULO FIJO: 3 cosas de IA para 2027 📌 · contador 1 · 2 · 3 vacío"
+    },
+    {
+     "t": "3–8 s",
+     "nombre": "Uno",
+     "digo": "Una: enséñale un trabajo una sola vez. Eso es una skill, y lo hace igual siempre.",
+     "como": "Se ve la skill de guiones en la pantalla del portátil o del celular.",
+     "pantalla": "1 · Enséñale un trabajo una vez (skills) ✅"
+    },
+    {
+     "t": "8–13 s",
+     "nombre": "Dos",
+     "digo": "Dos: conéctala a tus apps para que haga la tarea, no solo te diga cómo.",
+     "como": "Se ve el aviso de Telegram de las 8 a. m. llegando.",
+     "pantalla": "2 · Conéctala a tus apps ✅"
+    },
+    {
+     "t": "13–19 s",
+     "nombre": "Tres · lo mejor",
+     "digo": "Tres: ponla a buscar por ti. Yo tengo un agente que cada lunes revisa noticias y competencia y solo me trae lo que me sirve.",
+     "como": "Se ve el informe del radar en pantalla.",
+     "pantalla": "3 · Ponla a buscar por ti ✅"
+    },
+    {
+     "t": "19–22 s",
+     "nombre": "Lo más importante",
+     "digo": "Y lo más importante: aprende a ver cuándo se equivoca.",
+     "como": "Una respuesta de Claude que corregiste.",
+     "pantalla": "+ saber cuándo se equivoca"
+    },
+    {
+     "t": "22–25 s",
+     "nombre": "Regalo",
+     "digo": "Comenta 2027 y te mando cómo empezar con cada una.",
+     "como": "Mirando al lente o al celular.",
+     "pantalla": "Comenta 2027 📩"
+    }
+   ],
+   "textoPantalla": "TÍTULO FIJO: 3 cosas de IA para 2027 📌 · 1 · Enséñale un trabajo una vez (skills) · 2 · Conéctala a tus apps · 3 · Ponla a buscar por ti · + saber cuándo se equivoca · Comenta 2027",
+   "edicion": "SEGUNDO 1 (radar 14 dic): la tarjeta y el contador ya están en pantalla en el cuadro 0, y cada ✅ se llena cuando lo dices. PLANTILLA: A · familia T1. VOZ EN OFF (10 dic): el gancho se dice en el primer segundo, sin silencio. Cada número trae algo real en pantalla (skill, aviso de Telegram, radar). Referencia desarmada: 00-Estrategia/referencias-reels/2026-12-14-Dg562UNx1ES/.",
+   "descripcion": "Si en 2027 solo vas a aprender 3 cosas de inteligencia artificial, que sean estas 📌\n\n1. Háblale en vez de escribirle.\n2. Enséñale un trabajo una vez (eso es una skill).\n3. Conéctala a tus apps para que haga la tarea.\n\nGuárdalo para el 1 de enero.\n\n#InteligenciaArtificial #Claude #ChatGPT",
+   "notas": "Radar 14 dic 2026 (01-Calendario/radar-semanal/2026-12-14.md): ficha 1, actualiza el guion del 10 dic. Regalo 2027 escrito (guiones-virales-dic-2026-regalos.md, en el PC). Grabar #8.",
+   "n": 116,
+   "reemplaza": [
+    "v10-3-cosas-2027-vo"
+   ]
+  },
+  {
+   "pilar": "IA para negocios",
+   "angulo": "",
+   "objetivo": "Tendencia de la semana contada en primera persona. Gemini Live (14 dic) sigue haciendo tareas después de colgar; ChatGPT pasó su voz a GPT-Live (11 dic). Filtro viral 4/5.",
+   "duracion": "18–22 s",
+   "ganchos": [
+    {
+     "tipo": "[Herramienta] ya puede (A)",
+     "txt": "Le pedí tres cosas a la IA, colgué… y siguió trabajando."
+    },
+    {
+     "tipo": "Orden corta (B)",
+     "txt": "Ya no le escribas a la IA. Háblale."
+    }
+   ],
+   "escenas": [
+    {
+     "t": "0–3 s",
+     "nombre": "Promesa",
+     "digo": "Le pedí tres cosas a la IA, colgué… y siguió trabajando.",
+     "como": "Caminando, celular en la oreja; cuelga en el segundo 2.",
+     "pantalla": "TÍTULO FIJO: Colgué y siguió trabajando 📱"
+    },
+    {
+     "t": "3–9 s",
+     "nombre": "Entrega",
+     "digo": "Le dicté la lista de pendientes, un mensaje para un cliente y un recordatorio. Todo en una sola llamada.",
+     "como": "Toma del celular en la mano, pantalla de la llamada de voz.",
+     "pantalla": "1 llamada · 3 pedidos"
+    },
+    {
+     "t": "9–15 s",
+     "nombre": "Escalada",
+     "digo": "Colgué, seguí caminando, y a los minutos me llegó el aviso: listo.",
+     "como": "Notificación en la pantalla del celular (grabación real).",
+     "pantalla": "Notificación: listo ✅"
+    },
+    {
+     "t": "15–18 s",
+     "nombre": "Lo mejor",
+     "digo": "Y lo mejor: es gratis.",
+     "como": "",
+     "pantalla": "Gratis"
+    },
+    {
+     "t": "18–21 s",
+     "nombre": "Cierre",
+     "digo": "Mándaselo a quien todavía escribe todo con un dedo.",
+     "como": "Mirando al celular.",
+     "pantalla": "Mándaselo a quien escribe con un dedo 📲"
+    }
+   ],
+   "textoPantalla": "TÍTULO FIJO: Colgué y siguió trabajando 📱 · 1 llamada · 3 pedidos · listo ✅ · Gratis · Mándaselo",
+   "edicion": "ANTES DE GRABAR: probar en el celular que Gemini Live ya sigue trabajando al colgar en Colombia y en español (Google no dio lista de países; el «Gemini agent» aparte es solo EE. UU., Canadá, Australia y Corea y no se menciona). Si no está, no se graba y el 26 va «Si pagas Claude, ya tienes un diseñador incluido». Fuentes: blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/ y help.openai.com/en/articles/20001638. VOZ EN OFF, gancho en el primer segundo.",
+   "stories": "",
+   "descripcion": "ChatGPT ya escribe mientras le hablas, gratis 🎙️\n\nDesde el 18 de noviembre el dictado en vivo de ChatGPT está en todos los planes, también en el gratis, y ya no tiene el límite de 10 minutos.\n\nDos usos para tu negocio: dicta el cierre del día y pide el resumen, o dicta la respuesta a un cliente y pide que la ordene.\n\nY desde el 11 de diciembre la voz de ChatGPT es una sola: se apagan la estándar y la avanzada, y todo pasa a GPT-Live. Tus conversaciones de antes no se pierden.\n\n#chatgpt #inteligenciaartificial #productividad",
+   "estado": "listo",
+   "fecha": "2026-12-26",
+   "hora": "12:30",
+   "links": {
+    "ig": "",
+    "tt": ""
+   },
+   "metricas": {},
+   "etapa": "TOFU",
+   "id": "t-colgue-ia-r14",
+   "n": 117,
+   "titulo": "B-roll con voz · Le hablé a la IA, colgué y siguió trabajando",
+   "formato": "B-roll con texto",
+   "cat": "Tendencia",
+   "gancho": "Le pedí tres cosas a la IA, colgué… y siguió trabajando.",
+   "notas": "Radar 14 dic 2026 (01-Calendario/radar-semanal/2026-12-14.md): ficha 3, reemplaza «ChatGPT ya escribe mientras le hablas». Grabar #7.",
+   "jornada": 7,
+   "plantilla": "C · El hallazgo",
+   "familia": "[Herramienta] ya puede · T6",
+   "seg1": "Felipe camina, cuelga la llamada con la IA y al rato le llega la notificación «listo»"
+  },
+  {
+   "id": "r08-historias-r14",
+   "n": 118,
+   "titulo": "Demo · Mis Stories se suben solas",
+   "pilar": "Construyendo BONXAI",
+   "angulo": "",
+   "cat": "Resultado",
+   "etapa": "TOFU",
+   "formato": "Demo o animado",
+   "estado": "listo",
+   "fecha": "2027-01-06",
+   "hora": "12:30",
+   "objetivo": "R08 intento 2 (pantalla grabada con resultado primero). Estructura de @mate.jimenez «1 Skill = 60 Historias» (8,3x su mediana). Todo es real: el VPS publica Stories desde el 4 dic.",
+   "duracion": "22–28 s",
+   "plantilla": "B · Recorrido del sistema",
+   "familia": "T8",
+   "seg1": "La Story apareciendo en el celular con la hora a la vista; arriba, la carpeta con 01.jpg… 05.jpg",
+   "gancho": "Mis Stories se suben solas. Yo ni abro Instagram.",
+   "ganchos": [
+    {
+     "tipo": "T8 Resultado primero (A)",
+     "txt": "Mis Stories se suben solas. Yo ni abro Instagram."
+    },
+    {
+     "tipo": "1 skill = resultado grande (B) · @mate.jimenez 8,3x",
+     "txt": "1 carpeta = 1 semana de Stories."
+    }
+   ],
+   "escenas": [
+    {
+     "t": "0–3 s",
+     "nombre": "Promesa",
+     "digo": "Mis Stories se suben solas. Yo ni abro Instagram.",
+     "como": "Pantalla dividida: arriba la Story publicándose; abajo Felipe, pecho para arriba.",
+     "pantalla": "TÍTULO FIJO: Mis Stories se suben solas"
+    },
+    {
+     "t": "3–8 s",
+     "nombre": "Entrega",
+     "digo": "Meto las fotos y los videos en una carpeta, en orden: uno, dos, tres.",
+     "como": "Carpeta historias/ con 01.jpg, 02.mp4…",
+     "pantalla": "1 · Carpeta en orden"
+    },
+    {
+     "t": "8–13 s",
+     "nombre": "Escalada",
+     "digo": "Le digo a qué hora salen, y un servidor las sube una por una.",
+     "como": "La agenda con la hora; el aviso de Telegram.",
+     "pantalla": "2 · Hora · 3 · Se suben solas"
+    },
+    {
+     "t": "13–19 s",
+     "nombre": "El giro",
+     "digo": "La primera vez Instagram tardó y se cortó en la tercera. Ahora revisa si salió antes de seguir.",
+     "como": "",
+     "pantalla": "Me falló 1 vez → ahora revisa"
+    },
+    {
+     "t": "19–23 s",
+     "nombre": "Lo mejor",
+     "digo": "Y si una falla, no sube ninguna. Nunca quedan a medias. Las de encuesta sí las subo yo.",
+     "como": "",
+     "pantalla": "Todas o ninguna ✅"
+    },
+    {
+     "t": "23–27 s",
+     "nombre": "Regalo",
+     "digo": "Comenta HISTORIAS y te paso cómo planear una semana de Stories con Claude.",
+     "como": "",
+     "pantalla": "Comenta HISTORIAS 📩"
+    }
+   ],
+   "textoPantalla": "TÍTULO FIJO: Mis Stories se suben solas · Carpeta en orden · Hora · Se suben solas · Me falló 1 vez → ahora revisa · Todas o ninguna · HISTORIAS",
+   "edicion": "SEGUNDO 1 (radar 14 dic): la Story real apareciendo en el celular, no la cara. Pantalla dividida sin círculo, fondo «Love Me» sin voz (11 dic). Lo graba Felipe solo: pantalla de una campaña real de Stories + 25 s de voz/cara. Sin datos privados en pantalla. Referencia: 00-Estrategia/referencias-reels/2026-12-14-Dg6bkzYuDbM/ (no copiar la cara en círculo).",
+   "stories": "",
+   "descripcion": "",
+   "notas": "Radar 14 dic 2026 (01-Calendario/radar-semanal/2026-12-14.md): ficha 2. Regalo HISTORIAS escrito (propuesta, Felipe prueba el prompt antes). Grabar #13 (Felipe solo).",
+   "links": {
+    "ig": "",
+    "tt": ""
+   },
+   "metricas": {},
+   "jornada": 13
+  },
+  {
+   "ganchos": [
+    {
+     "tipo": "T8 Resultado primero (A)",
+     "txt": "Así contesta mi Instagram mientras duermo."
+    },
+    {
+     "tipo": "La hora en la escena + ¿qué pasa? (B) · @marketingconlaurita 8,4x",
+     "txt": "Son las 11:40 p. m., estoy dormido y alguien comenta una palabra en mi Reel. ¿Qué pasa?"
+    }
+   ],
+   "escenas": [
+    {
+     "t": "0–3 s",
+     "nombre": "Promesa",
+     "digo": "Así contesta mi Instagram mientras duermo.",
+     "como": "Pantalla dividida desde el cuadro 0.",
+     "pantalla": "TÍTULO FIJO: Así contesta mi Instagram mientras duermo · arriba: alguien comenta una palabra (hora de noche visible) y el DM sale solo"
+    },
+    {
+     "t": "3–9 s",
+     "nombre": "Entrega",
+     "digo": "Alguien comenta una palabra a las once de la noche… y en segundos le llega el mensaje.",
+     "como": "",
+     "pantalla": "Comentario → DM en segundos"
+    },
+    {
+     "t": "9–15 s",
+     "nombre": "Escalada",
+     "digo": "Antes de entregar el regalo revisa que me siga. Si no me sigue, le pide que me siga primero.",
+     "como": "",
+     "pantalla": "¿Te sigue? → sí: regalo · no: «sígueme y escribe listo»"
+    },
+    {
+     "t": "15–23 s",
+     "nombre": "Escalada · el giro",
+     "digo": "Pero me falló tres veces: el PC se durmió y no publicó, la palabra «Negocio» no coincidía con NEGOCIOS y un post salió duplicado.",
+     "como": "",
+     "pantalla": "Texto de cada error, uno cada 2 s"
+    },
+    {
+     "t": "23–27 s",
+     "nombre": "Regalo",
+     "digo": "Lo mismo se le monta a un negocio en WhatsApp. Comenta AUTO y te muestro cómo.",
+     "como": "",
+     "pantalla": "AUTO"
+    }
+   ],
+   "links": {
+    "ig": "",
+    "tt": ""
+   },
+   "metricas": {},
+   "estado": "listo",
+   "formato": "Hablando a cámara",
+   "fecha": "2027-01-03",
+   "hora": "12:30",
+   "textoPantalla": "TÍTULO FIJO: Así contesta mi Instagram mientras duermo · Comentario → DM en segundos · Solo si me sigues · Me falló 3 veces · AUTO",
+   "edicion": "SEGUNDO 1 (5 dic): grabación de pantalla real: alguien comenta de noche y el DM sale solo (sin nombres de seguidores). PLANTILLA: B · Recorrido del sistema · familia T8 (resultado primero). TÍTULO FIJO arriba desde el cuadro 0 hasta el segundo 3 o más: «Así contesta mi Instagram mientras duermo». Pantalla dividida (R19) por defecto: arriba lo que se promete, funcionando desde el cuadro 0; abajo yo de pie, pecho para arriba, subtítulos de 3-5 palabras. Lo prometido empieza antes del segundo 3: nada de contexto, “quédate hasta el final” ni explicar la herramienta antes. Algo nuevo se ve cada 3-4 s. PRUEBA DE GANCHO: graba el A y el B («Mi Instagram contesta solo. Y me falló tres veces.»); Juli exporta 2 versiones que solo cambian los primeros 3 s; la B sale como Reel de prueba y gana la de menor tasa de omisión. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 25–30 s. No hacerlo como sketch de «el celular vibra»: ese formato es de @ramiro.cubria.",
+   "stories": "",
+   "descripcion": "Así contesta mi Instagram mientras duermo: automatización con inteligencia artificial (y las 3 veces que me falló) 🌙\n\nComentas una palabra y en segundos te llega el mensaje, solo si me sigues. Lo mismo se le puede montar a un negocio en WhatsApp.\n\nComenta AUTO y te muestro cómo.\n\n#automatizacion #instagram #inteligenciaartificial",
+   "notas": "Radar 14 dic 2026 (01-Calendario/radar-semanal/2026-12-14.md): pasa al dom 3 ene. Gancho B nuevo con la estructura de @marketingconlaurita (8,4x). Grabar #5.",
+   "objetivo": "Caso fuerte (7 bloques): tu Instagram demuestra el servicio. El giro (los 3 errores) es lo que hace que lo reenvíen.",
+   "duracion": "25–30 s",
+   "pilar": "IA para negocios",
+   "angulo": "",
+   "id": "m7-r14",
+   "n": 119,
+   "titulo": "Máster 7 · Mi Instagram contesta mientras duermo",
+   "gancho": "Así contesta mi Instagram mientras duermo.",
+   "cat": "Resultado",
+   "etapa": "TOFU",
+   "plantilla": "B · Recorrido del sistema",
+   "familia": "T8",
+   "seg1": "Grabación de pantalla: alguien comenta de noche y el DM sale solo",
+   "jornada": 5
+  },
+  {
+   "pilar": "IA para negocios",
+   "angulo": "",
+   "stories": "",
+   "estado": "listo",
+   "fecha": "2027-01-02",
+   "hora": "12:30",
+   "links": {
+    "ig": "",
+    "tt": ""
+   },
+   "metricas": {},
+   "etapa": "TOFU",
+   "id": "v10-claude-design-r14",
+   "titulo": "B-roll con voz · Si pagas Claude, ya tienes un diseñador incluido",
+   "formato": "B-roll con texto",
+   "cat": "Tendencia",
+   "jornada": 9,
+   "objetivo": "Filtro viral 4/5 (la prueba llega cuando Felipe lo use de verdad). Estructura de hallazgo de @marketingconlaurita: 3 cosas y «lo mejor». Tendencia con fuente oficial: Claude Design ahora está dentro de Claude, en todos los planes (desde el 1 dic).",
+   "duracion": "18–22 s",
+   "plantilla": "C · El hallazgo",
+   "familia": "[Herramienta] ya puede",
+   "seg1": "La pantalla de Claude Design armando algo en vivo, acelerada",
+   "gancho": "Si pagas Claude, ya tienes un diseñador incluido 🎨",
+   "ganchos": [
+    {
+     "tipo": "[Herramienta] ya puede (A) · estructura @marketingconlaurita",
+     "txt": "Si pagas Claude, ya tienes un diseñador incluido 🎨"
+    },
+    {
+     "tipo": "T3 Hallazgo (B)",
+     "txt": "Casi nadie ha abierto esto dentro de Claude"
+    }
+   ],
+   "escenas": [
+    {
+     "t": "0–3 s",
+     "nombre": "Gancho (dicho)",
+     "digo": "Si pagas Claude, ya tienes un diseñador incluido.",
+     "como": "Pantalla acelerada de Claude Design trabajando.",
+     "pantalla": "TÍTULO FIJO: Si pagas Claude, ya tienes un diseñador 🎨"
+    },
+    {
+     "t": "3–7 s",
+     "nombre": "Uno",
+     "digo": "Le pedí [PLACEHOLDER: lo primero] y me lo hizo.",
+     "como": "Grabación real de lo que Felipe le pidió.",
+     "pantalla": "1 · Le pedí [PLACEHOLDER: lo primero que le pidió Felipe]"
+    },
+    {
+     "t": "7–11 s",
+     "nombre": "Dos",
+     "digo": "Después [PLACEHOLDER: lo segundo].",
+     "como": "",
+     "pantalla": "2 · [PLACEHOLDER: lo segundo, por ejemplo colores y letras de la marca]"
+    },
+    {
+     "t": "11–15 s",
+     "nombre": "Tres",
+     "digo": "Y [PLACEHOLDER: lo tercero].",
+     "como": "",
+     "pantalla": "3 · [PLACEHOLDER: lo tercero, por ejemplo una portada con esa marca]"
+    },
+    {
+     "t": "15–18 s",
+     "nombre": "Lo mejor",
+     "digo": "Y lo mejor: viene en todos los planes.",
+     "como": "Felipe mirando el celular, sorprendido.",
+     "pantalla": "Y lo mejor: viene en todos los planes 🤯"
+    },
+    {
+     "t": "18–20 s",
+     "nombre": "Regalo",
+     "digo": "Comenta DISEÑO y te mando lo que le pedí.",
+     "como": "",
+     "pantalla": "Comenta DISEÑO y te mando lo que le pedí"
+    }
+   ],
+   "textoPantalla": "TÍTULO FIJO: Si pagas Claude, ya tienes un diseñador 🎨 · 1 · [PLACEHOLDER] · 2 · [PLACEHOLDER] · 3 · [PLACEHOLDER] · Viene en todos los planes · Comenta DISEÑO",
+   "edicion": "VOZ EN OFF (10 dic, pedido de Felipe): en la cuenta, las listas en B-roll sin voz pierden el 68 % en 3 s (la peor cifra); los POV y cómicos sin hablar, el 46 % (la mejor). Por eso aquí va tu voz: se graba con el celular, sin Juli, y el gancho se dice en el primer segundo, sin silencio. Las imágenes siguen siendo B-roll en movimiento (calle, carro, celular en mano; nunca el portátil con luz morada) y el texto en pantalla repite lo que dices. ANTES DE GRABAR: Felipe hace el ejercicio de verdad en Claude Design y graba la pantalla mientras lo hace. Las tarjetas dicen lo que de verdad hizo; si algo no sale bien, se cuenta lo que sí salió. Fuente: https://claude.com/changelog/claude-design-has-moved-into-claude (alta). B-roll de pantalla acelerada + Felipe con el celular.",
+   "descripcion": "Si pagas Claude, ya tienes un diseñador incluido y casi nadie lo ha abierto 🎨\n\nClaude Design ahora vive dentro de Claude, en todos los planes. Le pedí [PLACEHOLDER] y esto fue lo que hizo.\n\nComenta DISEÑO y te mando lo que le pedí, tal cual.\n\n#Claude #InteligenciaArtificial #DiseñoGrafico",
+   "notas": "Radar 14 dic 2026 (01-Calendario/radar-semanal/2026-12-14.md): pasa al sáb 2 ene; antes hay que hacer juntos el ejercicio de Claude Design. Grabar #9.",
+   "n": 120
+  },
+  {
    "ganchos": [
     {
      "tipo": "Le pedí a Claude… (A, probado)",
@@ -3759,29 +3757,25 @@
     "tt": ""
    },
    "metricas": {},
-   "estado": "grabado",
+   "estado": "editado",
    "formato": "Demo o animado",
-   "fecha": "2026-12-20",
+   "fecha": "2026-12-30",
    "hora": "12:30",
    "textoPantalla": "TÍTULO FIJO: Tu CRM tipo videojuego en 3 pasos 🎮 · Paso 1 Conecta lo que ya usas · Paso 2 Cada apartamento, un edificio · Paso 3 Lo tocas y ves su mes, en vivo · Comenta DIAGNÓSTICO",
    "edicion": "SEGUNDO 1 (5 dic): arriba el CRM tipo videojuego moviéndose (datos ocultos). PLANTILLA: A · Lista con promesa grande · familia T1 (objeto + número). TÍTULO FIJO arriba desde el cuadro 0 hasta el segundo 3 o más: «Tu CRM tipo videojuego en 3 pasos 🎮». Pantalla dividida (R19) por defecto: arriba lo que se promete, funcionando desde el cuadro 0; abajo yo de pie, pecho para arriba, subtítulos de 3-5 palabras. Lo prometido empieza antes del segundo 3: nada de contexto, “quédate hasta el final” ni explicar la herramienta antes. Algo nuevo se ve cada 3-4 s. PRUEBA DE GANCHO: graba el A y el B («Le pedí a Claude un CRM y me hizo un videojuego.»); Juli exporta 2 versiones que solo cambian los primeros 3 s; la B sale como Reel de prueba y gana la de menor tasa de omisión. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 26–30 s. Nunca montos reales en pantalla: todas las cifras de plata del panel van tapadas o desenfocadas (Felipe, 5 dic). Separarlo al menos 1 semana del Máster 2 (mismo panel) y de «Cuánto me deja cada apartamento».",
    "stories": "",
    "descripcion": "Arma con Claude un CRM que parece un videojuego sin saber programar, en 3 pasos 🎮\n\n1. Conecta lo que ya usas: el correo, el calendario y donde anotas los gastos.\n2. Pide que cada cosa que manejas sea un edificio.\n3. Tócalo y ves cuánto entró este mes, en vivo.\n\nYo lo uso con mis 7 alojamientos: cuando llega una reserva, la plata aparece sola en el edificio.\n\nSi quieres uno así para tu negocio, comenta DIAGNÓSTICO y en 30 minutos te digo por dónde empezar.\n\n#claude #inteligenciaartificial #crm",
-   "notas": "Radar 23 nov: para el domingo 13 dic.\nFuente: MÁSTER del 16 nov 2026 (00-Estrategia/marca-personal/06_MASTER_16nov.md), guion 6 (fuerte, ya en 7 bloques).\nOjo: es el mismo CRM del video animado de Ciudad Nido (publicado el 12 nov). Aquí va material nuevo: tú a cámara y la pantalla real, nunca clips del animado. El Eje Homes aparece solo como caso: sin direcciones, códigos de chapas, datos de huéspedes ni nombre o teléfono de la persona del aseo.\nRadar del 18 nov 2026 (01-Calendario/radar-semanal/2026-11-16.md). Fecha propuesta: miércoles 25 nov.\n\nJornada del 1 dic: #7 · sale dom 20.\n\n5 dic 2026 (auditoría de retención, aprobada por Felipe): reescrito con la fórmula TOFU de 4 tiempos (promesa → entrega antes del s3 → escalada → regalo), gancho de familia TOFU y segundo 1 que no es la cara. Informe: https://claude.ai/artifact/TyrUvnMgejrWd9eBbHLqU4 ANTES DE GRABAR: los 4 pasos son una propuesta armada con lo que dice el guion anterior; Felipe los ajusta a como lo hizo de verdad. Si tocaste código a mano, quita «sin saber programar».\n\n5 dic 2026 (respuestas de Felipe): pasos reescritos con el CRM real (Ciudad El Eje: lee el correo de Airbnb cada 5 minutos, los calendarios y el bot de gastos de Telegram; cada alojamiento es un edificio que abre su reporte). Felipe pidió menos pasos y más fáciles: quedaron 3. Se quitó «sin saber programar» (no confirmado). Nunca montos reales en pantalla: todas las cifras de plata del panel van tapadas o desenfocadas (Felipe, 5 dic).\n\n5 dic 2026 (Felipe): confirmó que no sabe programar: vuelve «sin saber programar» al gancho y al caption.\n\nRadar 7 dic 2026 (01-Calendario/radar-semanal/2026-12-07.md): Grabar #5 · sale dom 20 dic. BOFU (decisión de Felipe, 7 dic): cierra con DIAGNÓSTICO. Último reel con DIAGNÓSTICO: 6 dic (2 clientes 3D), así que cumple 1 cada 2 semanas. Montos siempre tapados. R08 intento 2.\n\nRevisión viral 10 dic 2026 (00-Estrategia/filtro-viral-10dic.md · 01-Calendario/radar-semanal/2026-12-10-revision-viral.md). Se volvió gancho A el que era B («Le pedí a Claude un CRM y me hizo un videojuego»): es un resultado raro que se entiende sin saber qué es un CRM. Sigue cerrando con DIAGNÓSTICO (decisión de Felipe del 7 dic).\n\nGrabado el 9 dic 2026 (Felipe, 10 dic). Si quedó grabado con el gancho anterior («Arma con Claude un CRM que parece un videojuego… 3 pasos»), ese es el A y «Le pedí a Claude un CRM y me hizo un videojuego» va en el título fijo o en el Reel de prueba.",
+   "notas": "Radar 14 dic 2026 (01-Calendario/radar-semanal/2026-12-14.md): grabado el 9 dic, editado el 11 dic como «Todo tu negocio en un solo lugar - CRM» y programado en el VPS para el 30 dic (BOFU, DIAGNÓSTICO).",
    "objetivo": "Caso fuerte (7 bloques): sistema propio en pantalla real.",
    "duracion": "27–30 s",
    "pilar": "IA para negocios",
    "angulo": "",
-   "id": "m6-v10",
-   "n": 53,
+   "id": "m6-crm-r14",
+   "n": 121,
    "titulo": "Máster 6 · Le pedí a Claude un CRM y me hizo un videojuego",
    "gancho": "Le pedí a Claude un CRM y me hizo un videojuego. Te lo armo en 3 pasos.",
    "cat": "Resultado",
    "etapa": "BOFU",
-   "reemplaza": [
-    "m6-r7",
-    "m6-g5"
-   ],
    "plantilla": "A · Lista con promesa grande",
    "familia": "T1",
    "seg1": "Arriba el CRM tipo videojuego moviéndose"
@@ -3968,6 +3962,12 @@
   "m6-r7",
   "v10-9-palabras-ia",
   "v10-claude-design",
-  "v10-3-cosas-2027"
+  "v10-3-cosas-2027",
+  "v10-3-cosas-2027-vo",
+  "t-dictado-chatgpt-r7",
+  "m7-r7",
+  "v10-claude-design-vo",
+  "m6-v10",
+  "h-animados-sin-editor-r7"
  ]
 }

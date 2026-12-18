@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "actualizado": "2026-12-17T18:28:28.236Z",
+  "actualizado": "2026-12-18T14:00:03.000Z",
   "inicioPlan": "",
   "guiones": [
     {
@@ -1479,10 +1479,10 @@
       "edicion": "SEGUNDO 1 (5 dic): arriba la app con la lista de guiones (nunca la pantalla «Datos y GitHub»). PLANTILLA: B · Recorrido · familia T2 (recorrido). TÍTULO FIJO arriba desde el cuadro 0 hasta el segundo 3 o más: «Todo mi contenido sale de esta app». Pantalla dividida (R19) por defecto: arriba lo que se promete, funcionando desde el cuadro 0; abajo yo de pie, pecho para arriba, subtítulos de 3-5 palabras. Lo prometido empieza antes del segundo 3: nada de contexto, “quédate hasta el final” ni explicar la herramienta antes. Algo nuevo se ve cada 3-4 s. PRUEBA DE GANCHO: graba el A y el B («Mi secreto peor guardado: estos guiones no me los sé. Los leo de aquí.»); Juli exporta 2 versiones que solo cambian los primeros 3 s; la B sale como Reel de prueba y gana la de menor tasa de omisión. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 22–26 s.",
       "stories": "Antes: “¿Dónde guardas tus ideas? Notas / WhatsApp / En la cabeza”. Después: un minuto de tu pantalla usando la app.",
       "descripcion": "Creé con inteligencia artificial la app donde planeo, grabo y mido todo mi contenido 🎬 Comenta MIAPP y te paso la plantilla\n\nTenía guiones en las notas, ideas en WhatsApp y métricas en Excel. Le describí a Claude lo que necesitaba y me construyó una app con guiones, teleprompter, calendario y métricas. Sin programar.\n\nComenta MIAPP y te mando la plantilla para pedirle a Claude tu propia app.\n\n#inteligenciaartificial #claude #creadordecontenido #productividad",
-      "estado": "listo",
-      "fecha": "",
-      "hora": "",
-      "notas": "Estructura: Gancho → Lo que te llevas → Problema → Solución + regalo (enfoque «IA que consigue cosas», 6 nov 2026).\nRegalo: comenta MIAPP → BONXAI lo entrega por DM después de que te sigan. El texto del regalo no va aquí (este repo es público): está en 02-Contenido/Instagram/Reels/guiones-app-nov-2026-v2-regalos.md del PC.\nOjo: la app está en un repo público: se puede mostrar, pero no la pantalla “Datos y GitHub” ni el token. Si tocaste código a mano, no digas “sin programar nada”.\n\n5 dic 2026 (auditoría de retención, aprobada por Felipe): reescrito con la fórmula TOFU de 4 tiempos (promesa → entrega antes del s3 → escalada → regalo), gancho de familia TOFU y segundo 1 que no es la cara. Informe: https://claude.ai/artifact/TyrUvnMgejrWd9eBbHLqU4",
+      "estado": "editado",
+      "fecha": "2026-12-20",
+      "hora": "12:30",
+      "notas": "Estructura: Gancho → Lo que te llevas → Problema → Solución + regalo (enfoque «IA que consigue cosas», 6 nov 2026).\nRegalo: comenta MIAPP → BONXAI lo entrega por DM después de que te sigan. El texto del regalo no va aquí (este repo es público): está en 02-Contenido/Instagram/Reels/guiones-app-nov-2026-v2-regalos.md del PC.\nOjo: la app está en un repo público: se puede mostrar, pero no la pantalla “Datos y GitHub” ni el token. Si tocaste código a mano, no digas “sin programar nada”.\n\n5 dic 2026 (auditoría de retención, aprobada por Felipe): reescrito con la fórmula TOFU de 4 tiempos (promesa → entrega antes del s3 → escalada → regalo), gancho de familia TOFU y segundo 1 que no es la cara. Informe: https://claude.ai/artifact/TyrUvnMgejrWd9eBbHLqU4\nVideo de Juliana traído de Drive el 17 dic 2026, aprobado por Felipe el 18 dic y programado en el VPS. Caption y notas en la carpeta del post.",
       "links": {
         "ig": "",
         "tt": ""
@@ -3496,13 +3496,13 @@
       "metricas": {},
       "estado": "editado",
       "formato": "Demo o animado",
-      "fecha": "2026-12-30",
+      "fecha": "2026-12-23",
       "hora": "12:30",
       "textoPantalla": "TÍTULO FIJO: Tu CRM tipo videojuego en 3 pasos 🎮 · Paso 1 Conecta lo que ya usas · Paso 2 Cada apartamento, un edificio · Paso 3 Lo tocas y ves su mes, en vivo · Comenta DIAGNÓSTICO",
       "edicion": "SEGUNDO 1 (5 dic): arriba el CRM tipo videojuego moviéndose (datos ocultos). PLANTILLA: A · Lista con promesa grande · familia T1 (objeto + número). TÍTULO FIJO arriba desde el cuadro 0 hasta el segundo 3 o más: «Tu CRM tipo videojuego en 3 pasos 🎮». Pantalla dividida (R19) por defecto: arriba lo que se promete, funcionando desde el cuadro 0; abajo yo de pie, pecho para arriba, subtítulos de 3-5 palabras. Lo prometido empieza antes del segundo 3: nada de contexto, “quédate hasta el final” ni explicar la herramienta antes. Algo nuevo se ve cada 3-4 s. PRUEBA DE GANCHO: graba el A y el B («Le pedí a Claude un CRM y me hizo un videojuego.»); Juli exporta 2 versiones que solo cambian los primeros 3 s; la B sale como Reel de prueba y gana la de menor tasa de omisión. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 26–30 s. Nunca montos reales en pantalla: todas las cifras de plata del panel van tapadas o desenfocadas (Felipe, 5 dic). Separarlo al menos 1 semana del Máster 2 (mismo panel) y de «Cuánto me deja cada apartamento».",
       "stories": "",
       "descripcion": "Arma con Claude un CRM que parece un videojuego sin saber programar, en 3 pasos 🎮\n\n1. Conecta lo que ya usas: el correo, el calendario y donde anotas los gastos.\n2. Pide que cada cosa que manejas sea un edificio.\n3. Tócalo y ves cuánto entró este mes, en vivo.\n\nYo lo uso con mis 7 alojamientos: cuando llega una reserva, la plata aparece sola en el edificio.\n\nSi quieres uno así para tu negocio, comenta DIAGNÓSTICO y en 30 minutos te digo por dónde empezar.\n\n#claude #inteligenciaartificial #crm",
-      "notas": "Radar 14 dic 2026 (01-Calendario/radar-semanal/2026-12-14.md): grabado el 9 dic, editado el 11 dic como «Todo tu negocio en un solo lugar - CRM» y programado en el VPS para el 30 dic (BOFU, DIAGNÓSTICO).",
+      "notas": "Radar 14 dic 2026 (01-Calendario/radar-semanal/2026-12-14.md): grabado el 9 dic, editado el 11 dic como «Todo tu negocio en un solo lugar - CRM» y programado en el VPS para el 30 dic (BOFU, DIAGNÓSTICO).\nVideo de Juliana traído de Drive el 17 dic 2026, aprobado por Felipe el 18 dic y programado en el VPS. Caption y notas en la carpeta del post. Sale como REEL DE PRUEBA (solo no seguidores).",
       "objetivo": "Caso fuerte (7 bloques): sistema propio en pantalla real.",
       "duracion": "27–30 s",
       "pilar": "IA para negocios",
@@ -3608,7 +3608,7 @@
       "pilar": "IA para negocios",
       "angulo": "",
       "stories": "",
-      "estado": "grabado",
+      "estado": "editado",
       "fecha": "2026-12-28",
       "hora": "12:30",
       "links": {
@@ -3685,7 +3685,7 @@
       "textoPantalla": "TÍTULO FIJO: Claude espía a mi competencia 🕵️ (por 33 centavos) · contador 1·2·3 · 1 · 117 reels de 12 cuentas · 2 · Cuál explotó (y cuánto) · 3 · Por qué funcionó · Este video salió de ahí 👀 · Comenta RADAR",
       "edicion": "VIRAL (10 dic) + HABLADOS 15 DIC: pantalla dividida desde el cuadro 0 (nunca la cara sola ni en círculo). Contador en pantalla vacío desde el cuadro 0 que se llena con ✅ cuando lo digo. Cada punto dice su «lo único». De pie, pecho para arriba. Primera palabra antes de 0,3 s. · filtro 5/5, referencia @marketingconlaurita. SEGUNDO 1: la tabla del radar (01-Calendario/radar-semanal/, sección Competencia), nunca la cara sola. PLANTILLA: C · El hallazgo · T8. Pantalla dividida (R19). TAPAR: el token de Apify y cualquier clave. Las cuentas se pueden ver porque son públicas, pero no se critica a nadie. PRUEBA DE GANCHO: graba A y B; la B sale como Reel de prueba. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 3 líneas por pantalla y algo nuevo cada 3-4 s. Máximo 32 s.",
       "descripcion": "Así uso Claude para ver qué le funciona a mi competencia en Instagram 🕵️\n\nCada lunes revisa 117 reels de 12 cuentas que hablan de inteligencia artificial, me dice cuál se salió de lo normal y me lo desarma: qué dice en los primeros 3 segundos, cada cuánto corta y cómo cierra. Con eso escribo mis guiones. Me cuesta unos 33 centavos de dólar.\n\nComenta RADAR y te mando cómo lo armé.\n\n#Claude #InteligenciaArtificial #MarketingDigital #Instagram",
-      "notas": "Revisión viral 10 dic 2026 (00-Estrategia/filtro-viral-10dic.md · 01-Calendario/radar-semanal/2026-12-10-revision-viral.md). Cifras reales del radar del 7 dic: 12 cuentas, 117 reels, unos USD 0,33 de Apify. Si el radar más reciente da otras cifras, se dicen esas. Regalo RADAR = guía corta (PROPUESTA: se escribe antes de programar; ver 02-Contenido/Instagram/Reels/guiones-virales-dic-2026-regalos.md en el PC). Separar al menos 1 semana del sketch «Claude, ¿por qué me vibra el celular?» y del reel de los 4 millones: los tres muestran el sistema. Ocupa el lun 28, que tenía la presentación corta (sigue en el banco, sin fecha).\n\nRadar 14 dic 2026 (01-Calendario/radar-semanal/2026-12-14.md): Grabar #4.\n\nHablados nuevos 15 dic 2026 (01-Calendario/radar-semanal/2026-12-15-hablados.md): sumado el contador 1·2·3 y el «lo único» del punto 3. Las cifras son las del radar del 7 dic (117 reels, 12 cuentas, unos USD 0,33, el de más de 300 veces); se dicen juntas porque son de la misma semana. Grabar #4.",
+      "notas": "Revisión viral 10 dic 2026 (00-Estrategia/filtro-viral-10dic.md · 01-Calendario/radar-semanal/2026-12-10-revision-viral.md). Cifras reales del radar del 7 dic: 12 cuentas, 117 reels, unos USD 0,33 de Apify. Si el radar más reciente da otras cifras, se dicen esas. Regalo RADAR = guía corta (PROPUESTA: se escribe antes de programar; ver 02-Contenido/Instagram/Reels/guiones-virales-dic-2026-regalos.md en el PC). Separar al menos 1 semana del sketch «Claude, ¿por qué me vibra el celular?» y del reel de los 4 millones: los tres muestran el sistema. Ocupa el lun 28, que tenía la presentación corta (sigue en el banco, sin fecha).\n\nRadar 14 dic 2026 (01-Calendario/radar-semanal/2026-12-14.md): Grabar #4.\n\nHablados nuevos 15 dic 2026 (01-Calendario/radar-semanal/2026-12-15-hablados.md): sumado el contador 1·2·3 y el «lo único» del punto 3. Las cifras son las del radar del 7 dic (117 reels, 12 cuentas, unos USD 0,33, el de más de 300 veces); se dicen juntas porque son de la misma semana. Grabar #4.\nVideo de Juliana traído de Drive el 17 dic 2026, aprobado por Felipe el 18 dic y programado en el VPS. Caption y notas en la carpeta del post.",
       "n": 123,
       "reemplaza": [
         "v10-radar-competencia"
@@ -3695,7 +3695,7 @@
       "pilar": "IA para negocios",
       "angulo": "",
       "stories": "",
-      "estado": "grabado",
+      "estado": "editado",
       "fecha": "2026-12-27",
       "hora": "12:30",
       "links": {
@@ -3779,7 +3779,7 @@
       "textoPantalla": "TÍTULO FIJO: Tu equipo de IA en 5 pasos 🤖 · contador 1 a 5 · 1 · Una casa: un servidor · 2 · Un cerebro: Claude · 3 · Enséñale una vez (skills) · 4 · Conéctalo a tus apps · 5 · Que te avise · Comenta EQUIPO",
       "edicion": "VIRAL (10 dic) + HABLADOS 15 DIC: pantalla dividida desde el cuadro 0 (nunca la cara sola ni en círculo). Contador en pantalla vacío desde el cuadro 0 que se llena con ✅ cuando lo digo. Cada punto dice su «lo único». De pie, pecho para arriba. Primera palabra antes de 0,3 s. · filtro 5/5, referencia @ortegoat (Jarvis). UNA SOLA TOMA, sin cortes, como la referencia: lo que cambia es la imagen de arriba en cada paso. SEGUNDO 1: el aviso de Telegram de las 8 a. m. Números de paso grandes. TAPAR: IP del servidor, rutas, .env y tokens. PRUEBA DE GANCHO: A y B. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 3 líneas por pantalla y algo nuevo cada 3-4 s.",
       "descripcion": "Así armé un equipo de inteligencia artificial que publica en mi Instagram, contesta los comentarios y me avisa cada mañana 🤖\n\n1. Una casa: un servidor en la nube que nunca se apaga.\n2. Un cerebro: Claude.\n3. Enséñale una vez cómo trabajas (skills).\n4. Conéctalo a tus apps: Instagram, Drive, Telegram.\n5. Que te avise: cada mañana me dice qué sale y si algo va a fallar.\n\nNo sé programar. Comenta EQUIPO y te mando la guía.\n\n#Claude #InteligenciaArtificial #Automatizacion #AgentesIA",
-      "notas": "Revisión viral 10 dic 2026 (00-Estrategia/filtro-viral-10dic.md · 01-Calendario/radar-semanal/2026-12-10-revision-viral.md). Todo es real: el servidor de Hostinger (programar_vps.py y agenda.json), las skills radar-semanal y guion-reel, Instagram, Drive y Telegram, y aviso_diario.py a las 8 a. m. No se dice el costo del servidor porque no está en el banco de cifras. Regalo EQUIPO = guía (PROPUESTA). Ocupa el dom 27, que tenía el Máster 2 (7 alojamientos, tema de dueño, borrado).\n\nRadar 14 dic 2026 (01-Calendario/radar-semanal/2026-12-14.md): Grabar #3.\n\nHablados nuevos 15 dic 2026 (01-Calendario/radar-semanal/2026-12-15-hablados.md): sumado el contador 1 a 5 y el «lo único» en los pasos 3 y 4; frases recortadas para no pasar de 35 s. Grabar #3.",
+      "notas": "Revisión viral 10 dic 2026 (00-Estrategia/filtro-viral-10dic.md · 01-Calendario/radar-semanal/2026-12-10-revision-viral.md). Todo es real: el servidor de Hostinger (programar_vps.py y agenda.json), las skills radar-semanal y guion-reel, Instagram, Drive y Telegram, y aviso_diario.py a las 8 a. m. No se dice el costo del servidor porque no está en el banco de cifras. Regalo EQUIPO = guía (PROPUESTA). Ocupa el dom 27, que tenía el Máster 2 (7 alojamientos, tema de dueño, borrado).\n\nRadar 14 dic 2026 (01-Calendario/radar-semanal/2026-12-14.md): Grabar #3.\n\nHablados nuevos 15 dic 2026 (01-Calendario/radar-semanal/2026-12-15-hablados.md): sumado el contador 1 a 5 y el «lo único» en los pasos 3 y 4; frases recortadas para no pasar de 35 s. Grabar #3.\nVideo de Juliana traído de Drive el 17 dic 2026, aprobado por Felipe el 18 dic y programado en el VPS. Caption y notas en la carpeta del post.",
       "n": 124,
       "reemplaza": [
         "v10-equipo-ia-5-pasos"
@@ -3966,6 +3966,62 @@
       "descripcion": "Si cada vez que abres un chat le vuelves a explicar tu negocio a Claude, esto es para ti 🫠\n\nHay 3 formas de que se acuerde de quién eres:\n1. La memoria, que se activa en ajustes.\n2. Un proyecto con tus archivos e instrucciones.\n3. Una skill para los trabajos que repites.\n\nY si algo cambia en tu negocio, actualízalo, o te va a responder con datos viejos.\n\nComenta MEMORIA y te mando qué escribirle en cada una.\n\n#Claude #InteligenciaArtificial #ClaudeAI",
       "notas": "Hablados nuevos 15 dic 2026 (01-Calendario/radar-semanal/2026-12-15-hablados.md): memoria en ajustes y proyectos según academy.claude.com/tutorials/parametric-memory-and-context y support.claude.com/en/articles/11647753 (15 dic). Antes de grabar, confirmar en la cuenta de Felipe dónde está la memoria en ajustes y grabar esa pantalla real. No se dice en qué planes está cada cosa porque no se verificó. Regalo MEMORIA = PROPUESTA en guiones-virales-dic-2026-regalos.md (en el PC), hasta que Felipe lo apruebe. Grabar #7.",
       "jornada": 7
+    },
+    {
+      "pilar": "IA para negocios",
+      "angulo": "",
+      "objetivo": "",
+      "duracion": "",
+      "ganchos": [],
+      "escenas": [],
+      "textoPantalla": "",
+      "edicion": "",
+      "stories": "",
+      "descripcion": "",
+      "estado": "editado",
+      "hora": "12:30",
+      "links": {
+        "ig": "",
+        "tt": ""
+      },
+      "metricas": {},
+      "etapa": "TOFU",
+      "id": "b-5maneras-22dic",
+      "n": 127,
+      "titulo": "B-roll · 5 maneras de conseguir clientes usando IA",
+      "formato": "B-roll con texto",
+      "gancho": "5 maneras de conseguir clientes usando inteligencia artificial (la 3 no la conoces)",
+      "fecha": "2026-12-22",
+      "cat": "Resultado",
+      "notas": "Video de Juliana traído de Drive el 17 dic 2026, aprobado por Felipe el 18 dic y programado en el VPS. Caption y notas en la carpeta del post. Sale como REEL DE PRUEBA (solo no seguidores)."
+    },
+    {
+      "pilar": "IA para negocios",
+      "angulo": "",
+      "objetivo": "",
+      "duracion": "",
+      "ganchos": [],
+      "escenas": [],
+      "textoPantalla": "",
+      "edicion": "",
+      "stories": "",
+      "descripcion": "",
+      "estado": "editado",
+      "hora": "12:30",
+      "links": {
+        "ig": "",
+        "tt": ""
+      },
+      "metricas": {},
+      "etapa": "TOFU",
+      "id": "h-ia-no-29dic",
+      "n": 128,
+      "titulo": "Hablando · 3 cosas que nunca le dejaría a la IA",
+      "formato": "Hablando a cámara",
+      "gancho": "3 cosas que nunca, nunca le dejaría a la inteligencia artificial",
+      "fecha": "2026-12-29",
+      "cat": "Creencia",
+      "notas": "Video de Juliana traído de Drive el 17 dic 2026, aprobado por Felipe el 18 dic y programado en el VPS. Caption y notas en la carpeta del post."
     }
   ],
   "ideas": [],

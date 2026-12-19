@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "actualizado": "2026-12-18T22:54:16.000Z",
+  "actualizado": "2026-12-19T01:34:00.000Z",
   "inicioPlan": "",
   "guiones": [
     {
@@ -4037,75 +4037,76 @@
       "metricas": {},
       "etapa": "TOFU",
       "cat": "Tendencia",
-      "id": "nov-astra-63",
+      "id": "nov-astra-63-v2",
       "n": 129,
-      "titulo": "Pantalla dividida · ChatGPT lee tu letra sin ver el papel (GPT-6.3 Astra)",
+      "titulo": "Pantalla dividida · ChatGPT saca tu clave sin ver la pantalla (GPT-6.3 Astra)",
       "formato": "Hablando a cámara",
       "jornada": 1,
       "objetivo": "Novedad de la semana en pantalla dividida (pedido de Felipe, 18 dic 2026): arriba el clip de la novedad, abajo Felipe. Edición sencilla: solo pantalla dividida y subtítulos, sin motion graphics. Filtro viral 5/5. Gancho «ya puede» / «no es real» con la cosa a la vista, nunca la noticia contada en tercera persona (los reels de noticias anteriores: Duet 165 de alcance, Higgsfield 100).",
-      "duracion": "~33 s (100 palabras)",
+      "duracion": "~32 s (95 palabras)",
       "plantilla": "C · El hallazgo",
       "familia": "[Herramienta] ya puede",
-      "seg1": "el lápiz moviéndose y las letras apareciendo solas (clip ABV)",
-      "gancho": "El nuevo ChatGPT puede leer lo que escribes sin ver el papel.",
+      "seg1": "la línea verde siguiendo el dedo y los números de la clave apareciendo uno por uno (toma 01)",
+      "gancho": "ChatGPT puede sacar la clave de tu celular sin ver la pantalla.",
       "ganchos": [
         {
           "tipo": "Herramienta ya puede (A) · @sanmunoz.ia 8x",
-          "txt": "El nuevo ChatGPT puede leer lo que escribes sin ver el papel."
+          "txt": "ChatGPT puede sacar la clave de tu celular sin ver la pantalla."
         },
         {
           "tipo": "T6 Lo inesperado (B)",
-          "txt": "Esta cámara no ve el papel. Y aun así leyó la frase."
+          "txt": "Tapó la pantalla, y aun así sacó la clave."
         }
       ],
       "escenas": [
         {
           "t": "0–3 s",
           "nombre": "Promesa",
-          "digo": "El nuevo ChatGPT puede leer lo que escribes sin ver el papel.",
-          "como": "Arriba: ABV, 0-6 s: el lápiz y \"Are you better than Claude\" formándose. Abajo: tú de pie, pecho para arriba.",
-          "pantalla": "TÍTULO FIJO: ChatGPT lee tu letra sin ver el papel"
+          "digo": "ChatGPT puede sacar la clave de tu celular sin ver la pantalla.",
+          "como": "Arriba: toma 01-gancho-dedo-y-numeros: la línea verde sigue el dedo y aparecen 8, 4, 1. Abajo: tú de pie, pecho para arriba.",
+          "pantalla": "TÍTULO FIJO: ChatGPT saca tu clave sin ver la pantalla"
         },
         {
-          "t": "3–8 s",
+          "t": "3–7 s",
           "nombre": "Entrega",
-          "digo": "Es GPT-6.3 Astra. La cámara solo ve tu mano y el lápiz, y con el puro movimiento saca la frase.",
-          "como": "Arriba: Better Stack, 2:15-2:30: mano escribiendo, se ve solo el lápiz. Abajo: tú de pie, pecho para arriba.",
-          "pantalla": "Solo ve la mano y el lápiz"
+          "digo": "Es GPT-6.3 Astra. Solo mira cómo se mueve tu dedo y adivina los números.",
+          "como": "Arriba: toma 02-sigue-el-dedo: otro video, la línea va con el pulgar. Abajo: tú de pie, pecho para arriba.",
+          "pantalla": "Solo mira cómo se mueve tu dedo"
         },
         {
-          "t": "8–13 s",
+          "t": "7–12 s",
           "nombre": "Escalada",
-          "digo": "Le pusieron a escuchar un teclado y, por el sonido, sacó lo que estaban escribiendo.",
-          "como": "Arriba: Better Stack, 4:15-5:30: la tecla \"E\", el teclado y el marcador 7/7. Abajo: tú de pie, pecho para arriba.",
-          "pantalla": "Y por el sonido del teclado"
+          "digo": "En esta prueba usaron 5 videos. En 4 la sacó en 10 intentos o menos, y esta, al primer intento.",
+          "como": "Arriba: toma 03-marcador-4-de-5 (congelar si hace falta) y luego toma 04-al-primer-intento-8419, justo en «y esta, al primer intento». Abajo: tú de pie, pecho para arriba.",
+          "pantalla": "4 de 5 claves · Esta, al primer intento"
         },
         {
-          "t": "13–20 s",
+          "t": "12–17 s",
           "nombre": "Escalada",
-          "digo": "Y lo más loco: con la pantalla tapada, adivinó la clave del celular en 4 de 5 videos. Esa prueba todavía nadie la ha repetido.",
-          "como": "Arriba: Better Stack, 8:30-9:15: el celular con la pantalla tapada y la calculadora. Abajo: tú de pie, pecho para arriba.",
-          "pantalla": "Tu clave, con la pantalla tapada"
+          "digo": "Con un lápiz hace lo mismo: ve la mano moviéndose y saca la frase.",
+          "como": "Arriba: toma 05-lapiz-saca-la-frase: el lápiz y la frase que se arma sola. Abajo: tú de pie, pecho para arriba.",
+          "pantalla": "Y con un lápiz, igual"
         },
         {
-          "t": "20–26 s",
-          "nombre": "Escalada",
-          "digo": "¿Y leer los labios? Ahí todavía falla: en una prueba sin sonido acertó 15 palabras de 184.",
-          "como": "Arriba: Better Stack, 7:00-7:30: el seguimiento de la boca. Abajo: tú de pie, pecho para arriba.",
-          "pantalla": "¿Leer labios? Ahí falla"
+          "t": "17–26 s",
+          "nombre": "Giro",
+          "digo": "Ahora anda rodando este otro, donde lee palabras en el reflejo de tu ojo. Ese tiene trampa: pusieron la letra gigante en la pantalla.",
+          "como": "Arriba: toma 06-reflejo-en-el-ojo: el ojo en grande y las palabras CORE, CAVE, LATE. Abajo: tú de pie, pecho para arriba.",
+          "pantalla": "¿En el reflejo del ojo? Tiene trampa"
         },
         {
-          "t": "26–30 s",
+          "t": "26–31 s",
           "nombre": "Cierre",
           "digo": "Mándaselo a quien desbloquea el celular delante de todo el mundo.",
-          "como": "Arriba: Better Stack, 10:00: el mensaje \"Are you spying on me?\". Abajo: tú de pie, pecho para arriba.",
+          "como": "Arriba: toma 07-cierre-otra-clave: el último video, la línea sigue el dedo. Abajo: tú de pie, pecho para arriba.",
           "pantalla": "Mándaselo a quien desbloquea el celular delante de todos"
         }
       ],
-      "textoPantalla": "TÍTULO FIJO: ChatGPT lee tu letra sin ver el papel · Solo ve la mano y el lápiz · Y por el sonido del teclado · Tu clave, con la pantalla tapada · ¿Leer labios? Ahí falla · Mándaselo a quien desbloquea el celular delante de todos",
-      "edicion": "SEGUNDO 1 (5 dic): el lápiz moviéndose y las letras apareciendo solas (clip ABV). PLANTILLA: C · El hallazgo. RETENCIÓN: título fijo «ChatGPT lee tu letra sin ver el papel» desde el cuadro 0 hasta el s3 o más; de pie, pecho para arriba; máximo 35 s. EDICIÓN SENCILLA (pedido de Felipe): pantalla dividida (clip arriba, Felipe abajo, nunca la cara en círculo) + subtítulos, sin motion graphics. Crédito pequeño del video dentro de la zona segura (nada arriba de y 205 ni debajo de 1600). AUDIO: Tu voz. Debajo, \"Love Me\" (JMSN) instrumental bajita, como en toda pantalla dividida. Los clips van sin su audio. PORTADA: El cuadro del lápiz con \"Are you better than Claude\" a medio formar y el título fijo encima, centrado. CLIPS (carpeta 02-Contenido/Instagram/Reels/novedades-dic-2026/astra-6-3/clips-fuente, minutos aproximados): - ABV, \"GPT-6.3 Astra Reconstructs Handwritten Text…\" (27 s, repost de la demo viral de X)\n- Better Stack, \"GPT-6.3 Is a Spy (it's scary)\" (12 min): pruebas de letra, teclado, labios y celular\n- OpenAI, \"Introducing GPT-6.3 Astra\" y \"GPT-6.3 Astra made this entire video\": de respaldo, por si hace falta un plano oficial\n- Los minutos son aproximados (salen de hojas de cuadros cada 15 s). Juliana ajusta al corte.\n- Crédito en pantalla, en letra pequeña dentro de la zona segura: \"Video: ABV / Better Stack\".",
-      "descripcion": "ChatGPT ya puede leer lo que escribes sin ver el papel, y eso es solo el comienzo 👀\n\nEl modelo nuevo de OpenAI, GPT-6.3 Astra, entiende video y audio. En pruebas de usuarios sacó frases escritas a mano viendo solo el lápiz, adivinó lo que escribían por el sonido del teclado y le atinó a la clave de un celular con la pantalla tapada en 4 de 5 videos. Leer los labios, en cambio, todavía le cuesta.\n\nSon pruebas pequeñas y sin confirmar por otros, pero muestran para dónde va la inteligencia artificial y por qué conviene cuidar la privacidad.\n\nVideos: ABV y Better Stack (YouTube).\n\n#ChatGPT #InteligenciaArtificial #OpenAI #Privacidad",
-      "notas": "Guion completo, fuentes verificadas el 18 dic 2026 y clips en 02-Contenido/Instagram/Reels/novedades-dic-2026/astra-6-3/. Sin fecha: se asigna cuando llegue el video editado (urgente, la novedad pierde fuerza rápido)."
+      "textoPantalla": "TÍTULO FIJO: ChatGPT saca tu clave sin ver la pantalla · Solo mira cómo se mueve tu dedo · 4 de 5 claves · Esta, al primer intento · Y con un lápiz, igual · ¿En el reflejo del ojo? Tiene trampa · Mándaselo a quien desbloquea el celular delante de todos",
+      "edicion": "SEGUNDO 1 (5 dic): la línea verde siguiendo el dedo y los números de la clave apareciendo (toma 01). PLANTILLA: C · El hallazgo, con giro al final (el video del ojo tiene trampa). RETENCIÓN: título fijo «ChatGPT saca tu clave sin ver la pantalla» desde el cuadro 0 hasta el s3 o más; de pie, pecho para arriba; máximo 35 s. EDICIÓN SENCILLA (pedido de Felipe): pantalla dividida (clip arriba, Felipe abajo, nunca la cara en círculo) + subtítulos, sin motion graphics. TOMAS LISTAS: 02-Contenido/Instagram/Reels/novedades-dic-2026/astra-6-3/tomas-elegidas/ (01 a 07, ya cortadas y sin audio, en el orden del guion). Van arriba en ese orden; estira o recorta cada una al largo de la frase. Son 16:9: recortar al centro, lo importante está en el medio. Crédito pequeño dentro de la zona segura (nada arriba de y 205 ni debajo de 1600): «Video: @Intelligence_ai / Ev Marusenko / ABV». AUDIO: tu voz; debajo, \"Love Me\" (JMSN) instrumental bajita. PORTADA: el cuadro de la toma 04 con 8 4 1 9 completo y el título fijo encima, centrado.",
+      "descripcion": "ChatGPT ya puede adivinar la clave de tu celular sin ver la pantalla, solo mirando cómo mueves el dedo 👀\n\nEn una prueba de Intelligence con GPT-6.3 Astra, el modelo nuevo de OpenAI, usaron 5 videos con la pantalla tapada. En 4 sacó la clave en 10 intentos o menos, y una la acertó a la primera. Con un lápiz pasa algo parecido: viendo solo la mano, saca la frase escrita.\n\nEl video que anda rodando de la clave leída en el reflejo del ojo es otra cosa: para grabarlo pusieron la letra de la pantalla gigante, y nadie lo ha logrado con letra normal. Con la inteligencia artificial conviene separar lo que ya se puede de lo que es puro show.\n\nVideos: @Intelligence_ai, Ev Marusenko y ABV.\n\n#ChatGPT #InteligenciaArtificial #OpenAI #Privacidad",
+      "notas": "18 dic (noche): rehecho con los videos de X que pasó Felipe (la prueba de la clave de Intelligence y el reflejo en el ojo de Ev Marusenko). Guion, fuentes y tomas en 02-Contenido/Instagram/Reels/novedades-dic-2026/astra-6-3/. Sin fecha: se asigna cuando llegue el video editado.",
+      "reemplaza": "nov-astra-63"
     },
     {
       "pilar": "Herramientas de IA",
@@ -4205,16 +4206,16 @@
       "metricas": {},
       "etapa": "TOFU",
       "cat": "Tendencia",
-      "id": "nov-kling-45",
+      "id": "nov-kling-45-v2",
       "n": 131,
       "titulo": "Pantalla dividida · Esta pelea de anime no la dibujó nadie (Kling 4.5)",
       "formato": "Hablando a cámara",
       "jornada": 3,
       "objetivo": "Novedad de la semana en pantalla dividida (pedido de Felipe, 18 dic 2026): arriba el clip de la novedad, abajo Felipe. Edición sencilla: solo pantalla dividida y subtítulos, sin motion graphics. Filtro viral 5/5. Gancho «ya puede» / «no es real» con la cosa a la vista, nunca la noticia contada en tercera persona (los reels de noticias anteriores: Duet 165 de alcance, Higgsfield 100).",
-      "duracion": "~31 s (93 palabras)",
+      "duracion": "~33 s (100 palabras)",
       "plantilla": "C · El hallazgo",
       "familia": "T6",
-      "seg1": "la patada en el pasillo del tren (Julz Cea, ~0:05)",
+      "seg1": "el anillo de fuego y la serpiente de llamas con ojos verdes (Dumbledore contra Voldemort, toma 01)",
       "gancho": "Esta pelea de anime no la dibujó nadie.",
       "ganchos": [
         {
@@ -4222,8 +4223,8 @@
           "txt": "Esta pelea de anime no la dibujó nadie."
         },
         {
-          "tipo": "Herramienta ya puede (B) · @sanmunoz.ia 8x",
-          "txt": "Kling ya puede hacer peleas de anime de 45 segundos."
+          "tipo": "Herramienta ya puede (B) · arranca con la toma B-gancho-manga",
+          "txt": "Le pasas una página de manga y Kling te la devuelve en anime."
         }
       ],
       "escenas": [
@@ -4231,49 +4232,50 @@
           "t": "0–3 s",
           "nombre": "Promesa",
           "digo": "Esta pelea de anime no la dibujó nadie.",
-          "como": "Arriba: Julz Cea, 0:04-0:08: la patada en el tren. Abajo: tú de pie, pecho para arriba.",
+          "como": "Arriba: toma 01-gancho-fuego-y-serpiente: el anillo de fuego, Dumbledore lanza la llama y salen los ojos verdes. Abajo: tú de pie, pecho para arriba.",
           "pantalla": "TÍTULO FIJO: Esta pelea de anime la hizo una IA"
         },
         {
-          "t": "3–9 s",
+          "t": "3–8 s",
           "nombre": "Entrega",
-          "digo": "La hizo Kling 4.5, que salió esta semana en versión de prueba. Saca hasta 45 segundos de video de una sola vez.",
-          "como": "Arriba: Julz Cea, 0:16-0:22: la espada clavada en el piso. Abajo: tú de pie, pecho para arriba.",
-          "pantalla": "Kling 4.5 · hasta 45 segundos de una vez"
+          "digo": "La hizo un creador con inteligencia artificial y ya va por casi 1,8 millones de vistas.",
+          "como": "Arriba: toma 02-dragon-de-agua: la ola se vuelve dragón y encierra a Voldemort. Abajo: tú de pie, pecho para arriba.",
+          "pantalla": "Casi 1,8 millones de vistas"
         },
         {
-          "t": "9–15 s",
+          "t": "8–14 s",
           "nombre": "Escalada",
-          "digo": "En estas peleas siempre fallaba lo mismo: el personaje cambiaba de cara a mitad de la escena. Aquí casi siempre aguanta.",
-          "como": "Arriba: Julz Cea, 0:30-0:36: el primer plano con la espada. Abajo: tú de pie, pecho para arriba.",
-          "pantalla": "El personaje casi no cambia de cara"
+          "digo": "La herramienta del momento para esto es Kling 4.5. Saca hasta 45 segundos de una sola vez.",
+          "como": "Arriba: toma 03-contador-45-segundos: «45 seconds straight» con el contador hasta 00:45. Abajo: tú de pie, pecho para arriba.",
+          "pantalla": "Kling 4.5 · 45 segundos de una vez"
         },
         {
-          "t": "15–21 s",
+          "t": "14–19 s",
           "nombre": "Escalada",
-          "digo": "Y no son solo peleas: este corto entero también salió de Kling.",
-          "como": "Arriba: Andrii Holovnenko, 0:00-0:30: el limón, la tienda, el monstruo. Abajo: tú de pie, pecho para arriba.",
-          "pantalla": "Y no solo peleas"
+          "digo": "Antes el personaje cambiaba de cara a mitad de la pelea. Aquí casi siempre aguanta.",
+          "como": "Arriba: toma 04-mismo-personaje-en-cada-toma: «Character consistency». Abajo: tú de pie, pecho para arriba.",
+          "pantalla": "Ya no le cambia la cara"
         },
         {
-          "t": "21–27 s",
+          "t": "19–25 s",
           "nombre": "Escalada",
-          "digo": "El truco que están usando: describes al personaje como una ficha de dibujo y partes la pelea en tomas de 2 a 4 segundos.",
-          "como": "Arriba: Andrii Holovnenko, 0:30-0:55: el monstruo y la ciudad en llamas. Abajo: tú de pie, pecho para arriba.",
-          "pantalla": "El truco: ficha del personaje + tomas de 2 a 4 s"
+          "digo": "Y mira esto: le pasaron páginas de manga, ChatGPT las leyó y Kling las volvió anime.",
+          "como": "Arriba: toma 05-manga-abajo-anime-arriba: la página de manga abajo y la escena animada arriba (casi cuadrada, cabe sin recortar). Abajo: tú de pie, pecho para arriba.",
+          "pantalla": "Le das un manga y te lo anima"
         },
         {
-          "t": "27–30 s",
+          "t": "25–33 s",
           "nombre": "Cierre",
-          "digo": "Guárdalo para cuando hagas la tuya.",
-          "como": "Arriba: Julz Cea, 0:40-0:45: las espadas con chispas. Abajo: tú de pie, pecho para arriba.",
-          "pantalla": "Guárdalo para cuando hagas la tuya"
+          "digo": "El truco: describe al personaje como una ficha de dibujo y parte la pelea en tomas de 2 a 4 segundos. Guárdalo para cuando hagas la tuya.",
+          "como": "Arriba: toma 06-cierre-fenix: el fénix dorado, Dumbledore de pie y Fawkes en el oro. Abajo: tú de pie, pecho para arriba.",
+          "pantalla": "El truco: ficha del personaje + tomas de 2 a 4 s"
         }
       ],
-      "textoPantalla": "TÍTULO FIJO: Esta pelea de anime la hizo una IA · Kling 4.5 · hasta 45 segundos de una vez · El personaje casi no cambia de cara · Y no solo peleas · El truco: ficha del personaje + tomas de 2 a 4 s · Guárdalo para cuando hagas la tuya",
-      "edicion": "SEGUNDO 1 (5 dic): la patada en el pasillo del tren (Julz Cea, ~0:05). PLANTILLA: C · El hallazgo. RETENCIÓN: título fijo «Esta pelea de anime la hizo una IA» desde el cuadro 0 hasta el s3 o más; de pie, pecho para arriba; máximo 35 s. EDICIÓN SENCILLA (pedido de Felipe): pantalla dividida (clip arriba, Felipe abajo, nunca la cara en círculo) + subtítulos, sin motion graphics. Crédito pequeño del video dentro de la zona segura (nada arriba de y 205 ni debajo de 1600). AUDIO: Tu voz. Debajo, \"Love Me\" (JMSN) instrumental bajita. Opcional: dejar sonar 1 s del golpe de la patada en el segundo 0, si Juliana ve que no tapa la voz. PORTADA: La patada en el tren con el título fijo encima, centrado. CLIPS (carpeta 02-Contenido/Instagram/Reels/novedades-dic-2026/kling-4-5/clips-fuente, minutos aproximados): - Julz Cea, \"Kling 4.5 made this 45s anime fight from one prompt\" (45 s): pelea en el tren, personajes propios\n- Andrii Holovnenko, \"One More Time | Kling 4.5 | Made in higgsfield.ai\" (75 s): corto con monstruo\n- Rlag, \"Fern vs Frieren\": **no usar**. Son personajes de una serie con derechos de autor.\n- Minutos aproximados. Crédito en pantalla, letra pequeña: \"Video: Julz Cea / Andrii Holovnenko\".",
-      "descripcion": "Esta pelea de anime la hizo una inteligencia artificial, y su creador dice que salió de un solo prompt ⚔️\n\nEs Kling 4.5, el modelo de video que lanzó Kuaishou esta semana en versión preview para suscriptores. Genera hasta 45 segundos de una sola vez y tiene un modo borrador en 480p para probar ideas antes de sacar la versión en 1080p.\n\nEl truco que están usando los creadores para que el personaje no cambie de cara: describirlo como una ficha de dibujo y partir la pelea en tomas de 2 a 4 segundos. Guárdalo para tu primer video de anime con IA.\n\nVideos: Julz Cea y Andrii Holovnenko (YouTube).\n\n#InteligenciaArtificial #AnimeIA #Kling #VideoConIA",
-      "notas": "Guion completo, fuentes verificadas el 18 dic 2026 y clips en 02-Contenido/Instagram/Reels/novedades-dic-2026/kling-4-5/. Sin fecha: se asigna cuando llegue el video editado (urgente, la novedad pierde fuerza rápido)."
+      "textoPantalla": "TÍTULO FIJO: Esta pelea de anime la hizo una IA · Casi 1,8 millones de vistas · Kling 4.5 · 45 segundos de una vez · Ya no le cambia la cara · Le das un manga y te lo anima · El truco: ficha del personaje + tomas de 2 a 4 s",
+      "edicion": "SEGUNDO 1 (5 dic): el anillo de fuego y la serpiente de llamas con ojos verdes (toma 01). Si se graba el gancho B, arranca con la toma B-gancho-manga. PLANTILLA: C · El hallazgo. RETENCIÓN: título fijo «Esta pelea de anime la hizo una IA» desde el cuadro 0 hasta el s3 o más; de pie, pecho para arriba; máximo 35 s. EDICIÓN SENCILLA (pedido de Felipe): pantalla dividida (clip arriba, Felipe abajo, nunca la cara en círculo) + subtítulos, sin motion graphics. TOMAS LISTAS: 02-Contenido/Instagram/Reels/novedades-dic-2026/kling-4-5/tomas-elegidas/ (01 a 06 y B, ya cortadas y sin audio, en el orden del guion). Van arriba en ese orden; estira o recorta cada una al largo de la frase. La 05 es casi cuadrada; las demás son 16:9 con lo importante al centro. Los letreros en inglés del anuncio de Kling se pueden dejar. Crédito pequeño dentro de la zona segura (nada arriba de y 205 ni debajo de 1600): «Video: @lansenai / Higgsfield / @madmadhere». AUDIO: tu voz; debajo, \"Love Me\" (JMSN) instrumental bajita. PORTADA: toma 01, el cuadro de la serpiente de fuego con los ojos verdes y el título fijo encima, centrado.",
+      "descripcion": "Esta pelea de anime la hizo un creador con inteligencia artificial, y ya va por casi 1,8 millones de vistas en X ⚔️\n\nLa herramienta del momento para este tipo de video es Kling 4.5, que salió esta semana en versión de prueba. Genera hasta 45 segundos de una sola vez y tiene un modo borrador en 480p para probar ideas antes de sacar la versión en 1080p. Ya hay quien le pasa páginas de manga a ChatGPT y deja que Kling las anime.\n\nEl truco que están usando los creadores para que el personaje no cambie de cara: describirlo como una ficha de dibujo y partir la pelea en tomas de 2 a 4 segundos. Guárdalo para tu primer video de anime con IA.\n\nVideos: @lansenai, Higgsfield y @madmadhere (X).\n\n#InteligenciaArtificial #AnimeIA #Kling #VideoConIA",
+      "notas": "18 dic (noche): rehecho con los videos de X que pasó Felipe (Dumbledore contra Voldemort de @lansenai, el anuncio de Kling 4.5 y el manga a anime de @madmadhere). El de Dumbledore no dice con qué herramienta se hizo: por eso no se atribuye a Kling. Son personajes de Warner Bros.; si prefieres no usarlos, graba el gancho B. Guion, fuentes y tomas en 02-Contenido/Instagram/Reels/novedades-dic-2026/kling-4-5/. Sin fecha: se asigna cuando llegue el video editado.",
+      "reemplaza": "nov-kling-45"
     },
     {
       "pilar": "Herramientas de IA",
@@ -4550,7 +4552,9 @@
     "h-animados-sin-editor-r7",
     "v10-3-cosas-2027-r14",
     "v10-radar-competencia",
-    "v10-equipo-ia-5-pasos"
+    "v10-equipo-ia-5-pasos",
+    "nov-astra-63",
+    "nov-kling-45"
   ],
   "notas": "",
   "checks": {}

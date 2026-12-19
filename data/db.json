@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "actualizado": "2026-12-19T01:34:00.000Z",
+  "actualizado": "2026-12-19T04:18:16.000Z",
   "inicioPlan": "",
   "guiones": [
     {
@@ -3880,14 +3880,14 @@
       "pilar": "IA práctica",
       "angulo": "",
       "stories": "",
-      "estado": "listo",
+      "estado": "editado",
       "links": {
         "ig": "",
         "tt": ""
       },
       "metricas": {},
       "etapa": "TOFU",
-      "id": "h-claude-olvida-h15",
+      "id": "h-claude-olvida-h15-v2",
       "n": 126,
       "fecha": "2027-01-10",
       "hora": "12:30",
@@ -3895,14 +3895,14 @@
       "cat": "Carencia",
       "titulo": "Claude se olvida de ti cada vez que abres un chat",
       "objetivo": "Filtro viral 5/5. Estructura de @carlosai_ («Cierras el portátil y Claude se para»: problema en 2.ª persona → «no hace falta» → 3 formas con su «lo único» → trampa → cierre en espejo), con un tema que todos sienten. Mitad B de la prueba de cierres: este va con «comenta MEMORIA».",
-      "duracion": "30–35 s",
+      "duracion": "39 s",
       "plantilla": "C · El hallazgo",
       "familia": "T7",
       "seg1": "Pantalla dividida: arriba un chat nuevo en blanco («¿En qué te ayudo?») y alguien escribiendo otra vez «Tengo un negocio de…»; abajo Felipe de pie",
       "gancho": "Cada vez que abres un chat nuevo, Claude se olvida de quién eres.",
       "ganchos": [
         {
-          "tipo": "T7 problema en 2.ª persona (A) · estructura @carlosai_",
+          "tipo": "El que grabó",
           "txt": "Cada vez que abres un chat nuevo, Claude se olvida de quién eres."
         },
         {
@@ -3912,60 +3912,53 @@
       ],
       "escenas": [
         {
-          "t": "0–3 s",
-          "nombre": "Problema",
-          "digo": "Cada vez que abres un chat nuevo, Claude se olvida de quién eres.",
-          "como": "Pantalla dividida desde el cuadro 0. Arriba el chat en blanco y el texto que se vuelve a escribir.",
-          "pantalla": "TÍTULO FIJO: Claude se olvida de ti 🫠 · contador 1 · 2 · 3 vacío"
+          "t": "0–6 s",
+          "nombre": "Promesa",
+          "digo": "Cada vez que abres un chat nuevo, Claude se olvida de quién eres. Deja de ser migajero y te explico cómo solucionarlo en 3 pasos.",
+          "como": "Ya grabado.",
+          "pantalla": "TÍTULO FIJO: Claude se olvida de ti"
         },
         {
-          "t": "3–7 s",
-          "nombre": "No hace falta",
-          "digo": "Y le vuelves a explicar tu negocio. No hace falta: hay tres formas de que se acuerde.",
-          "como": "Arriba: el texto repetido se tacha.",
-          "pantalla": "3 formas de que se acuerde"
-        },
-        {
-          "t": "7–14 s",
+          "t": "6–13 s",
           "nombre": "Uno",
           "digo": "Uno: la memoria. Se activa en ajustes y recuerda lo que le cuentas entre chats. Lo único: mira de vez en cuando qué guardó.",
-          "como": "Arriba: la pantalla de ajustes con la memoria activada.",
-          "pantalla": "1 · Memoria (en ajustes) ✅"
+          "como": "Ya grabado.",
+          "pantalla": "Animación propia arriba"
         },
         {
-          "t": "14–21 s",
+          "t": "13–21 s",
           "nombre": "Dos",
-          "digo": "Dos: un proyecto. Le subes tus archivos e instrucciones una vez y cada chat del proyecto ya los tiene. Lo único: un proyecto por tema.",
-          "como": "Arriba: un proyecto con instrucciones y archivos; se abre un chat dentro y ya sabe del negocio.",
-          "pantalla": "2 · Proyecto: archivos + instrucciones ✅"
+          "digo": "Dos: crea un proyecto. Súbele archivos e instrucciones de lo que tú quieres que recuerde y ya los va a tener en la memoria. Es importante que solo crees un proyecto por tema.",
+          "como": "Ya grabado.",
+          "pantalla": "Animación propia arriba"
         },
         {
-          "t": "21–27 s",
+          "t": "21–29 s",
           "nombre": "Tres",
-          "digo": "Tres: una skill. Le enseñas un trabajo una vez y lo hace igual siempre. Lo único: sirve para lo que repites.",
-          "como": "Arriba: la skill de guiones corriendo.",
-          "pantalla": "3 · Skill: un trabajo, siempre igual ✅"
+          "digo": "Y tres: crea una skill. Esa acción que haces repetitivamente, créala una sola vez con todas las instrucciones y aplícala cada vez que lo necesites.",
+          "como": "Ya grabado.",
+          "pantalla": "Animación propia arriba"
         },
         {
-          "t": "27–30 s",
+          "t": "29–34 s",
           "nombre": "Trampa",
-          "digo": "Y ojo: si le das datos viejos, se acuerda de los viejos. Actualízalo.",
-          "como": "Arriba: una instrucción vieja tachada y la nueva.",
-          "pantalla": "Ojo: actualízalo"
+          "digo": "Y ojo: actualiza la información cada vez que puedas. No quieres que te traiga información del pasado que ya no usas.",
+          "como": "Ya grabado.",
+          "pantalla": "Animación propia arriba"
         },
         {
-          "t": "30–34 s",
-          "nombre": "Cierre espejo + regalo",
-          "digo": "Así, cuando abras un chat nuevo, ya sabe quién eres. Comenta MEMORIA y te mando qué escribirle.",
-          "como": "Arriba: chat nuevo que saluda por el nombre del negocio.",
-          "pantalla": "Comenta MEMORIA 📩"
+          "t": "34–39 s",
+          "nombre": "Regalo",
+          "digo": "Así que, si quieres, te mando el prompt exacto para que Claude nunca se olvide de ti. Escribe la palabra MEMORIA y te lo envío.",
+          "como": "Ya grabado.",
+          "pantalla": "Animación propia arriba"
         }
       ],
-      "textoPantalla": "TÍTULO FIJO: Claude se olvida de ti 🫠 · contador 1·2·3 · 3 formas de que se acuerde · 1 · Memoria (en ajustes) · 2 · Proyecto: archivos + instrucciones · 3 · Skill: un trabajo, siempre igual · Ojo: actualízalo · Comenta MEMORIA",
-      "edicion": "SEGUNDO 1 (5 dic): el chat en blanco con el texto repetido, nunca la cara sola. PLANTILLA: C · T7. HABLADOS 15 DIC: pantalla dividida desde el cuadro 0 (nunca la cara sola ni en círculo). Contador en pantalla vacío desde el cuadro 0 que se llena con ✅ cuando lo digo. Cada punto dice su «lo único». De pie, pecho para arriba. Primera palabra antes de 0,3 s. Arriba: grabaciones de pantalla reales de Claude (memoria en ajustes, un proyecto y la skill de guiones) o, si no se puede, la animación en código. TAPAR datos de clientes. Mitad B de la prueba de cierres (comenta MEMORIA). PRUEBA DE GANCHO: A y B. Máximo 35 s.",
-      "descripcion": "Si cada vez que abres un chat le vuelves a explicar tu negocio a Claude, esto es para ti 🫠\n\nHay 3 formas de que se acuerde de quién eres:\n1. La memoria, que se activa en ajustes.\n2. Un proyecto con tus archivos e instrucciones.\n3. Una skill para los trabajos que repites.\n\nY si algo cambia en tu negocio, actualízalo, o te va a responder con datos viejos.\n\nComenta MEMORIA y te mando qué escribirle en cada una.\n\n#Claude #InteligenciaArtificial #ClaudeAI",
-      "notas": "Hablados nuevos 15 dic 2026 (01-Calendario/radar-semanal/2026-12-15-hablados.md): memoria en ajustes y proyectos según academy.claude.com/tutorials/parametric-memory-and-context y support.claude.com/en/articles/11647753 (15 dic). Antes de grabar, confirmar en la cuenta de Felipe dónde está la memoria en ajustes y grabar esa pantalla real. No se dice en qué planes está cada cosa porque no se verificó. Regalo MEMORIA = PROPUESTA en guiones-virales-dic-2026-regalos.md (en el PC), hasta que Felipe lo apruebe. Grabar #7.",
-      "jornada": 11
+      "textoPantalla": "TÍTULO FIJO: Claude se olvida de ti",
+      "edicion": "EDITADO por Claude el 18 dic 2026. Video final en 02-Contenido/Instagram/Reels/videos hablando/Claude se olvida de ti - 3 pasos/.",
+      "descripcion": "¿Cada vez que abres un chat nuevo le vuelves a explicar a Claude quién eres? Así haces que se acuerde, en 3 pasos 🫠\n\n1. La memoria. Suele venir activada: entra a Ajustes, revisa que esté encendida y mira qué guardó de ti.\n2. Un proyecto por tema, con tus archivos y tus instrucciones.\n3. Una skill para lo que repites. La creas una vez y la usas cuando la necesites.\n\nY cuando algo cambie en tu negocio, actualízalo. Si no, te va a responder con el precio del año pasado.\n\nComenta MEMORIA y te mando qué escribirle en cada paso.\n\n#Claude #InteligenciaArtificial #ClaudeAI",
+      "notas": "18 dic: grabado por Felipe y editado. Gancho y texto quedaron como los dijo. Falta que Felipe lo vea y apruebe el regalo de MEMORIA (propuesta). Nada programado.",
+      "reemplaza": "h-claude-olvida-h15"
     },
     {
       "pilar": "IA para negocios",
@@ -4027,7 +4020,7 @@
       "pilar": "Herramientas de IA",
       "angulo": "",
       "stories": "",
-      "estado": "listo",
+      "estado": "editado",
       "fecha": "",
       "hora": "",
       "links": {
@@ -4037,18 +4030,21 @@
       "metricas": {},
       "etapa": "TOFU",
       "cat": "Tendencia",
-      "id": "nov-astra-63-v2",
+      "id": "nov-astra-63-v3",
       "n": 129,
-      "titulo": "Pantalla dividida · ChatGPT saca tu clave sin ver la pantalla (GPT-6.3 Astra)",
+      "titulo": "Pantalla dividida · ChatGPT descubre la clave de tu celular (GPT-6.3 Astra)",
       "formato": "Hablando a cámara",
-      "jornada": 1,
       "objetivo": "Novedad de la semana en pantalla dividida (pedido de Felipe, 18 dic 2026): arriba el clip de la novedad, abajo Felipe. Edición sencilla: solo pantalla dividida y subtítulos, sin motion graphics. Filtro viral 5/5. Gancho «ya puede» / «no es real» con la cosa a la vista, nunca la noticia contada en tercera persona (los reels de noticias anteriores: Duet 165 de alcance, Higgsfield 100).",
-      "duracion": "~32 s (95 palabras)",
+      "duracion": "41 s",
       "plantilla": "C · El hallazgo",
       "familia": "[Herramienta] ya puede",
       "seg1": "la línea verde siguiendo el dedo y los números de la clave apareciendo uno por uno (toma 01)",
-      "gancho": "ChatGPT puede sacar la clave de tu celular sin ver la pantalla.",
+      "gancho": "ChatGPT ahora puede descubrir la clave de tu celular sin ver la pantalla.",
       "ganchos": [
+        {
+          "tipo": "El que grabó",
+          "txt": "ChatGPT ahora puede descubrir la clave de tu celular sin ver la pantalla."
+        },
         {
           "tipo": "Herramienta ya puede (A) · @sanmunoz.ia 8x",
           "txt": "ChatGPT puede sacar la clave de tu celular sin ver la pantalla."
@@ -4060,59 +4056,59 @@
       ],
       "escenas": [
         {
-          "t": "0–3 s",
+          "t": "0–4 s",
           "nombre": "Promesa",
-          "digo": "ChatGPT puede sacar la clave de tu celular sin ver la pantalla.",
-          "como": "Arriba: toma 01-gancho-dedo-y-numeros: la línea verde sigue el dedo y aparecen 8, 4, 1. Abajo: tú de pie, pecho para arriba.",
+          "digo": "ChatGPT ahora puede descubrir la clave de tu celular sin ver la pantalla.",
+          "como": "Ya grabado.",
           "pantalla": "TÍTULO FIJO: ChatGPT saca tu clave sin ver la pantalla"
         },
         {
-          "t": "3–7 s",
+          "t": "4–10 s",
           "nombre": "Entrega",
-          "digo": "Es GPT-6.3 Astra. Solo mira cómo se mueve tu dedo y adivina los números.",
-          "como": "Arriba: toma 02-sigue-el-dedo: otro video, la línea va con el pulgar. Abajo: tú de pie, pecho para arriba.",
-          "pantalla": "Solo mira cómo se mueve tu dedo"
+          "digo": "Es GPT-6.3 Astra. Solo mira el movimiento de tu dedo y descubre cuáles son los números.",
+          "como": "Ya grabado.",
+          "pantalla": "Solo subtítulos"
         },
         {
-          "t": "7–12 s",
+          "t": "10–19 s",
           "nombre": "Escalada",
-          "digo": "En esta prueba usaron 5 videos. En 4 la sacó en 10 intentos o menos, y esta, al primer intento.",
-          "como": "Arriba: toma 03-marcador-4-de-5 (congelar si hace falta) y luego toma 04-al-primer-intento-8419, justo en «y esta, al primer intento». Abajo: tú de pie, pecho para arriba.",
-          "pantalla": "4 de 5 claves · Esta, al primer intento"
+          "digo": "En esta prueba hicieron 5 videos: en 4 lo descubrió en 10 intentos o menos, y en este lo descubrió a la primera. Es una locura.",
+          "como": "Ya grabado.",
+          "pantalla": "Solo subtítulos"
         },
         {
-          "t": "12–17 s",
+          "t": "19–26 s",
           "nombre": "Escalada",
-          "digo": "Con un lápiz hace lo mismo: ve la mano moviéndose y saca la frase.",
-          "como": "Arriba: toma 05-lapiz-saca-la-frase: el lápiz y la frase que se arma sola. Abajo: tú de pie, pecho para arriba.",
-          "pantalla": "Y con un lápiz, igual"
+          "digo": "Con un lápiz hace exactamente lo mismo: ve el movimiento de tu mano, lo sigue y descubre cuál es la frase que estás escribiendo.",
+          "como": "Ya grabado.",
+          "pantalla": "Solo subtítulos"
         },
         {
-          "t": "17–26 s",
+          "t": "26–35 s",
           "nombre": "Giro",
-          "digo": "Ahora anda rodando este otro, donde lee palabras en el reflejo de tu ojo. Ese tiene trampa: pusieron la letra gigante en la pantalla.",
-          "como": "Arriba: toma 06-reflejo-en-el-ojo: el ojo en grande y las palabras CORE, CAVE, LATE. Abajo: tú de pie, pecho para arriba.",
-          "pantalla": "¿En el reflejo del ojo? Tiene trampa"
+          "digo": "Ahora anda rodando este otro, donde lee las palabras en el reflejo de tu ojo. Este tiene trampa: pusieron las letras en una pantalla gigante para hacer la prueba.",
+          "como": "Ya grabado.",
+          "pantalla": "Solo subtítulos"
         },
         {
-          "t": "26–31 s",
+          "t": "35–41 s",
           "nombre": "Cierre",
-          "digo": "Mándaselo a quien desbloquea el celular delante de todo el mundo.",
-          "como": "Arriba: toma 07-cierre-otra-clave: el último video, la línea sigue el dedo. Abajo: tú de pie, pecho para arriba.",
-          "pantalla": "Mándaselo a quien desbloquea el celular delante de todos"
+          "digo": "Así que ahora ten más cuidado donde desbloqueas tu celular, y mándaselo a esa persona tóxica que quiere descubrir la clave del celular de su pareja.",
+          "como": "Ya grabado.",
+          "pantalla": "Solo subtítulos"
         }
       ],
-      "textoPantalla": "TÍTULO FIJO: ChatGPT saca tu clave sin ver la pantalla · Solo mira cómo se mueve tu dedo · 4 de 5 claves · Esta, al primer intento · Y con un lápiz, igual · ¿En el reflejo del ojo? Tiene trampa · Mándaselo a quien desbloquea el celular delante de todos",
-      "edicion": "SEGUNDO 1 (5 dic): la línea verde siguiendo el dedo y los números de la clave apareciendo (toma 01). PLANTILLA: C · El hallazgo, con giro al final (el video del ojo tiene trampa). RETENCIÓN: título fijo «ChatGPT saca tu clave sin ver la pantalla» desde el cuadro 0 hasta el s3 o más; de pie, pecho para arriba; máximo 35 s. EDICIÓN SENCILLA (pedido de Felipe): pantalla dividida (clip arriba, Felipe abajo, nunca la cara en círculo) + subtítulos, sin motion graphics. TOMAS LISTAS: 02-Contenido/Instagram/Reels/novedades-dic-2026/astra-6-3/tomas-elegidas/ (01 a 07, ya cortadas y sin audio, en el orden del guion). Van arriba en ese orden; estira o recorta cada una al largo de la frase. Son 16:9: recortar al centro, lo importante está en el medio. Crédito pequeño dentro de la zona segura (nada arriba de y 205 ni debajo de 1600): «Video: @Intelligence_ai / Ev Marusenko / ABV». AUDIO: tu voz; debajo, \"Love Me\" (JMSN) instrumental bajita. PORTADA: el cuadro de la toma 04 con 8 4 1 9 completo y el título fijo encima, centrado.",
-      "descripcion": "ChatGPT ya puede adivinar la clave de tu celular sin ver la pantalla, solo mirando cómo mueves el dedo 👀\n\nEn una prueba de Intelligence con GPT-6.3 Astra, el modelo nuevo de OpenAI, usaron 5 videos con la pantalla tapada. En 4 sacó la clave en 10 intentos o menos, y una la acertó a la primera. Con un lápiz pasa algo parecido: viendo solo la mano, saca la frase escrita.\n\nEl video que anda rodando de la clave leída en el reflejo del ojo es otra cosa: para grabarlo pusieron la letra de la pantalla gigante, y nadie lo ha logrado con letra normal. Con la inteligencia artificial conviene separar lo que ya se puede de lo que es puro show.\n\nVideos: @Intelligence_ai, Ev Marusenko y ABV.\n\n#ChatGPT #InteligenciaArtificial #OpenAI #Privacidad",
-      "notas": "18 dic (noche): rehecho con los videos de X que pasó Felipe (la prueba de la clave de Intelligence y el reflejo en el ojo de Ev Marusenko). Guion, fuentes y tomas en 02-Contenido/Instagram/Reels/novedades-dic-2026/astra-6-3/. Sin fecha: se asigna cuando llegue el video editado.",
-      "reemplaza": "nov-astra-63"
+      "textoPantalla": "TÍTULO FIJO: ChatGPT saca tu clave sin ver la pantalla",
+      "edicion": "EDITADO por Claude el 18 dic 2026. Video final en 02-Contenido/Instagram/Reels/videos hablando/ChatGPT descubre la clave de tu celular - Astra/.",
+      "descripcion": "ChatGPT ahora puede descubrir la clave de tu celular sin ver la pantalla: le basta con mirar cómo mueves el dedo 👀\n\nEn una prueba de Intelligence con GPT-6.3 Astra, el modelo nuevo de OpenAI, usaron 5 videos con la pantalla tapada. En 4 descubrió la clave en 10 intentos o menos, y una la acertó a la primera. Con un lápiz hace algo parecido: ve la mano moviéndose y saca la frase.\n\nEl video del reflejo en el ojo tiene trampa. Para grabarlo agrandaron muchísimo las letras de la pantalla, y no encontré a nadie que lo haya repetido con letra normal.\n\nAsí que fíjate quién te está grabando cuando desbloqueas el celular 😅 Y mándaselo a esa persona tóxica que ya sabes.\n\nVideos: @Intelligence_ai, ABV y Ev Marusenko.\n\n#ChatGPT #InteligenciaArtificial #OpenAI #Privacidad",
+      "notas": "18 dic: grabado por Felipe y editado. Gancho y texto quedaron como los dijo. Falta que Felipe lo vea. Nada programado.",
+      "reemplaza": "nov-astra-63-v2"
     },
     {
       "pilar": "Herramientas de IA",
       "angulo": "",
       "stories": "",
-      "estado": "listo",
+      "estado": "editado",
       "fecha": "",
       "hora": "",
       "links": {
@@ -4122,18 +4118,21 @@
       "metricas": {},
       "etapa": "TOFU",
       "cat": "Tendencia",
-      "id": "nov-skydive",
+      "id": "nov-skydive-v2",
       "n": 130,
-      "titulo": "Pantalla dividida · ChatGPT ya maneja tu computador (Skydive)",
+      "titulo": "Pantalla dividida · ChatGPT sin tocar el mouse (Skydive)",
       "formato": "Hablando a cámara",
-      "jornada": 2,
       "objetivo": "Novedad de la semana en pantalla dividida (pedido de Felipe, 18 dic 2026): arriba el clip de la novedad, abajo Felipe. Edición sencilla: solo pantalla dividida y subtítulos, sin motion graphics. Filtro viral 5/5. Gancho «ya puede» / «no es real» con la cosa a la vista, nunca la noticia contada en tercera persona (los reels de noticias anteriores: Duet 165 de alcance, Higgsfield 100).",
-      "duracion": "~33 s (98 palabras)",
+      "duracion": "29 s",
       "plantilla": "C · El hallazgo",
       "familia": "[Herramienta] ya puede",
       "seg1": "la agenda reorganizándose sola en la pantalla, con el cursor moviéndose (video \"Meet Skydive\")",
-      "gancho": "Le hablas a ChatGPT y él maneja tu computador.",
+      "gancho": "Ahora ya ni tienes que tocar el mouse para manejar ChatGPT.",
       "ganchos": [
+        {
+          "tipo": "El que grabó",
+          "txt": "Ahora ya ni tienes que tocar el mouse para manejar ChatGPT."
+        },
         {
           "tipo": "Herramienta ya puede (A) · @sanmunoz.ia 8x",
           "txt": "Le hablas a ChatGPT y él maneja tu computador."
@@ -4147,56 +4146,57 @@
         {
           "t": "0–3 s",
           "nombre": "Promesa",
-          "digo": "Le hablas a ChatGPT y él maneja tu computador.",
-          "como": "Arriba: Meet Skydive, 0:12-0:16: la agenda con el cursor. Abajo: tú de pie, pecho para arriba.",
-          "pantalla": "TÍTULO FIJO: ChatGPT ya maneja tu computador"
+          "digo": "Ahora ya ni tienes que tocar el mouse para manejar ChatGPT.",
+          "como": "Ya grabado.",
+          "pantalla": "TÍTULO FIJO: Maneja ChatGPT sin tocar el mouse"
         },
         {
-          "t": "3–9 s",
+          "t": "3–8 s",
           "nombre": "Entrega",
-          "digo": "Se llama Skydive. Aquí le pidió ordenar la agenda y lo hizo solo, mientras él estaba en la cocina.",
-          "como": "Arriba: Meet Skydive, 0:05-0:12: él en la cocina y el portátil trabajando. Abajo: tú de pie, pecho para arriba.",
-          "pantalla": "Le pidió ordenar la agenda"
+          "digo": "Se llama Skydive. Aquí le pidió ordenar la agenda y lo hizo solo mientras él estaba en la cocina.",
+          "como": "Ya grabado.",
+          "pantalla": "Solo subtítulos"
         },
         {
-          "t": "9–14 s",
+          "t": "8–13 s",
           "nombre": "Escalada",
-          "digo": "Le pidieron jugar 2048 y jugó. Le pidieron dibujar un reloj y lo dibujó.",
-          "como": "Arriba: Transmisión, 2:30 (2048) y 8:30-10:30 (el reloj). Abajo: tú de pie, pecho para arriba.",
-          "pantalla": "Juega, dibuja, escribe correos"
+          "digo": "Le pidieron jugar 2048 y lo jugó perfecto. Le pidieron dibujar un reloj y lo hizo.",
+          "como": "Ya grabado.",
+          "pantalla": "Solo subtítulos"
         },
         {
-          "t": "14–20 s",
+          "t": "13–18 s",
           "nombre": "Escalada",
-          "digo": "Y lo más bonito: dos personas con discapacidad editaron un video juntas, solo hablándole.",
-          "como": "Arriba: Transmisión, 13:30-14:00: la edición de video. Abajo: tú de pie, pecho para arriba.",
-          "pantalla": "Editaron un video solo hablándole"
+          "digo": "Y lo más bonito: dos personas con discapacidad editaron un video solo por voz.",
+          "como": "Ya grabado.",
+          "pantalla": "Solo subtítulos"
         },
         {
-          "t": "20–26 s",
+          "t": "18–24 s",
           "nombre": "Escalada",
-          "digo": "OpenAI dice que es 17 veces más rápido que lo que había. Y antes de enviar un mensaje o borrar algo, te pregunta.",
-          "como": "Arriba: Transmisión, 5:00-6:00: el diagrama armándose. Abajo: tú de pie, pecho para arriba.",
-          "pantalla": "17 veces más rápido (según OpenAI) · te pregunta antes de enviar o borrar"
+          "digo": "OpenAI dice que es 17 veces más rápido de lo que había. Y antes de enviar un mensaje o borrar algo, te pregunta.",
+          "como": "Ya grabado.",
+          "pantalla": "Solo subtítulos"
         },
         {
-          "t": "26–31 s",
+          "t": "24–29 s",
           "nombre": "Cierre",
-          "digo": "Por ahora es solo en Mac y en el plan Pro. ¿Qué le pondrías a hacer a ti primero?",
-          "como": "Arriba: Tú (o el reloj terminado). Abajo: tú de pie, pecho para arriba.",
-          "pantalla": "Por ahora: Mac y plan Pro · ¿Qué le pondrías a hacer?"
+          "digo": "Por ahora solo se puede en Mac y en el plan Pro. ¿Tú qué le pondrías a hacer primero?",
+          "como": "Ya grabado.",
+          "pantalla": "Solo subtítulos"
         }
       ],
-      "textoPantalla": "TÍTULO FIJO: ChatGPT ya maneja tu computador · Le pidió ordenar la agenda · Juega, dibuja, escribe correos · Editaron un video solo hablándole · 17 veces más rápido (según OpenAI) · te pregunta antes de enviar o borrar · Por ahora: Mac y plan Pro · ¿Qué le pondrías a hacer?",
-      "edicion": "SEGUNDO 1 (5 dic): la agenda reorganizándose sola en la pantalla, con el cursor moviéndose (video \"Meet Skydive\"). PLANTILLA: C · El hallazgo. RETENCIÓN: título fijo «ChatGPT ya maneja tu computador» desde el cuadro 0 hasta el s3 o más; de pie, pecho para arriba; máximo 35 s. EDICIÓN SENCILLA (pedido de Felipe): pantalla dividida (clip arriba, Felipe abajo, nunca la cara en círculo) + subtítulos, sin motion graphics. Crédito pequeño del video dentro de la zona segura (nada arriba de y 205 ni debajo de 1600). AUDIO: Tu voz. Debajo, \"Love Me\" (JMSN) instrumental bajita. Los clips van sin su audio. PORTADA: La agenda con el cursor a mitad de movimiento y el título fijo encima, centrado. CLIPS (carpeta 02-Contenido/Instagram/Reels/novedades-dic-2026/skydive/clips-fuente, minutos aproximados): - OpenAI, \"Meet Skydive in ChatGPT\" (2:19): agenda, cocina, cuaderno a la cámara (0:21), código y figuras 3D (1:38-2:00)\n- OpenAI, \"Introducing Skydive in ChatGPT…\" (transmisión, 23 min): 2048 (~2:30), correo (~3:30-4:30), diagrama (~5:00-6:00), videollamada (~7:00-7:30), reloj (~8:30-10:30), edición de video (~13:00-14:00)\n- SAMTIME, \"OpenAI Skydive is Terrifying\": de respaldo (usa partes de la transmisión)\n- Minutos aproximados (hojas de cuadros cada 30 s). Crédito en pantalla, letra pequeña: \"Video: OpenAI\".",
-      "descripcion": "ChatGPT ya puede manejar tu computador mientras le hablas, y se llama Skydive 🖱️\n\nOpenAI lo lanzó el 14 de diciembre en la app de ChatGPT para Mac. Ve tu pantalla, mueve el cursor, escribe y edita archivos mientras le dices lo que quieres, por voz o por texto. En las demos ordena una agenda, juega 2048, escribe correos y hasta ayudó a dos personas con discapacidad a editar un video juntas.\n\nOpenAI dice que es 17 veces más rápido que el uso de computador que tenía antes, y que se detiene a preguntarte antes de enviar un mensaje o borrar archivos. Por ahora está en el plan Pro; la versión para Windows viene en camino.\n\n¿Qué tarea de tu computador le pasarías primero? Te leo 👇\n\nVideos: OpenAI.\n\n#ChatGPT #InteligenciaArtificial #OpenAI #Productividad",
-      "notas": "Guion completo, fuentes verificadas el 18 dic 2026 y clips en 02-Contenido/Instagram/Reels/novedades-dic-2026/skydive/. Sin fecha: se asigna cuando llegue el video editado (urgente, la novedad pierde fuerza rápido)."
+      "textoPantalla": "TÍTULO FIJO: Maneja ChatGPT sin tocar el mouse",
+      "edicion": "EDITADO por Claude el 18 dic 2026. Video final en 02-Contenido/Instagram/Reels/videos hablando/ChatGPT sin tocar el mouse - Skydive/.",
+      "descripcion": "Ya puedes manejar ChatGPT sin tocar el mouse: le hablas y él mueve tu computador. Se llama Skydive 🖱️\n\nOpenAI lo lanzó el 14 de diciembre en la app de ChatGPT para Mac. Ve tu pantalla, mueve el cursor y escribe mientras le dices lo que quieres. En las demos ordena una agenda, juega 2048 y dibuja un reloj. La que más me gustó: dos personas con discapacidad editaron un video solo hablándole.\n\nOpenAI dice que es 17 veces más rápido que lo que tenía antes, y que te pregunta antes de enviar un mensaje o borrar algo. Por ahora está en Mac y en el plan Pro.\n\n¿Qué le pondrías a hacer primero? Te leo 👇\n\nVideos: OpenAI.\n\n#ChatGPT #InteligenciaArtificial #OpenAI #Productividad",
+      "notas": "18 dic: grabado por Felipe y editado. Gancho y texto quedaron como los dijo. Falta que Felipe lo vea. Nada programado.",
+      "reemplaza": "nov-skydive"
     },
     {
       "pilar": "Herramientas de IA",
       "angulo": "",
       "stories": "",
-      "estado": "listo",
+      "estado": "editado",
       "fecha": "",
       "hora": "",
       "links": {
@@ -4206,18 +4206,21 @@
       "metricas": {},
       "etapa": "TOFU",
       "cat": "Tendencia",
-      "id": "nov-kling-45-v2",
+      "id": "nov-kling-45-v3",
       "n": 131,
-      "titulo": "Pantalla dividida · Esta pelea de anime no la dibujó nadie (Kling 4.5)",
+      "titulo": "Pantalla dividida · Esta pelea de anime nadie la dibujó (Kling 4.5)",
       "formato": "Hablando a cámara",
-      "jornada": 3,
       "objetivo": "Novedad de la semana en pantalla dividida (pedido de Felipe, 18 dic 2026): arriba el clip de la novedad, abajo Felipe. Edición sencilla: solo pantalla dividida y subtítulos, sin motion graphics. Filtro viral 5/5. Gancho «ya puede» / «no es real» con la cosa a la vista, nunca la noticia contada en tercera persona (los reels de noticias anteriores: Duet 165 de alcance, Higgsfield 100).",
-      "duracion": "~33 s (100 palabras)",
+      "duracion": "38 s",
       "plantilla": "C · El hallazgo",
       "familia": "T6",
       "seg1": "el anillo de fuego y la serpiente de llamas con ojos verdes (Dumbledore contra Voldemort, toma 01)",
-      "gancho": "Esta pelea de anime no la dibujó nadie.",
+      "gancho": "La inteligencia artificial pone en juego el trabajo de los ilustradores. Esta pelea de anime nadie la dibujó.",
       "ganchos": [
+        {
+          "tipo": "El que grabó",
+          "txt": "La inteligencia artificial pone en juego el trabajo de los ilustradores. Esta pelea de anime nadie la dibujó."
+        },
         {
           "tipo": "T6 Lo inesperado (A) · como la vaca, 44 %",
           "txt": "Esta pelea de anime no la dibujó nadie."
@@ -4229,59 +4232,59 @@
       ],
       "escenas": [
         {
-          "t": "0–3 s",
+          "t": "0–4 s",
           "nombre": "Promesa",
-          "digo": "Esta pelea de anime no la dibujó nadie.",
-          "como": "Arriba: toma 01-gancho-fuego-y-serpiente: el anillo de fuego, Dumbledore lanza la llama y salen los ojos verdes. Abajo: tú de pie, pecho para arriba.",
-          "pantalla": "TÍTULO FIJO: Esta pelea de anime la hizo una IA"
+          "digo": "La inteligencia artificial pone en juego el trabajo de los ilustradores.",
+          "como": "Ya grabado.",
+          "pantalla": "TÍTULO FIJO: Esta pelea de anime nadie la dibujó"
         },
         {
-          "t": "3–8 s",
+          "t": "4–11 s",
           "nombre": "Entrega",
-          "digo": "La hizo un creador con inteligencia artificial y ya va por casi 1,8 millones de vistas.",
-          "como": "Arriba: toma 02-dragon-de-agua: la ola se vuelve dragón y encierra a Voldemort. Abajo: tú de pie, pecho para arriba.",
-          "pantalla": "Casi 1,8 millones de vistas"
+          "digo": "Esta pelea de anime nadie la dibujó. Lo hizo un creador con inteligencia artificial y ya casi tiene 1,8 millones de visitas.",
+          "como": "Ya grabado.",
+          "pantalla": "Solo subtítulos"
         },
         {
-          "t": "8–14 s",
+          "t": "11–18 s",
           "nombre": "Escalada",
-          "digo": "La herramienta del momento para esto es Kling 4.5. Saca hasta 45 segundos de una sola vez.",
-          "como": "Arriba: toma 03-contador-45-segundos: «45 seconds straight» con el contador hasta 00:45. Abajo: tú de pie, pecho para arriba.",
-          "pantalla": "Kling 4.5 · 45 segundos de una vez"
+          "digo": "La herramienta del momento para esto es Kling 4.5. Saca hasta 45 segundos de video de una sola vez.",
+          "como": "Ya grabado.",
+          "pantalla": "Solo subtítulos"
         },
         {
-          "t": "14–19 s",
+          "t": "18–23 s",
           "nombre": "Escalada",
-          "digo": "Antes el personaje cambiaba de cara a mitad de la pelea. Aquí casi siempre aguanta.",
-          "como": "Arriba: toma 04-mismo-personaje-en-cada-toma: «Character consistency». Abajo: tú de pie, pecho para arriba.",
-          "pantalla": "Ya no le cambia la cara"
+          "digo": "Antes el personaje cambiaba de cara a la mitad de la pelea. Aquí aguanta.",
+          "como": "Ya grabado.",
+          "pantalla": "Solo subtítulos"
         },
         {
-          "t": "19–25 s",
+          "t": "23–28 s",
           "nombre": "Escalada",
-          "digo": "Y mira esto: le pasaron páginas de manga, ChatGPT las leyó y Kling las volvió anime.",
-          "como": "Arriba: toma 05-manga-abajo-anime-arriba: la página de manga abajo y la escena animada arriba (casi cuadrada, cabe sin recortar). Abajo: tú de pie, pecho para arriba.",
-          "pantalla": "Le das un manga y te lo anima"
+          "digo": "Y mira esto: le pasaron páginas de manga, ChatGPT lo leyó y Kling lo convirtió en anime.",
+          "como": "Ya grabado.",
+          "pantalla": "Solo subtítulos"
         },
         {
-          "t": "25–33 s",
+          "t": "28–38 s",
           "nombre": "Cierre",
-          "digo": "El truco: describe al personaje como una ficha de dibujo y parte la pelea en tomas de 2 a 4 segundos. Guárdalo para cuando hagas la tuya.",
-          "como": "Arriba: toma 06-cierre-fenix: el fénix dorado, Dumbledore de pie y Fawkes en el oro. Abajo: tú de pie, pecho para arriba.",
-          "pantalla": "El truco: ficha del personaje + tomas de 2 a 4 s"
+          "digo": "El truco: describe el personaje y crea una ficha de dibujo, y parte la pelea en tomas de 2 a 4 segundos. Así que guárdalo para cuando hagas la tuya.",
+          "como": "Ya grabado.",
+          "pantalla": "Solo subtítulos"
         }
       ],
-      "textoPantalla": "TÍTULO FIJO: Esta pelea de anime la hizo una IA · Casi 1,8 millones de vistas · Kling 4.5 · 45 segundos de una vez · Ya no le cambia la cara · Le das un manga y te lo anima · El truco: ficha del personaje + tomas de 2 a 4 s",
-      "edicion": "SEGUNDO 1 (5 dic): el anillo de fuego y la serpiente de llamas con ojos verdes (toma 01). Si se graba el gancho B, arranca con la toma B-gancho-manga. PLANTILLA: C · El hallazgo. RETENCIÓN: título fijo «Esta pelea de anime la hizo una IA» desde el cuadro 0 hasta el s3 o más; de pie, pecho para arriba; máximo 35 s. EDICIÓN SENCILLA (pedido de Felipe): pantalla dividida (clip arriba, Felipe abajo, nunca la cara en círculo) + subtítulos, sin motion graphics. TOMAS LISTAS: 02-Contenido/Instagram/Reels/novedades-dic-2026/kling-4-5/tomas-elegidas/ (01 a 06 y B, ya cortadas y sin audio, en el orden del guion). Van arriba en ese orden; estira o recorta cada una al largo de la frase. La 05 es casi cuadrada; las demás son 16:9 con lo importante al centro. Los letreros en inglés del anuncio de Kling se pueden dejar. Crédito pequeño dentro de la zona segura (nada arriba de y 205 ni debajo de 1600): «Video: @lansenai / Higgsfield / @madmadhere». AUDIO: tu voz; debajo, \"Love Me\" (JMSN) instrumental bajita. PORTADA: toma 01, el cuadro de la serpiente de fuego con los ojos verdes y el título fijo encima, centrado.",
-      "descripcion": "Esta pelea de anime la hizo un creador con inteligencia artificial, y ya va por casi 1,8 millones de vistas en X ⚔️\n\nLa herramienta del momento para este tipo de video es Kling 4.5, que salió esta semana en versión de prueba. Genera hasta 45 segundos de una sola vez y tiene un modo borrador en 480p para probar ideas antes de sacar la versión en 1080p. Ya hay quien le pasa páginas de manga a ChatGPT y deja que Kling las anime.\n\nEl truco que están usando los creadores para que el personaje no cambie de cara: describirlo como una ficha de dibujo y partir la pelea en tomas de 2 a 4 segundos. Guárdalo para tu primer video de anime con IA.\n\nVideos: @lansenai, Higgsfield y @madmadhere (X).\n\n#InteligenciaArtificial #AnimeIA #Kling #VideoConIA",
-      "notas": "18 dic (noche): rehecho con los videos de X que pasó Felipe (Dumbledore contra Voldemort de @lansenai, el anuncio de Kling 4.5 y el manga a anime de @madmadhere). El de Dumbledore no dice con qué herramienta se hizo: por eso no se atribuye a Kling. Son personajes de Warner Bros.; si prefieres no usarlos, graba el gancho B. Guion, fuentes y tomas en 02-Contenido/Instagram/Reels/novedades-dic-2026/kling-4-5/. Sin fecha: se asigna cuando llegue el video editado.",
-      "reemplaza": "nov-kling-45"
+      "textoPantalla": "TÍTULO FIJO: Esta pelea de anime nadie la dibujó",
+      "edicion": "EDITADO por Claude el 18 dic 2026. Video final en 02-Contenido/Instagram/Reels/videos hablando/Esta pelea de anime nadie la dibujó - Kling/.",
+      "descripcion": "Esta pelea de anime nadie la dibujó: la hizo un creador con inteligencia artificial y ya casi tiene 1,8 millones de vistas en X ⚔️\n\nLa herramienta del momento para este tipo de video es Kling 4.5, que salió esta semana en versión de prueba y saca hasta 45 segundos de una sola vez. También hay quien le pasa páginas de manga a ChatGPT y deja que Kling las convierta en anime.\n\nEl truco para que el personaje no cambie de cara: descríbelo, hazle una ficha de dibujo y parte la pelea en tomas de 2 a 4 segundos. Todavía falla a veces, sobre todo con personajes enmascarados.\n\nGuárdalo para cuando hagas la tuya.\n\nVideos: @lansenai, Higgsfield, @madmadhere y Julz Cea.\n\n#InteligenciaArtificial #AnimeIA #Kling #VideoConIA",
+      "notas": "18 dic: grabado por Felipe y editado. Gancho y texto quedaron como los dijo. Falta que Felipe lo vea. Nada programado.",
+      "reemplaza": "nov-kling-45-v2"
     },
     {
       "pilar": "Herramientas de IA",
       "angulo": "",
       "stories": "",
-      "estado": "listo",
+      "estado": "editado",
       "fecha": "",
       "hora": "",
       "links": {
@@ -4291,18 +4294,21 @@
       "metricas": {},
       "etapa": "TOFU",
       "cat": "Tendencia",
-      "id": "nov-muse-video-2",
+      "id": "nov-muse-video-2-v2",
       "n": 132,
       "titulo": "Pantalla dividida · Ninguna de estas personas existe (Muse Video 2)",
       "formato": "Hablando a cámara",
-      "jornada": 4,
       "objetivo": "Novedad de la semana en pantalla dividida (pedido de Felipe, 18 dic 2026): arriba el clip de la novedad, abajo Felipe. Edición sencilla: solo pantalla dividida y subtítulos, sin motion graphics. Filtro viral 5/5. Gancho «ya puede» / «no es real» con la cosa a la vista, nunca la noticia contada en tercera persona (los reels de noticias anteriores: Duet 165 de alcance, Higgsfield 100).",
-      "duracion": "~31 s (94 palabras)",
+      "duracion": "33 s",
       "plantilla": "C · El hallazgo",
       "familia": "T6",
       "seg1": "las dos chicas con la guitarra (Dan Kieft, ~3:00, marcado \"Muse Video 2, Realism\")",
-      "gancho": "Ninguna de estas dos personas existe.",
+      "gancho": "Ninguna de estas personas existe. Meta ya hace videos con IA que hablan y cantan.",
       "ganchos": [
+        {
+          "tipo": "El que grabó",
+          "txt": "Ninguna de estas personas existe. Meta ya hace videos con IA que hablan y cantan."
+        },
         {
           "tipo": "T6 Lo inesperado (A) · como la vaca, 44 %",
           "txt": "Ninguna de estas dos personas existe."
@@ -4314,52 +4320,53 @@
       ],
       "escenas": [
         {
-          "t": "0–3 s",
+          "t": "0–4 s",
           "nombre": "Promesa",
-          "digo": "Ninguna de estas dos personas existe.",
-          "como": "Arriba: Dan Kieft, ~3:00-3:05: las chicas con la guitarra. Abajo: tú de pie, pecho para arriba.",
+          "digo": "Ninguna de estas personas existe. Meta ya hace videos con IA que hablan y cantan.",
+          "como": "Ya grabado.",
           "pantalla": "TÍTULO FIJO: Ninguna de estas personas existe"
         },
         {
-          "t": "3–8 s",
+          "t": "4–10 s",
           "nombre": "Entrega",
-          "digo": "Lo hizo Muse Video 2, el modelo de video nuevo de Meta. Y lo que oyes también lo hizo la IA.",
-          "como": "Arriba: Dan Kieft, ~3:05-3:15: siguen cantando (dejar sonar 1-2 s del clip). Abajo: tú de pie, pecho para arriba.",
-          "pantalla": "Muse Video 2 · de Meta · el audio también es IA"
+          "digo": "Lo hizo Muse Video 2, el modelo nuevo de video de Meta, y lo que oyes también lo hizo la IA.",
+          "como": "Ya grabado.",
+          "pantalla": "Solo subtítulos"
         },
         {
-          "t": "8–14 s",
+          "t": "10–16 s",
           "nombre": "Escalada",
-          "digo": "Le escribes la escena y te devuelve el video con voces, diálogo y sonido, de 4 a 30 segundos.",
-          "como": "Arriba: Higgsfield, ~3:50-4:30: la escena en el metro con diálogo. Abajo: tú de pie, pecho para arriba.",
-          "pantalla": "Voces y diálogo · de 4 a 30 s"
+          "digo": "Le describes la escena y lo que quieres y te la devuelve con voces, diálogo y sonido, de 4 a 30 segundos.",
+          "como": "Ya grabado.",
+          "pantalla": "Solo subtítulos"
         },
         {
-          "t": "14–20 s",
+          "t": "16–22 s",
           "nombre": "Escalada",
-          "digo": "Desde el 16 de diciembre se puede usar en Higgsfield, y en la tabla de votos de Higgsfield quedó de primero.",
-          "como": "Arriba: Higgsfield, ~2:05 (parkour) y ~2:50-3:10 (pelea en el desierto). Abajo: tú de pie, pecho para arriba.",
-          "pantalla": "Ya está en Higgsfield"
+          "digo": "Desde el 16 de diciembre ya lo puedes usar en Higgsfield, y en la tabla de votos de Higgsfield sale de primero.",
+          "como": "Ya grabado.",
+          "pantalla": "Solo subtítulos"
         },
         {
-          "t": "20–26 s",
+          "t": "22–26 s",
           "nombre": "Escalada",
-          "digo": "Y si algo no te gusta, lo editas o lo alargas sin empezar de cero.",
-          "como": "Arriba: Dan Kieft, ~4:30: la escena de la cachetada y la risa. Abajo: tú de pie, pecho para arriba.",
-          "pantalla": "Lo editas o lo alargas"
+          "digo": "Y si algo no te gusta, lo editas, lo alargas y no tienes que empezar de cero.",
+          "como": "Ya grabado.",
+          "pantalla": "Solo subtítulos"
         },
         {
-          "t": "26–30 s",
+          "t": "26–33 s",
           "nombre": "Cierre",
-          "digo": "Mándaselo a quien todavía se cree todo lo que ve en Facebook.",
-          "como": "Arriba: Dan Kieft, ~4:50: el monstruo. Abajo: tú de pie, pecho para arriba.",
-          "pantalla": "Mándaselo a quien se cree todo lo que ve"
+          "digo": "Así que mándaselo a esas personas que se creen todo lo que ven en Facebook. Y si quieres mantenerte actualizado en lo nuevo de inteligencia artificial, sígueme.",
+          "como": "Ya grabado.",
+          "pantalla": "Solo subtítulos"
         }
       ],
-      "textoPantalla": "TÍTULO FIJO: Ninguna de estas personas existe · Muse Video 2 · de Meta · el audio también es IA · Voces y diálogo · de 4 a 30 s · Ya está en Higgsfield · Lo editas o lo alargas · Mándaselo a quien se cree todo lo que ve",
-      "edicion": "SEGUNDO 1 (5 dic): las dos chicas con la guitarra (Dan Kieft, ~3:00, marcado \"Muse Video 2, Realism\"). PLANTILLA: C · El hallazgo. RETENCIÓN: título fijo «Ninguna de estas personas existe» desde el cuadro 0 hasta el s3 o más; de pie, pecho para arriba; máximo 35 s. EDICIÓN SENCILLA (pedido de Felipe): pantalla dividida (clip arriba, Felipe abajo, nunca la cara en círculo) + subtítulos, sin motion graphics. Crédito pequeño del video dentro de la zona segura (nada arriba de y 205 ni debajo de 1600). AUDIO: Tu voz. En el segundo 3-5, bajar \"Love Me\" (JMSN) y dejar sonar 1-2 s del canto del clip: es la prueba de que el audio también es IA. El resto, clips sin su audio y \"Love Me\" bajita. PORTADA: Las dos chicas con la guitarra y el título fijo encima, centrado. CLIPS (carpeta 02-Contenido/Instagram/Reels/novedades-dic-2026/muse-video-2/clips-fuente, minutos aproximados): - Dan Kieft, \"Meta Muse Video 2 Makes The Most Realistic AI Video…\" (primeros 6 min): usar solo los planos marcados \"Muse Video 2\" (hay comparaciones con Seedance)\n- Higgsfield AI, \"Is Meta's New AI Video Model a Game Changer?\" (primeros 7 min): usar solo los ejemplos generados, no al presentador\n- Minutos aproximados (hojas de cuadros cada 18-21 s). Crédito en pantalla, letra pequeña: \"Video: Dan Kieft / Higgsfield\".",
-      "descripcion": "Ninguna de estas personas existe: el video, las voces y la canción los hizo una inteligencia artificial 🎸\n\nEs Muse Video 2, el modelo de video nuevo de Meta, que se puede usar en Higgsfield desde el 16 de diciembre. Hace clips de 4 a 30 segundos con el audio incluido (voces, diálogo y sonido) a partir de texto o de referencias, y después se pueden editar o alargar.\n\nEn la tabla de votos de Higgsfield quedó primero en actuación. Ojo: es la tabla de la misma plataforma que lo vende.\n\nMándaselo a quien todavía se cree todo lo que ve en redes 👀\n\nVideos: Dan Kieft y Higgsfield AI (YouTube).\n\n#InteligenciaArtificial #VideoConIA #Meta #Higgsfield",
-      "notas": "Guion completo, fuentes verificadas el 18 dic 2026 y clips en 02-Contenido/Instagram/Reels/novedades-dic-2026/muse-video-2/. Sin fecha: se asigna cuando llegue el video editado (urgente, la novedad pierde fuerza rápido)."
+      "textoPantalla": "TÍTULO FIJO: Ninguna de estas personas existe",
+      "edicion": "EDITADO por Claude el 18 dic 2026. Video final en 02-Contenido/Instagram/Reels/videos hablando/Ninguna de estas personas existe - Muse Video 2/.",
+      "descripcion": "Ninguna de estas personas existe: el video, las voces y la canción los hizo una inteligencia artificial 🎸\n\nEs Muse Video 2, el modelo nuevo de video de Meta, que se puede usar en Higgsfield desde el 16 de diciembre. Le describes la escena y te la devuelve con diálogo y sonido, de 4 a 30 segundos. Si algo no te gusta, lo editas o lo alargas sin empezar de cero.\n\nEn la tabla de votos de Higgsfield sale de primero. Ojo, que es la tabla de la misma plataforma donde se usa.\n\nMándaselo a esa persona que se cree todo lo que ve en Facebook 👀\n\nVideos: Dan Kieft y Higgsfield AI (YouTube).\n\n#InteligenciaArtificial #VideoConIA #Meta #Higgsfield",
+      "notas": "18 dic: grabado por Felipe y editado. Gancho y texto quedaron como los dijo. Falta que Felipe lo vea. Nada programado.",
+      "reemplaza": "nov-muse-video-2"
     }
   ],
   "ideas": [],
@@ -4554,7 +4561,12 @@
     "v10-radar-competencia",
     "v10-equipo-ia-5-pasos",
     "nov-astra-63",
-    "nov-kling-45"
+    "nov-kling-45",
+    "nov-astra-63-v2",
+    "nov-skydive",
+    "nov-kling-45-v2",
+    "nov-muse-video-2",
+    "h-claude-olvida-h15"
   ],
   "notas": "",
   "checks": {}

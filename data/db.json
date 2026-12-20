@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "actualizado": "2026-12-20T03:38:12.000Z",
+  "actualizado": "2026-12-20T12:33:25.000Z",
   "inicioPlan": "",
   "guiones": [
     {
@@ -4375,97 +4375,6 @@
       "descripcion": "Ninguna de estas personas existe: el video, las voces y la canción los hizo una inteligencia artificial 🎸\n\nEs Muse Video 2, el modelo nuevo de video de Meta, que se puede usar en Higgsfield desde el 16 de diciembre. Le describes la escena y te la devuelve con diálogo y sonido, de 4 a 30 segundos. Si algo no te gusta, lo editas o lo alargas sin empezar de cero.\n\nEn la tabla de votos de Higgsfield sale de primero. Ojo, que es la tabla de la misma plataforma donde se usa.\n\nMándaselo a esa persona que se cree todo lo que ve en Facebook 👀\n\nVideos: Dan Kieft y Higgsfield AI (YouTube).\n\n#InteligenciaArtificial #VideoConIA #Meta #Higgsfield",
       "notas": "Grabado el 18 dic. Video y caption aprobados por Felipe el 19 dic y programado en el VPS para el mié 23 dic, 6:00 p. m. (segundo reel del día, semana de vacaciones).",
       "reemplaza": "nov-muse-video-2-v3"
-    },
-    {
-      "pilar": "Herramientas de IA",
-      "angulo": "",
-      "stories": "",
-      "estado": "listo",
-      "fecha": "",
-      "hora": "",
-      "links": {
-        "ig": "",
-        "tt": ""
-      },
-      "metricas": {},
-      "etapa": "TOFU",
-      "cat": "Tendencia",
-      "id": "nov-astra-labios",
-      "n": 133,
-      "jornada": 1,
-      "titulo": "Pantalla dividida · ¿Qué le dijo Materazzi a Zidane? (GPT-6.3 Astra)",
-      "formato": "Hablando a cámara",
-      "objetivo": "Novedad en pantalla dividida: arriba el clip, abajo Felipe, solo título fijo y subtítulos. Tres pruebas que sorprenden y un giro: lo viral no prueba que la IA lea labios. Filtro viral 4/5. Cierre: enviar, sin palabra clave.",
-      "duracion": "34 s",
-      "plantilla": "C · El hallazgo",
-      "familia": "T4 Pregunta a la IA",
-      "seg1": "el cabezazo de Zidane a Materazzi (toma 01)",
-      "gancho": "ChatGPT, ¿qué le dijo Materazzi a Zidane antes del cabezazo?",
-      "ganchos": [
-        {
-          "tipo": "T4 Pregunta a la IA (A) · @sanmunoz.ia 40x",
-          "txt": "ChatGPT, ¿qué le dijo Materazzi a Zidane antes del cabezazo?"
-        },
-        {
-          "tipo": "Ya no es solo X, ahora Y (B) · @ortegoat 9x · abre con Truman",
-          "txt": "La IA ya no lee solo texto: ahora intenta leerte los labios."
-        }
-      ],
-      "escenas": [
-        {
-          "t": "0–3 s",
-          "nombre": "Promesa",
-          "digo": "ChatGPT, ¿qué le dijo Materazzi a Zidane antes del cabezazo?",
-          "como": "Arriba: 01-gancho-cabezazo. Pregunta directa, como si le hablaras a ChatGPT. Grábala 2-3 veces.",
-          "pantalla": "TÍTULO FIJO: ¿Qué le dijo Materazzi a Zidane?"
-        },
-        {
-          "t": "3–7 s",
-          "nombre": "Entrega",
-          "digo": "Según este video, le leyó los labios: \"prefiero a tu hermana\".",
-          "como": "Arriba: 02-prefiero-a-tu-hermana. Frase entera, sin correr.",
-          "pantalla": "\"Prefiero a tu hermana\""
-        },
-        {
-          "t": "7–12 s",
-          "nombre": "Escalada",
-          "digo": "A Truman, en un video mudo de 1945, le puso: \"¿quieren una foto de los dos?\".",
-          "como": "Arriba: 03-truman-foto-de-los-dos. Tono de \"mira esto\".",
-          "pantalla": "Truman, 1945, sin sonido"
-        },
-        {
-          "t": "12–18 s",
-          "nombre": "Escalada",
-          "digo": "Mira el punto verde: ahí cree que mira el jugador. Mete gol y salta al reloj.",
-          "como": "Arriba: 04-punto-verde-mirada. Señala hacia arriba, donde va el video.",
-          "pantalla": "El punto verde: dónde cree que mira"
-        },
-        {
-          "t": "18–25 s",
-          "nombre": "Giro",
-          "digo": "Pero ojo: lo de la hermana ya lo había contado Materazzi. Y aquí le lee los labios a Zidane… de espaldas.",
-          "como": "Arriba: 05-boca-volteada (se congela el final). Pausa corta antes de \"de espaldas\": ahí está la gracia.",
-          "pantalla": "¿Le leyó los labios de espaldas?"
-        },
-        {
-          "t": "25–31 s",
-          "nombre": "Giro",
-          "digo": "Y cuando le mostraron solo la boca, en un video de hace más de cien años, no sacó ni una palabra.",
-          "como": "Arriba: 06-solo-la-boca-cero-palabras. Más serio, este es el dato que cambia todo.",
-          "pantalla": "Solo la boca: 0 palabras"
-        },
-        {
-          "t": "31–34 s",
-          "nombre": "Cierre",
-          "digo": "Mándaselo al amigo que todavía pelea por ese cabezazo.",
-          "como": "Arriba: 07-cierre-cabezazo-lento. Con una sonrisa, y corta ahí.",
-          "pantalla": "Mándaselo a tu amigo futbolero"
-        }
-      ],
-      "textoPantalla": "TÍTULO FIJO: ¿Qué le dijo Materazzi a Zidane?\n\"Prefiero a tu hermana\"\nTruman, 1945, sin sonido\nEl punto verde: dónde cree que mira\n¿Le leyó los labios de espaldas?\nSolo la boca: 0 palabras\nMándaselo a tu amigo futbolero\nTítulo fijo del gancho B: La IA intenta leerte los labios",
-      "edicion": "SEGUNDO 1: el cabezazo (toma 01). PLANTILLA: C · El hallazgo. RETENCIÓN: título fijo \"¿Qué le dijo Materazzi a Zidane?\" desde el cuadro 0, plano de pie y pecho para arriba, máximo 35 s. Lo edita Claude: las tomas ya están cortadas a 1080x960 en 02-Contenido/Instagram/Reels/novedades-dic-2026/astra-labios/tomas-elegidas/. Graba los dos ganchos: si Instagram bloquea las imágenes del Mundial, sale la versión B.",
-      "descripcion": "ChatGPT le \"leyó los labios\" a Materazzi antes del cabezazo a Zidane, y el video ya pasó de 5 millones de vistas 👀\n\nEl problema es que Materazzi contó esa frase hace casi 20 años, así que la inteligencia artificial pudo sacarla de ahí. En otro momento del video, Zidane está de espaldas y aun así le ponen palabras.\n\nEn una prueba con un video sin audio, GPT-6.3 Astra acertó 15 de 184 palabras por su cuenta. Con cuatro programas especializados en leer labios llegó a 7 de cada 10. Lo que sí es nuevo es que este modelo de OpenAI ya procesa el video y el sonido directamente.\n\n¿Tú qué video mudo le pondrías?\n\nVideos: @andreysuperior, @SadAlbert10 y @imjustnewatai (en X).\n\n#ChatGPT #InteligenciaArtificial #OpenAI #Zidane",
-      "notas": "19 dic 2026: aprobado por Felipe. Parte de un carrusel de @novedad.ai. Decir \"cree que mira\" (es la prueba de un solo usuario). No publicarlo seguido del de la clave del celular, que también es de Astra. Fuentes en novedades-dic-2026/astra-labios/guion.md."
     }
   ],
   "ideas": [],
@@ -4676,7 +4585,8 @@
     "nov-kling-45-v4",
     "nov-muse-video-2-v3",
     "h-claude-olvida-h15-v3",
-    "h-claude-olvida-h15-v4"
+    "h-claude-olvida-h15-v4",
+    "nov-astra-labios"
   ],
   "notas": "",
   "checks": {}

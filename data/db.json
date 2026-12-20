@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "actualizado": "2026-12-20T03:35:16.000Z",
+  "actualizado": "2026-12-20T03:38:12.000Z",
   "inicioPlan": "",
   "guiones": [
     {
@@ -3887,9 +3887,9 @@
       },
       "metricas": {},
       "etapa": "TOFU",
-      "id": "h-claude-olvida-h15-v4",
+      "id": "h-claude-olvida-h15-v5",
       "n": 126,
-      "fecha": "2027-01-10",
+      "fecha": "2026-12-24",
       "hora": "12:30",
       "formato": "Hablando a cámara",
       "cat": "Carencia",
@@ -3961,8 +3961,8 @@
       "textoPantalla": "TÍTULO FIJO: Claude se olvida de ti",
       "edicion": "EDITADO por Claude el 19 dic 2026 sobre los cortes de Felipe, subtítulos en tiras. Video final en 02-Contenido/Instagram/Reels/videos hablando/Claude se olvida de ti - 3 pasos/.",
       "descripcion": "¿Cada vez que abres un chat nuevo le vuelves a explicar a Claude quién eres? Así haces que se acuerde, en 3 pasos 🫠\n\n1. La memoria. Suele venir activada: entra a Ajustes, revisa que esté encendida y mira qué guardó de ti.\n2. Un proyecto por tema, con tus archivos y tus instrucciones.\n3. Una skill para lo que repites. La creas una vez y la usas cuando la necesites.\n\nY cuando algo cambie en tu negocio, actualízalo. Si no, te va a responder con el precio del año pasado.\n\nComenta MEMORIA y te mando qué escribirle en cada paso.\n\n#Claude #InteligenciaArtificial #ClaudeAI",
-      "notas": "Grabado el 18 dic. Video, caption y mensaje de MEMORIA aprobados por Felipe el 19 dic. Nada programado.",
-      "reemplaza": "h-claude-olvida-h15-v3"
+      "notas": "Grabado el 18 dic. Video, caption y mensaje de MEMORIA aprobados por Felipe el 19 dic y programado en el VPS para el jue 24 dic, 12:30 p. m.",
+      "reemplaza": "h-claude-olvida-h15-v4"
     },
     {
       "pilar": "IA para negocios",
@@ -4675,7 +4675,8 @@
     "nov-skydive-v3",
     "nov-kling-45-v4",
     "nov-muse-video-2-v3",
-    "h-claude-olvida-h15-v3"
+    "h-claude-olvida-h15-v3",
+    "h-claude-olvida-h15-v4"
   ],
   "notas": "",
   "checks": {}

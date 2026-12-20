@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "actualizado": "2026-12-20T02:21:17.000Z",
+  "actualizado": "2026-12-20T03:35:16.000Z",
   "inicioPlan": "",
   "guiones": [
     {
@@ -3887,7 +3887,7 @@
       },
       "metricas": {},
       "etapa": "TOFU",
-      "id": "h-claude-olvida-h15-v3",
+      "id": "h-claude-olvida-h15-v4",
       "n": 126,
       "fecha": "2027-01-10",
       "hora": "12:30",
@@ -3959,10 +3959,10 @@
         }
       ],
       "textoPantalla": "TÍTULO FIJO: Claude se olvida de ti",
-      "edicion": "EDITADO por Claude el 19 dic 2026 sobre los cortes de Felipe (versión 2). Video final en 02-Contenido/Instagram/Reels/videos hablando/Claude se olvida de ti - 3 pasos/.",
+      "edicion": "EDITADO por Claude el 19 dic 2026 sobre los cortes de Felipe, subtítulos en tiras. Video final en 02-Contenido/Instagram/Reels/videos hablando/Claude se olvida de ti - 3 pasos/.",
       "descripcion": "¿Cada vez que abres un chat nuevo le vuelves a explicar a Claude quién eres? Así haces que se acuerde, en 3 pasos 🫠\n\n1. La memoria. Suele venir activada: entra a Ajustes, revisa que esté encendida y mira qué guardó de ti.\n2. Un proyecto por tema, con tus archivos y tus instrucciones.\n3. Una skill para lo que repites. La creas una vez y la usas cuando la necesites.\n\nY cuando algo cambie en tu negocio, actualízalo. Si no, te va a responder con el precio del año pasado.\n\nComenta MEMORIA y te mando qué escribirle en cada paso.\n\n#Claude #InteligenciaArtificial #ClaudeAI",
-      "notas": "18 dic: grabado por Felipe. 19 dic: versión 2 con sus cortes y subtítulos nuevos. Gancho y texto quedaron como los dijo. Falta que Felipe lo vea y apruebe el regalo de MEMORIA (propuesta). Nada programado.",
-      "reemplaza": "h-claude-olvida-h15-v2"
+      "notas": "Grabado el 18 dic. Video, caption y mensaje de MEMORIA aprobados por Felipe el 19 dic. Nada programado.",
+      "reemplaza": "h-claude-olvida-h15-v3"
     },
     {
       "pilar": "IA para negocios",
@@ -4025,8 +4025,8 @@
       "angulo": "",
       "stories": "",
       "estado": "editado",
-      "fecha": "",
-      "hora": "",
+      "fecha": "2026-12-20",
+      "hora": "18:00",
       "links": {
         "ig": "",
         "tt": ""
@@ -4034,7 +4034,7 @@
       "metricas": {},
       "etapa": "TOFU",
       "cat": "Tendencia",
-      "id": "nov-astra-63-v4",
+      "id": "nov-astra-63-v5",
       "n": 129,
       "titulo": "Pantalla dividida · ChatGPT descubre la clave de tu celular (GPT-6.3 Astra)",
       "formato": "Hablando a cámara",
@@ -4107,18 +4107,18 @@
         }
       ],
       "textoPantalla": "TÍTULO FIJO: ChatGPT saca tu clave sin ver la pantalla",
-      "edicion": "EDITADO por Claude el 19 dic 2026 sobre los cortes de Felipe (versión 2). Video final en 02-Contenido/Instagram/Reels/videos hablando/ChatGPT descubre la clave de tu celular - Astra/.",
+      "edicion": "EDITADO por Claude el 19 dic 2026 sobre los cortes de Felipe, subtítulos en tiras. Video final en 02-Contenido/Instagram/Reels/videos hablando/ChatGPT descubre la clave de tu celular - Astra/.",
       "descripcion": "ChatGPT ahora puede descubrir la clave de tu celular sin ver la pantalla: le basta con mirar cómo mueves el dedo 👀\n\nEn una prueba de Intelligence con GPT-6.3 Astra, el modelo nuevo de OpenAI, usaron 5 videos con la pantalla tapada. En 4 descubrió la clave en 10 intentos o menos, y una la acertó a la primera. Con un lápiz hace algo parecido: ve la mano moviéndose y saca la frase.\n\nEl video del reflejo en el ojo tiene trampa. Para grabarlo agrandaron muchísimo las letras de la pantalla, y no encontré a nadie que lo haya repetido con letra normal.\n\nAsí que fíjate quién te está grabando cuando desbloqueas el celular 😅 Y mándaselo a esa persona tóxica que ya sabes.\n\nVideos: @Intelligence_ai, ABV y Ev Marusenko.\n\n#ChatGPT #InteligenciaArtificial #OpenAI #Privacidad",
-      "notas": "18 dic: grabado por Felipe. 19 dic: versión 2 con sus cortes y subtítulos nuevos. Gancho y texto quedaron como los dijo. Falta que Felipe lo vea. Nada programado.",
-      "reemplaza": "nov-astra-63-v3"
+      "notas": "Grabado el 18 dic. Video y caption aprobados por Felipe el 19 dic y programado en el VPS para el dom 20 dic, 6:00 p. m. (segundo reel del día, semana de vacaciones).",
+      "reemplaza": "nov-astra-63-v4"
     },
     {
       "pilar": "Herramientas de IA",
       "angulo": "",
       "stories": "",
       "estado": "editado",
-      "fecha": "",
-      "hora": "",
+      "fecha": "2026-12-21",
+      "hora": "18:00",
       "links": {
         "ig": "",
         "tt": ""
@@ -4126,7 +4126,7 @@
       "metricas": {},
       "etapa": "TOFU",
       "cat": "Tendencia",
-      "id": "nov-skydive-v3",
+      "id": "nov-skydive-v4",
       "n": 130,
       "titulo": "Pantalla dividida · ChatGPT sin tocar el mouse (Skydive)",
       "formato": "Hablando a cámara",
@@ -4195,18 +4195,18 @@
         }
       ],
       "textoPantalla": "TÍTULO FIJO: Maneja ChatGPT sin tocar el mouse",
-      "edicion": "EDITADO por Claude el 19 dic 2026 sobre los cortes de Felipe (versión 2). Video final en 02-Contenido/Instagram/Reels/videos hablando/ChatGPT sin tocar el mouse - Skydive/.",
+      "edicion": "EDITADO por Claude el 19 dic 2026 sobre los cortes de Felipe, subtítulos en letra alta y angosta. Video final en 02-Contenido/Instagram/Reels/videos hablando/ChatGPT sin tocar el mouse - Skydive/.",
       "descripcion": "Ya puedes manejar ChatGPT sin tocar el mouse: le hablas y él mueve tu computador. Se llama Skydive 🖱️\n\nOpenAI lo lanzó el 14 de diciembre en la app de ChatGPT para Mac. Ve tu pantalla, mueve el cursor y escribe mientras le dices lo que quieres. En las demos ordena una agenda, juega 2048 y dibuja un reloj. La que más me gustó: dos personas con discapacidad editaron un video solo hablándole.\n\nOpenAI dice que es 17 veces más rápido que lo que tenía antes, y que te pregunta antes de enviar un mensaje o borrar algo. Por ahora está en Mac y en el plan Pro.\n\n¿Qué le pondrías a hacer primero? Te leo 👇\n\nVideos: OpenAI.\n\n#ChatGPT #InteligenciaArtificial #OpenAI #Productividad",
-      "notas": "18 dic: grabado por Felipe. 19 dic: versión 2 con sus cortes y subtítulos nuevos. Gancho y texto quedaron como los dijo. Falta que Felipe lo vea. Nada programado.",
-      "reemplaza": "nov-skydive-v2"
+      "notas": "Grabado el 18 dic. Video y caption aprobados por Felipe el 19 dic y programado en el VPS para el lun 21 dic, 6:00 p. m. (segundo reel del día, semana de vacaciones).",
+      "reemplaza": "nov-skydive-v3"
     },
     {
       "pilar": "Herramientas de IA",
       "angulo": "",
       "stories": "",
       "estado": "editado",
-      "fecha": "",
-      "hora": "",
+      "fecha": "2026-12-22",
+      "hora": "18:00",
       "links": {
         "ig": "",
         "tt": ""
@@ -4214,7 +4214,7 @@
       "metricas": {},
       "etapa": "TOFU",
       "cat": "Tendencia",
-      "id": "nov-kling-45-v4",
+      "id": "nov-kling-45-v5",
       "n": 131,
       "titulo": "Pantalla dividida · Esta pelea de anime nadie la dibujó (Kling 4.5)",
       "formato": "Hablando a cámara",
@@ -4283,18 +4283,18 @@
         }
       ],
       "textoPantalla": "TÍTULO FIJO: Esta pelea de anime nadie la dibujó",
-      "edicion": "EDITADO por Claude el 19 dic 2026 sobre los cortes de Felipe (versión 2). Video final en 02-Contenido/Instagram/Reels/videos hablando/Esta pelea de anime nadie la dibujó - Kling/.",
-      "descripcion": "Esta pelea de anime nadie la dibujó: la hizo un creador con inteligencia artificial y ya casi tiene 1,8 millones de vistas en X ⚔️\n\nLa herramienta del momento para este tipo de video es Kling 4.5, que salió esta semana en versión de prueba y saca hasta 45 segundos de una sola vez. También hay quien le pasa páginas de manga a ChatGPT y deja que Kling las convierta en anime.\n\nEl truco para que el personaje no cambie de cara: descríbelo, hazle una ficha de dibujo y parte la pelea en tomas de 2 a 4 segundos. Todavía falla a veces, sobre todo con personajes enmascarados.\n\nGuárdalo para cuando hagas la tuya.\n\nVideos: @lansenai, Higgsfield, @madmadhere y Julz Cea.\n\n#InteligenciaArtificial #AnimeIA #Kling #VideoConIA",
-      "notas": "18 dic: grabado por Felipe. 19 dic: versión 2 con sus cortes y subtítulos nuevos. Gancho y texto quedaron como los dijo. Falta que Felipe lo vea. Nada programado.",
-      "reemplaza": "nov-kling-45-v3"
+      "edicion": "EDITADO por Claude el 19 dic 2026 sobre los cortes de Felipe, subtítulos en letra alta y angosta. Video final en 02-Contenido/Instagram/Reels/videos hablando/Esta pelea de anime nadie la dibujó - Kling/.",
+      "descripcion": "Esta pelea de anime nadie la dibujó: la hizo un creador con inteligencia artificial y ya casi tiene 1,8 millones de vistas en X ⚔️\n\nLa herramienta del momento para este tipo de video es Kling 4.5, que salió hace unos días en versión de prueba y saca hasta 45 segundos de una sola vez. También hay quien le pasa páginas de manga a ChatGPT y deja que Kling las convierta en anime.\n\nEl truco para que el personaje no cambie de cara: descríbelo, hazle una ficha de dibujo y parte la pelea en tomas de 2 a 4 segundos. Todavía falla a veces, sobre todo con personajes enmascarados.\n\nGuárdalo para cuando hagas la tuya.\n\nVideos: @lansenai, Higgsfield, @madmadhere y Julz Cea.\n\n#InteligenciaArtificial #AnimeIA #Kling #VideoConIA",
+      "notas": "Grabado el 18 dic. Video y caption aprobados por Felipe el 19 dic y programado en el VPS para el mar 22 dic, 6:00 p. m. (segundo reel del día, semana de vacaciones).",
+      "reemplaza": "nov-kling-45-v4"
     },
     {
       "pilar": "Herramientas de IA",
       "angulo": "",
       "stories": "",
       "estado": "editado",
-      "fecha": "",
-      "hora": "",
+      "fecha": "2026-12-23",
+      "hora": "18:00",
       "links": {
         "ig": "",
         "tt": ""
@@ -4302,7 +4302,7 @@
       "metricas": {},
       "etapa": "TOFU",
       "cat": "Tendencia",
-      "id": "nov-muse-video-2-v3",
+      "id": "nov-muse-video-2-v4",
       "n": 132,
       "titulo": "Pantalla dividida · Ninguna de estas personas existe (Muse Video 2)",
       "formato": "Hablando a cámara",
@@ -4371,10 +4371,10 @@
         }
       ],
       "textoPantalla": "TÍTULO FIJO: Ninguna de estas personas existe",
-      "edicion": "EDITADO por Claude el 19 dic 2026 sobre los cortes de Felipe (versión 2). Video final en 02-Contenido/Instagram/Reels/videos hablando/Ninguna de estas personas existe - Muse Video 2/.",
+      "edicion": "EDITADO por Claude el 19 dic 2026 sobre los cortes de Felipe, subtítulos en letra alta y angosta. Video final en 02-Contenido/Instagram/Reels/videos hablando/Ninguna de estas personas existe - Muse Video 2/.",
       "descripcion": "Ninguna de estas personas existe: el video, las voces y la canción los hizo una inteligencia artificial 🎸\n\nEs Muse Video 2, el modelo nuevo de video de Meta, que se puede usar en Higgsfield desde el 16 de diciembre. Le describes la escena y te la devuelve con diálogo y sonido, de 4 a 30 segundos. Si algo no te gusta, lo editas o lo alargas sin empezar de cero.\n\nEn la tabla de votos de Higgsfield sale de primero. Ojo, que es la tabla de la misma plataforma donde se usa.\n\nMándaselo a esa persona que se cree todo lo que ve en Facebook 👀\n\nVideos: Dan Kieft y Higgsfield AI (YouTube).\n\n#InteligenciaArtificial #VideoConIA #Meta #Higgsfield",
-      "notas": "18 dic: grabado por Felipe. 19 dic: versión 2 con sus cortes y subtítulos nuevos. Gancho y texto quedaron como los dijo. Falta que Felipe lo vea. Nada programado.",
-      "reemplaza": "nov-muse-video-2-v2"
+      "notas": "Grabado el 18 dic. Video y caption aprobados por Felipe el 19 dic y programado en el VPS para el mié 23 dic, 6:00 p. m. (segundo reel del día, semana de vacaciones).",
+      "reemplaza": "nov-muse-video-2-v3"
     },
     {
       "pilar": "Herramientas de IA",
@@ -4670,7 +4670,12 @@
     "nov-skydive-v2",
     "nov-kling-45-v3",
     "nov-muse-video-2-v2",
-    "h-claude-olvida-h15-v2"
+    "h-claude-olvida-h15-v2",
+    "nov-astra-63-v4",
+    "nov-skydive-v3",
+    "nov-kling-45-v4",
+    "nov-muse-video-2-v3",
+    "h-claude-olvida-h15-v3"
   ],
   "notas": "",
   "checks": {}

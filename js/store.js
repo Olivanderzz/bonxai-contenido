@@ -53,7 +53,8 @@ async function loadDB(){
       heredados++;
       // Una versión "solo voz" es otra grabación: no hereda el estado de la versión a cámara (29 nov 2026).
       if (!g.voz && ESTORD.indexOf(v.estado) > ESTORD.indexOf(g.estado)) g.estado = v.estado;
-      ["fecha", "hora"].forEach(k => { if (v[k]) g[k] = v[k]; });
+      // Si el repo marca la fecha como suya (fechaRepo, radar 21 dic 2026), manda la del repo aunque venga vacía.
+      if (!g.fechaRepo) ["fecha", "hora"].forEach(k => { if (v[k]) g[k] = v[k]; });
       if (v.links && (v.links.ig || v.links.tt)) g.links = v.links;
       if (v.metricas && Object.keys(v.metricas).length) g.metricas = v.metricas;
       if (v.notas && !g.notas.includes(v.notas.trim()) && !v.notas.includes(g.notas.trim())) g.notas = g.notas + "\n\nMis notas (de la versión anterior):\n" + v.notas;

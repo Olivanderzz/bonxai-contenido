@@ -1,6 +1,6 @@
 {
  "version": 3,
- "actualizado": "2026-12-21T17:58:25.000Z",
+ "actualizado": "2026-12-21T19:04:58.000Z",
  "inicioPlan": "",
  "guiones": [
   {
@@ -4688,6 +4688,377 @@
    "plantilla": "B · Recorrido del sistema",
    "familia": "T8",
    "seg1": "El celular con el aviso «publicado» y el computador apagado al lado"
+  },
+  {
+   "pilar": "IA para negocios",
+   "angulo": "",
+   "stories": "",
+   "estado": "listo",
+   "hora": "12:30",
+   "fecha": "",
+   "links": {
+    "ig": "",
+    "tt": ""
+   },
+   "metricas": {},
+   "n": 138,
+   "id": "nov-claude-5-cosas-r21b",
+   "titulo": "Pantalla dividida · 5 cosas nuevas de Claude que casi nadie conoce",
+   "formato": "Hablando a cámara",
+   "cat": "Tendencia",
+   "etapa": "TOFU",
+   "jornada": 13,
+   "duracion": "34–38 s",
+   "plantilla": "A · Lista con promesa grande (novedad en pantalla dividida, R23)",
+   "familia": "T7",
+   "seg1": "Arriba: la pantalla de inicio del celular con el widget de Claude ya puesto (es la 5, se adelanta en el cuadro 0); abajo Felipe de pie con el contador 1·2·3·4·5 vacío",
+   "objetivo": "Filtro viral 5/5: tema amplio (sacarle más a Claude), algo que se quiere tener (5 funciones, 2 gratis), referencia probada (Df9-ecmuw1f, 14,1x, promete «la quinta es la más brutal» y retiene hasta el final), prueba en el cuadro 0 (el widget) y algo que llevarse (la lista para guardar). Formato R23, el de Astra.",
+   "ganchos": [
+    {
+     "tipo": "A · Df9-ecmuw1f @diego.vetencourt 14,1x · dicho: «Es estúpida la cantidad de personas que tienen Claude y no conocen estos 5 proyectos que puedes usar en las próximas semanas para generar ingresos. El quinto es el más brutal pero menos personas lo conocen.»",
+     "txt": "Es estúpida la cantidad de personas que tienen Claude y no conocen estas 5 cosas que salieron este mes. La quinta es la más brutal y casi nadie la usa."
+    },
+    {
+     "tipo": "B · DgTFYNABdSk @diego.vetencourt 9,3x · dicho: «Anthropic acaba de conectar oficialmente Claude con ChatGPT. A partir de ahora puedes usar los dos modelos más potentes trabajando juntos.»",
+     "txt": "Anthropic acaba de convertir Claude en tu hoja de cálculo. A partir de ahora le pides un presupuesto y te lo arma con fórmulas."
+    }
+   ],
+   "escenas": [
+    {
+     "t": "0–5 s",
+     "nombre": "Gancho",
+     "digo": "Es estúpida la cantidad de personas que tienen Claude y no conocen estas 5 cosas que salieron este mes. La quinta es la más brutal y casi nadie la usa.",
+     "como": "Arriba: el widget de Claude en la pantalla del celular (cuadro 0). Abajo: Felipe, contador vacío.",
+     "pantalla": "TÍTULO FIJO: 5 cosas nuevas de Claude 🤯"
+    },
+    {
+     "t": "5–10 s",
+     "nombre": "1 · Hojas de cálculo",
+     "digo": "Uno: le pides un presupuesto y te arma la hoja de cálculo con fórmulas. Está hasta en el plan gratis.",
+     "como": "Arriba: escribes «presupuesto de diciembre» y aparece la hoja con pestañas y fórmulas.",
+     "pantalla": "1 · Claude Sheets (gratis)"
+    },
+    {
+     "t": "10–15 s",
+     "nombre": "2 · Pizarras",
+     "digo": "Dos: pizarras. Le tiras ideas sueltas, las ordena y te las vuelve documento o presentación.",
+     "como": "Arriba: notas sueltas que se agrupan solas y el botón de pasar a presentación.",
+     "pantalla": "2 · Pizarras → doc o presentación"
+    },
+    {
+     "t": "15–20 s",
+     "nombre": "3 · Adjuntos de Gmail",
+     "digo": "Tres: abre los PDF que te llegan al Gmail. Le dices «resúmeme el PDF que me llegó ayer» y lo lee.",
+     "como": "Arriba: el pedido en el chat y el resumen saliendo. Correo de prueba, nada de clientes.",
+     "pantalla": "3 · Lee tus PDF de Gmail"
+    },
+    {
+     "t": "20–25 s",
+     "nombre": "4 · Dos cuentas de Google",
+     "digo": "Cuatro: conectas tu Gmail personal y el del trabajo, y busca o agenda en los dos desde el mismo chat.",
+     "como": "Arriba: los dos correos conectados en Ajustes (tapar las direcciones).",
+     "pantalla": "4 · 2 cuentas de Google, 1 chat"
+    },
+    {
+     "t": "25–31 s",
+     "nombre": "5 · El widget",
+     "digo": "Y la quinta: le pides un widget para la pantalla del celular. Le dices qué quieres ver y te lo pone ahí.",
+     "como": "Arriba: el pedido en la app de Claude y el widget apareciendo en la pantalla de inicio.",
+     "pantalla": "5 · Tu propio widget 📱"
+    },
+    {
+     "t": "31–34 s",
+     "nombre": "Lo único",
+     "digo": "Lo único: varias están en beta, y la del widget es de planes pagos.",
+     "como": "",
+     "pantalla": "Algunas en beta · widget: Pro, Max y Ultra"
+    },
+    {
+     "t": "34–37 s",
+     "nombre": "Cierre",
+     "digo": "Guárdalo y mándaselo a alguien que use Claude.",
+     "como": "",
+     "pantalla": "Guárdalo 📌 Mándaselo a quien usa Claude"
+    }
+   ],
+   "edicion": "NOVEDAD R23 (pantalla dividida: clip arriba, Felipe abajo, solo subtítulos, como Astra). GANCHO 21 DIC: los dos ganchos salen de 05-Inteligencia-Competencia/ganchos-hablados/ganchos-hablados.md (frase DICHA de un reel que rindió 3x o más su mediana). Misma persona que el original, nunca abrir con «mi» o «yo». SE GRABA SOLO: celular en trípode a la altura del pecho, luz de frente, teleprompter con frases enteras (sin giros). SEGUNDO 1: el widget de Claude en la pantalla del celular. PLANTILLA: A · lista. De pie, pecho para arriba, primera palabra antes de 0,3 s, título fijo desde el cuadro 0 hasta el s3 o más, algo nuevo cada 2-3 s, subtítulos en 2 estilos alternos (condensada o tiras). PRUEBA DE GANCHO: se graban A y B; Juli exporta dos versiones que solo cambian los primeros 3 s. Contador 1-5 abajo a la izquierda, se llena con cada punto. Si se usa el gancho B, el punto 1 ya está dicho: se sigue con «Y no es lo único. Dos: pizarras…». Grabar las 5 pantallas reales ANTES de grabarse (ver notas). Nada de datos personales en las capturas.",
+   "descripcion": "5 cosas nuevas de Claude que casi nadie está usando 🤯\n\n1. Claude Sheets: le pides un presupuesto o un tracker y te arma la hoja de cálculo con fórmulas. Está en todos los planes, también el gratis.\n2. Pizarras: lluvia de ideas con la inteligencia artificial y, con un clic, documento o presentación.\n3. Lee los PDF adjuntos de tu Gmail.\n4. Conecta más de una cuenta de Google y busca o agenda en todas desde un solo chat (beta).\n5. Le pides un widget para la pantalla de tu celular (beta, Pro, Max y Ultra).\n\nGuárdalo y mándaselo a alguien que use Claude.\n\n#Claude #InteligenciaArtificial #Productividad",
+   "notas": "Pedido de Felipe (21 dic): «uno muy bien hecho sobre las novedades de Claude, lo nuevo que la gente no sabe». Fuente: registro oficial de cambios (confianza alta):\n1. Claude Sheets GA, 17 dic: «rolling out on all plans, including Free». https://claude.com/changelog/claude-sheets-is-generally-available\n2. Whiteboards GA, 17 dic, Free a Enterprise (en Free no se comparten por enlace). https://claude.com/changelog/claude-whiteboards-is-now-generally-available\n3. Adjuntos de Gmail, 12 nov (conector de Gmail; PDF u Office). https://claude.com/changelog/claude-reads-gmail-attachments\n4. Varias cuentas de Google, 16 dic, beta (el plan no lo dice). https://claude.com/changelog/connect-multiple-google-accounts\n5. Widget de pantalla de inicio, 14 dic, «in beta on Pro, Max, and Ultra plans», iPhone, iPad y Android. https://claude.com/changelog/home-screen-widgets-from-claude\nSe dejaron fuera a propósito porque ya tienen guion: quick write, traducción en vivo, Claude Design, instalar artifacts como app y tareas por voz. Fuera también lo que solo está en EE. UU. (finanzas personales, logins guardados). ANTES DE GRABAR: probar las 5 en la cuenta de Felipe y grabar cada pantalla. Si alguna no aparece en Colombia, se cambia por Claude en Apple Watch (todos los planes, 1 dic) o por «tu biblioteca» (chats y artifacts juntos, 14 dic). Calidad propia: 92 (gancho de la base con su promesa, prueba en el cuadro 0, contador, «lo único», cierre de guardar y enviar; pierde puntos por durar 37 s).",
+   "gancho": "Es estúpida la cantidad de personas que tienen Claude y no conocen estas 5 cosas que salieron este mes. La quinta es la más brutal y casi nadie la usa.",
+   "textoPantalla": "TÍTULO FIJO: 5 cosas nuevas de Claude 🤯 · 1 · Claude Sheets (gratis) · 2 · Pizarras → doc o presentación · 3 · Lee tus PDF de Gmail · 4 · 2 cuentas de Google, 1 chat · 5 · Tu propio widget 📱 · Algunas en beta · widget: Pro, Max y Ultra · Guárdalo 📌 Mándaselo a quien usa Claude"
+  },
+  {
+   "pilar": "IA para negocios",
+   "angulo": "",
+   "stories": "",
+   "estado": "listo",
+   "hora": "12:30",
+   "fecha": "",
+   "links": {
+    "ig": "",
+    "tt": ""
+   },
+   "metricas": {},
+   "n": 139,
+   "id": "h-negocios-2027-r21b",
+   "titulo": "Pantalla dividida · 3 negocios que vas a ver por todas partes en 2027",
+   "formato": "Hablando a cámara",
+   "cat": "Tendencia",
+   "etapa": "TOFU",
+   "jornada": 14,
+   "duracion": "32–36 s",
+   "plantilla": "A · Lista con promesa grande (pantalla dividida, recorrido arriba)",
+   "familia": "T2",
+   "seg1": "Arriba: el sistema real de El Eje Homes mandando solo el mensaje a un huésped (nombre tapado); abajo Felipe señalándolo con el título fijo",
+   "objetivo": "Filtro viral 5/5: tema amplio (de qué vivir en 2027), algo que se quiere tener (un negocio que se puede empezar solo), referencia probada (Dfw8gzZTRi-, 57,7x: «todas las empresas van a tener una oficina virtual como esta de aquí»), prueba en el cuadro 0 (un sistema real funcionando) y algo que llevarse (3 negocios y la cifra que los respalda).",
+   "ganchos": [
+    {
+     "tipo": "A · Dfw8gzZTRi- @marketingconlaurita 57,7x · dicho: «En 5 años todas las empresas van a tener una oficina virtual como esta de aquí. Y aquí hay alguien que va a ganar muchísimo dinero montándoselas.»",
+     "txt": "En 2027 casi todos los negocios van a tener un asistente como este de aquí. Y alguien va a ganar mucha plata montándoselos."
+    },
+    {
+     "tipo": "B · DgyyCP-Mjbn @mate.jimenez 15,9x · dicho: «Esto es lo que haría para llegar a mis primeros 10.000 euros al mes y montarme un negocio de una sola persona utilizando Claude.»",
+     "txt": "Esto es lo que haría en 2027 para montar un negocio de una sola persona usando inteligencia artificial."
+    }
+   ],
+   "escenas": [
+    {
+     "t": "0–4 s",
+     "nombre": "Gancho",
+     "digo": "En 2027 casi todos los negocios van a tener un asistente como este de aquí. Y alguien va a ganar mucha plata montándoselos.",
+     "como": "Arriba: el mensaje al huésped saliendo solo. Abajo: Felipe señala hacia arriba.",
+     "pantalla": "TÍTULO FIJO: Negocios que vas a ver en 2027 💸"
+    },
+    {
+     "t": "4–9 s",
+     "nombre": "Por qué",
+     "digo": "En Latinoamérica, 27 de cada 100 empresas grandes ya usan IA. De las pequeñas, menos de 7. Ese hueco es el negocio.",
+     "como": "Arriba: dos barras, una alta y una chiquita. Fuente abajo en letra pequeña: ILIA 2026 (CENIA y CEPAL).",
+     "pantalla": "Grandes 27,6 % · Pequeñas 6,8 %"
+    },
+    {
+     "t": "9–15 s",
+     "nombre": "1 · Asistentes que contestan",
+     "digo": "Uno: montar asistentes que contestan y agendan solos. Así funciona un negocio de 7 alojamientos: los mensajes a huéspedes y los avisos de limpieza salen sin que nadie los mande.",
+     "como": "Arriba: el mensaje automático y el aviso de limpieza (datos tapados).",
+     "pantalla": "1 · Asistentes que contestan solos"
+    },
+    {
+     "t": "15–21 s",
+     "nombre": "2 · Contenido con IA",
+     "digo": "Dos: hacerle el contenido a negocios que no tienen tiempo de publicar. Con IA, una persona sola le lleva las redes a varios.",
+     "como": "Arriba: la agenda del programador con publicaciones de la semana.",
+     "pantalla": "2 · Contenido para negocios"
+    },
+    {
+     "t": "21–27 s",
+     "nombre": "3 · Enseñar IA",
+     "digo": "Tres: enseñarle IA a los equipos. Muchas empresas ya pagan la herramienta y su gente no sabe sacarle nada.",
+     "como": "Arriba: una clase en pantalla compartida (la de Claude que ya se dio).",
+     "pantalla": "3 · Enseñar IA a equipos"
+    },
+    {
+     "t": "27–31 s",
+     "nombre": "Lo único",
+     "digo": "Lo único: cobra por lo que resuelves. Una implementación así va de 1,5 a 3 millones de pesos.",
+     "como": "",
+     "pantalla": "Cobra por resultado · 1,5–3 M COP"
+    },
+    {
+     "t": "31–34 s",
+     "nombre": "Cierre",
+     "digo": "Sígueme, que en 2027 te muestro cómo se monta cada uno.",
+     "como": "",
+     "pantalla": "Sígueme 👉 te muestro cómo"
+    }
+   ],
+   "edicion": "PANTALLA DIVIDIDA (sin círculo, Felipe abajo). GANCHO 21 DIC: los dos ganchos salen de 05-Inteligencia-Competencia/ganchos-hablados/ganchos-hablados.md (frase DICHA de un reel que rindió 3x o más su mediana). Misma persona que el original, nunca abrir con «mi» o «yo». SE GRABA SOLO: celular en trípode a la altura del pecho, luz de frente, teleprompter con frases enteras (sin giros). SEGUNDO 1: el sistema de El Eje Homes mandando un mensaje solo. PLANTILLA: A · lista. De pie, pecho para arriba, primera palabra antes de 0,3 s, título fijo desde el cuadro 0 hasta el s3 o más, algo nuevo cada 2-3 s, subtítulos en 2 estilos alternos (condensada o tiras). PRUEBA DE GANCHO: se graban A y B; Juli exporta dos versiones que solo cambian los primeros 3 s. Las barras del 27,6 % y 6,8 % se animan (la grande sube, la chiquita casi no). Fuente siempre visible en ese plano. Tapar nombres de huéspedes, teléfonos y montos (regla del CRM). Si se usa el gancho B, quitar el «Por qué» y entrar directo al 1.",
+   "descripcion": "3 negocios que vas a ver por todas partes en 2027 💸\n\nEn América Latina y el Caribe, el 27,6 % de las empresas grandes ya usa inteligencia artificial; de las pequeñas, solo el 6,8 % (Índice Latinoamericano de IA 2026, CENIA y CEPAL). Ese hueco es la oportunidad:\n\n1. Asistentes que contestan y agendan solos por WhatsApp.\n2. Contenido con IA para negocios que no tienen tiempo de publicar.\n3. Enseñarle IA a los equipos que ya pagan la herramienta.\n\nCobra por lo que resuelves, no por la herramienta.\n\nSígueme: en 2027 te muestro cómo se monta cada uno.\n\n#InteligenciaArtificial #Emprendimiento #Negocios2027",
+   "notas": "Pedido de Felipe (21 dic): «cosas que puedes hacer para el 2027, los negocios que se van a ver más… para subir pronto». Sale apenas llegue editado (fecha la pongo yo al llegar; no choca con el del trabajo de IA del 3 ene: aquel es un empleo, este son negocios propios).\nCifras: 27,6 % grandes / 12,8 % medianas / 6,8 % pequeñas, América Latina y el Caribe, Índice Latinoamericano de IA 2026 (CENIA y CEPAL), confianza alta: https://indicelatam.cl/ (sección 08). 7 alojamientos, mensajes automáticos a huéspedes y avisos de limpieza: 02_Banco_de_cifras.md (El Eje Homes). 1,5–3 millones: banco de cifras (se puede mostrar). No se usaron las cifras de la Cámara de Comercio de EE. UU. (74 % de pymes con IA, 47 % planea capacitar): su página no abrió para verificarlas y son de EE. UU. Los otros dos negocios (contenido y capacitación) van sin número a propósito. Calidad propia: 91.",
+   "gancho": "En 2027 casi todos los negocios van a tener un asistente como este de aquí. Y alguien va a ganar mucha plata montándoselos.",
+   "textoPantalla": "TÍTULO FIJO: Negocios que vas a ver en 2027 💸 · Grandes 27,6 % · Pequeñas 6,8 % · 1 · Asistentes que contestan solos · 2 · Contenido para negocios · 3 · Enseñar IA a equipos · Cobra por resultado · 1,5–3 M COP · Sígueme 👉 te muestro cómo"
+  },
+  {
+   "pilar": "IA para negocios",
+   "angulo": "",
+   "stories": "",
+   "estado": "listo",
+   "hora": "12:30",
+   "fecha": "",
+   "links": {
+    "ig": "",
+    "tt": ""
+   },
+   "metricas": {},
+   "n": 140,
+   "id": "pov-que-sabe-claude-r21b",
+   "titulo": "Pantalla dividida · ¿Qué sabe Claude de ti que nunca le has contado?",
+   "formato": "POV con conocimiento",
+   "cat": "Pregunta",
+   "etapa": "TOFU",
+   "jornada": 15,
+   "duracion": "24–28 s",
+   "plantilla": "C · El hallazgo (prompt en pantalla)",
+   "familia": "T9",
+   "seg1": "Arriba: el prompt ya escrito en Claude y la respuesta empezando a salir (con 2 líneas difuminadas); abajo Felipe mirando la pantalla",
+   "objetivo": "Filtro viral 5/5: tema amplio (todos usan IA), curiosidad personal (qué sabe de mí), referencia probada (DgTwo_LQi6y, 26,7x, 4.984 comentarios), prueba en el cuadro 0 (la respuesta saliendo) y algo que llevarse (el prompt exacto). Pide comentar qué te dijo: comentarios.",
+   "ganchos": [
+    {
+     "tipo": "A · DgTwo_LQi6y @construyendoia 26,7x · dicho: «¿Qué sabe ChatGPT de ti que nunca le has contado? Solo pídeselo y te lo va a contar todo.»",
+     "txt": "¿Qué sabe Claude de ti que nunca le has contado? Solo pídeselo y te lo va a contar todo."
+    },
+    {
+     "tipo": "B · DgBlPqdoAiT @ortegoat 13,6x · dicho: «Deja de pedirle a las herramientas de IA que vuelvan a generar la imagen completa.»",
+     "txt": "Deja de contarle tu vida a Claude sin saber qué recuerda de ti."
+    }
+   ],
+   "escenas": [
+    {
+     "t": "0–4 s",
+     "nombre": "Gancho",
+     "digo": "¿Qué sabe Claude de ti que nunca le has contado? Solo pídeselo y te lo va a contar todo.",
+     "como": "Arriba: la respuesta saliendo, dos líneas difuminadas.",
+     "pantalla": "TÍTULO FIJO: ¿Qué sabe Claude de ti? 👀"
+    },
+    {
+     "t": "4–10 s",
+     "nombre": "El prompt",
+     "digo": "Abres un chat y le escribes esto: «Con todo lo que hemos hablado, dime 5 cosas que has deducido de mí y que nunca te dije directamente».",
+     "como": "Arriba: el prompt escrito, grande y legible 2 s completos.",
+     "pantalla": "El prompt 👇 (pausa para la captura)"
+    },
+    {
+     "t": "10–17 s",
+     "nombre": "Lo que dijo",
+     "digo": "Me dijo [RESPUESTA REAL 1 de la prueba de Felipe] y [RESPUESTA REAL 2]. Eso nunca se lo conté.",
+     "como": "Arriba: esas dos líneas resaltadas; el resto difuminado.",
+     "pantalla": "[RESPUESTA REAL 1] · [RESPUESTA REAL 2]"
+    },
+    {
+     "t": "17–22 s",
+     "nombre": "Lo único",
+     "digo": "Lo único: si algo no te gusta, lo revisas en Ajustes y le dices que lo olvide.",
+     "como": "Arriba: la pantalla de Ajustes donde se ve y se borra lo que recuerda.",
+     "pantalla": "Ajustes › Memoria"
+    },
+    {
+     "t": "22–25 s",
+     "nombre": "Cierre",
+     "digo": "Pruébalo y cuéntame en comentarios qué te dijo.",
+     "como": "",
+     "pantalla": "Comenta qué te dijo 👇"
+    }
+   ],
+   "edicion": "PANTALLA DIVIDIDA (sin círculo). GANCHO 21 DIC: los dos ganchos salen de 05-Inteligencia-Competencia/ganchos-hablados/ganchos-hablados.md (frase DICHA de un reel que rindió 3x o más su mediana). Misma persona que el original, nunca abrir con «mi» o «yo». SE GRABA SOLO: celular en trípode a la altura del pecho, luz de frente, teleprompter con frases enteras (sin giros). SEGUNDO 1: la respuesta de Claude saliendo, con líneas difuminadas. PLANTILLA: C · hallazgo. De pie, pecho para arriba, primera palabra antes de 0,3 s, título fijo desde el cuadro 0 hasta el s3 o más, algo nuevo cada 2-3 s, subtítulos en 2 estilos alternos (condensada o tiras). PRUEBA DE GANCHO: se graban A y B; Juli exporta dos versiones que solo cambian los primeros 3 s. Felipe hace la prueba ANTES de grabarse y elige 2 respuestas que se puedan mostrar (nada de clientes, plata, salud ni familia). El prompt queda 2 s quieto en pantalla para que lo capturen.",
+   "descripcion": "¿Qué sabe Claude de ti que nunca le has contado? 👀\n\nAbre un chat y pega esto:\n«Con todo lo que hemos hablado, dime 5 cosas que has deducido de mí y que nunca te dije directamente».\n\nSi algo no te gusta, lo revisas en Ajustes y le pides a la inteligencia artificial que lo olvide.\n\nPruébalo y cuéntame en comentarios qué te dijo.\n\n#Claude #InteligenciaArtificial #ChatGPT",
+   "notas": "Opción para grabar solo. Las 2 respuestas son [PLACEHOLDER]: salen de la prueba real de Felipe, nunca inventadas. Antes de grabar, confirmar en la cuenta de Felipe que la memoria está prendida y en qué menú se ve y se borra (el texto en pantalla dice «Ajustes › Memoria»: corregirlo por el nombre exacto que aparezca). Si la memoria no está prendida, Claude solo sabe lo de ese chat o proyecto: hacer la prueba dentro de un proyecto con historia. Calidad propia: 93.",
+   "gancho": "¿Qué sabe Claude de ti que nunca le has contado? Solo pídeselo y te lo va a contar todo.",
+   "textoPantalla": "TÍTULO FIJO: ¿Qué sabe Claude de ti? 👀 · El prompt 👇 (pausa para la captura) · [RESPUESTA REAL 1] · [RESPUESTA REAL 2] · Ajustes › Memoria · Comenta qué te dijo 👇"
+  },
+  {
+   "pilar": "IA para negocios",
+   "angulo": "",
+   "stories": "",
+   "estado": "listo",
+   "hora": "12:30",
+   "fecha": "",
+   "links": {
+    "ig": "",
+    "tt": ""
+   },
+   "metricas": {},
+   "n": 141,
+   "id": "t-jefe-sabe-r21b",
+   "titulo": "Cómico (reserva) · Claude, ¿mi jefe sabe que tú haces mi trabajo?",
+   "formato": "Cómico",
+   "cat": "Carencia",
+   "etapa": "TOFU",
+   "jornada": 16,
+   "duracion": "22–26 s",
+   "plantilla": "Sketch de 2 voces (Felipe + Claude con voz sintética)",
+   "familia": "T4",
+   "seg1": "Felipe en el escritorio con el portátil abierto, hablándole al computador; el título fijo arriba",
+   "objetivo": "Reserva: entra solo si se cae uno de los dos cómicos de la jornada (humor máximo 1 por semana). Referencia: DezM2oKoSoH @sanmunoz.ia, 41,6x y más de 1 M de vistas. Se copia la pregunta y el ritmo de réplicas cortas; el remate es propio.",
+   "ganchos": [
+    {
+     "tipo": "A · DezM2oKoSoH @sanmunoz.ia 41,6x · dicho: «Claude, ¿mi jefe sabe que tú haces mi trabajo?» «No. Cree que eres muy bueno.» «¿Ah, sí?»",
+     "txt": "Claude, ¿mi jefe sabe que tú haces mi trabajo?"
+    },
+    {
+     "tipo": "B · DezM2oKoSoH (mismo original, entra por la réplica) · dicho: «No. Cree que eres muy bueno.»",
+     "txt": "(Claude) No. Cree que eres muy bueno."
+    }
+   ],
+   "escenas": [
+    {
+     "t": "0–2 s",
+     "nombre": "Pregunta",
+     "digo": "Claude, ¿mi jefe sabe que tú haces mi trabajo?",
+     "como": "Felipe bajito, mirando a los lados.",
+     "pantalla": "TÍTULO FIJO: Claude, ¿mi jefe sabe? 🤫"
+    },
+    {
+     "t": "2–4 s",
+     "nombre": "Réplica",
+     "digo": "(Claude, voz sintética) No. Cree que eres muy bueno.",
+     "como": "Plano del portátil, subtítulo con el estilo de Claude.",
+     "pantalla": ""
+    },
+    {
+     "t": "4–5 s",
+     "nombre": "",
+     "digo": "¿Ah, sí?",
+     "como": "Felipe se acomoda, orgulloso.",
+     "pantalla": ""
+    },
+    {
+     "t": "5–9 s",
+     "nombre": "Escalada 1",
+     "digo": "(Claude) Sí. Por eso mañana te pasa también el trabajo de Andrés.",
+     "como": "",
+     "pantalla": ""
+    },
+    {
+     "t": "9–11 s",
+     "nombre": "",
+     "digo": "¿Y tú puedes con los dos?",
+     "como": "",
+     "pantalla": ""
+    },
+    {
+     "t": "11–15 s",
+     "nombre": "Escalada 2",
+     "digo": "(Claude) Puedo. El problema es que Andrés también me usa.",
+     "como": "",
+     "pantalla": ""
+    },
+    {
+     "t": "15–17 s",
+     "nombre": "",
+     "digo": "¿Andrés también?",
+     "como": "Pausa de 1 s, cara de golpe.",
+     "pantalla": ""
+    },
+    {
+     "t": "17–21 s",
+     "nombre": "Remate",
+     "digo": "(Claude) Y tu jefe. Ayer me pidió que te escribiera un correo felicitándote.",
+     "como": "Entra la notificación del correo del jefe en la pantalla del portátil.",
+     "pantalla": ""
+    },
+    {
+     "t": "21–24 s",
+     "nombre": "Cierre",
+     "digo": "",
+     "como": "",
+     "pantalla": "Etiqueta al compañero que también lo hace 👇"
+    }
+   ],
+   "edicion": "CÓMICO (reserva). GANCHO 21 DIC: los dos ganchos salen de 05-Inteligencia-Competencia/ganchos-hablados/ganchos-hablados.md (frase DICHA de un reel que rindió 3x o más su mediana). Misma persona que el original, nunca abrir con «mi» o «yo». SE GRABA SOLO: celular en trípode a la altura del pecho, luz de frente, teleprompter con frases enteras (sin giros). Se graba de un tirón con la voz de Claude leída después (voz sintética, como el sketch del celular que vibra). Los cortes en cada réplica, sin aire. Sin música encima de las réplicas; un golpe de efecto en el remate.",
+   "descripcion": "Claude, ¿mi jefe sabe que tú haces mi trabajo? 🤫\n\nEtiqueta al compañero que también le pasa el trabajo a la inteligencia artificial.\n\n#Claude #InteligenciaArtificial #Humor",
+   "notas": "Opción para grabar solo, de reserva (ya hay 2 cómicos en la jornada: 11 y 12). Andrés es un nombre de ejemplo: se cambia por cualquiera que no sea un compañero real. Calidad propia: 90.",
+   "gancho": "Claude, ¿mi jefe sabe que tú haces mi trabajo?",
+   "textoPantalla": "TÍTULO FIJO: Claude, ¿mi jefe sabe? 🤫 · Etiqueta al compañero que también lo hace 👇"
   }
  ],
  "ideas": [],

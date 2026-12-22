@@ -1,6 +1,6 @@
 {
  "version": 3,
- "actualizado": "2026-12-21T19:04:58.000Z",
+ "actualizado": "2026-12-22T04:11:03.000Z",
  "inicioPlan": "",
  "guiones": [
   {
@@ -4701,104 +4701,6 @@
     "tt": ""
    },
    "metricas": {},
-   "n": 138,
-   "id": "nov-claude-5-cosas-r21b",
-   "titulo": "Pantalla dividida · 5 cosas nuevas de Claude que casi nadie conoce",
-   "formato": "Hablando a cámara",
-   "cat": "Tendencia",
-   "etapa": "TOFU",
-   "jornada": 13,
-   "duracion": "34–38 s",
-   "plantilla": "A · Lista con promesa grande (novedad en pantalla dividida, R23)",
-   "familia": "T7",
-   "seg1": "Arriba: la pantalla de inicio del celular con el widget de Claude ya puesto (es la 5, se adelanta en el cuadro 0); abajo Felipe de pie con el contador 1·2·3·4·5 vacío",
-   "objetivo": "Filtro viral 5/5: tema amplio (sacarle más a Claude), algo que se quiere tener (5 funciones, 2 gratis), referencia probada (Df9-ecmuw1f, 14,1x, promete «la quinta es la más brutal» y retiene hasta el final), prueba en el cuadro 0 (el widget) y algo que llevarse (la lista para guardar). Formato R23, el de Astra.",
-   "ganchos": [
-    {
-     "tipo": "A · Df9-ecmuw1f @diego.vetencourt 14,1x · dicho: «Es estúpida la cantidad de personas que tienen Claude y no conocen estos 5 proyectos que puedes usar en las próximas semanas para generar ingresos. El quinto es el más brutal pero menos personas lo conocen.»",
-     "txt": "Es estúpida la cantidad de personas que tienen Claude y no conocen estas 5 cosas que salieron este mes. La quinta es la más brutal y casi nadie la usa."
-    },
-    {
-     "tipo": "B · DgTFYNABdSk @diego.vetencourt 9,3x · dicho: «Anthropic acaba de conectar oficialmente Claude con ChatGPT. A partir de ahora puedes usar los dos modelos más potentes trabajando juntos.»",
-     "txt": "Anthropic acaba de convertir Claude en tu hoja de cálculo. A partir de ahora le pides un presupuesto y te lo arma con fórmulas."
-    }
-   ],
-   "escenas": [
-    {
-     "t": "0–5 s",
-     "nombre": "Gancho",
-     "digo": "Es estúpida la cantidad de personas que tienen Claude y no conocen estas 5 cosas que salieron este mes. La quinta es la más brutal y casi nadie la usa.",
-     "como": "Arriba: el widget de Claude en la pantalla del celular (cuadro 0). Abajo: Felipe, contador vacío.",
-     "pantalla": "TÍTULO FIJO: 5 cosas nuevas de Claude 🤯"
-    },
-    {
-     "t": "5–10 s",
-     "nombre": "1 · Hojas de cálculo",
-     "digo": "Uno: le pides un presupuesto y te arma la hoja de cálculo con fórmulas. Está hasta en el plan gratis.",
-     "como": "Arriba: escribes «presupuesto de diciembre» y aparece la hoja con pestañas y fórmulas.",
-     "pantalla": "1 · Claude Sheets (gratis)"
-    },
-    {
-     "t": "10–15 s",
-     "nombre": "2 · Pizarras",
-     "digo": "Dos: pizarras. Le tiras ideas sueltas, las ordena y te las vuelve documento o presentación.",
-     "como": "Arriba: notas sueltas que se agrupan solas y el botón de pasar a presentación.",
-     "pantalla": "2 · Pizarras → doc o presentación"
-    },
-    {
-     "t": "15–20 s",
-     "nombre": "3 · Adjuntos de Gmail",
-     "digo": "Tres: abre los PDF que te llegan al Gmail. Le dices «resúmeme el PDF que me llegó ayer» y lo lee.",
-     "como": "Arriba: el pedido en el chat y el resumen saliendo. Correo de prueba, nada de clientes.",
-     "pantalla": "3 · Lee tus PDF de Gmail"
-    },
-    {
-     "t": "20–25 s",
-     "nombre": "4 · Dos cuentas de Google",
-     "digo": "Cuatro: conectas tu Gmail personal y el del trabajo, y busca o agenda en los dos desde el mismo chat.",
-     "como": "Arriba: los dos correos conectados en Ajustes (tapar las direcciones).",
-     "pantalla": "4 · 2 cuentas de Google, 1 chat"
-    },
-    {
-     "t": "25–31 s",
-     "nombre": "5 · El widget",
-     "digo": "Y la quinta: le pides un widget para la pantalla del celular. Le dices qué quieres ver y te lo pone ahí.",
-     "como": "Arriba: el pedido en la app de Claude y el widget apareciendo en la pantalla de inicio.",
-     "pantalla": "5 · Tu propio widget 📱"
-    },
-    {
-     "t": "31–34 s",
-     "nombre": "Lo único",
-     "digo": "Lo único: varias están en beta, y la del widget es de planes pagos.",
-     "como": "",
-     "pantalla": "Algunas en beta · widget: Pro, Max y Ultra"
-    },
-    {
-     "t": "34–37 s",
-     "nombre": "Cierre",
-     "digo": "Guárdalo y mándaselo a alguien que use Claude.",
-     "como": "",
-     "pantalla": "Guárdalo 📌 Mándaselo a quien usa Claude"
-    }
-   ],
-   "edicion": "NOVEDAD R23 (pantalla dividida: clip arriba, Felipe abajo, solo subtítulos, como Astra). GANCHO 21 DIC: los dos ganchos salen de 05-Inteligencia-Competencia/ganchos-hablados/ganchos-hablados.md (frase DICHA de un reel que rindió 3x o más su mediana). Misma persona que el original, nunca abrir con «mi» o «yo». SE GRABA SOLO: celular en trípode a la altura del pecho, luz de frente, teleprompter con frases enteras (sin giros). SEGUNDO 1: el widget de Claude en la pantalla del celular. PLANTILLA: A · lista. De pie, pecho para arriba, primera palabra antes de 0,3 s, título fijo desde el cuadro 0 hasta el s3 o más, algo nuevo cada 2-3 s, subtítulos en 2 estilos alternos (condensada o tiras). PRUEBA DE GANCHO: se graban A y B; Juli exporta dos versiones que solo cambian los primeros 3 s. Contador 1-5 abajo a la izquierda, se llena con cada punto. Si se usa el gancho B, el punto 1 ya está dicho: se sigue con «Y no es lo único. Dos: pizarras…». Grabar las 5 pantallas reales ANTES de grabarse (ver notas). Nada de datos personales en las capturas.",
-   "descripcion": "5 cosas nuevas de Claude que casi nadie está usando 🤯\n\n1. Claude Sheets: le pides un presupuesto o un tracker y te arma la hoja de cálculo con fórmulas. Está en todos los planes, también el gratis.\n2. Pizarras: lluvia de ideas con la inteligencia artificial y, con un clic, documento o presentación.\n3. Lee los PDF adjuntos de tu Gmail.\n4. Conecta más de una cuenta de Google y busca o agenda en todas desde un solo chat (beta).\n5. Le pides un widget para la pantalla de tu celular (beta, Pro, Max y Ultra).\n\nGuárdalo y mándaselo a alguien que use Claude.\n\n#Claude #InteligenciaArtificial #Productividad",
-   "notas": "Pedido de Felipe (21 dic): «uno muy bien hecho sobre las novedades de Claude, lo nuevo que la gente no sabe». Fuente: registro oficial de cambios (confianza alta):\n1. Claude Sheets GA, 17 dic: «rolling out on all plans, including Free». https://claude.com/changelog/claude-sheets-is-generally-available\n2. Whiteboards GA, 17 dic, Free a Enterprise (en Free no se comparten por enlace). https://claude.com/changelog/claude-whiteboards-is-now-generally-available\n3. Adjuntos de Gmail, 12 nov (conector de Gmail; PDF u Office). https://claude.com/changelog/claude-reads-gmail-attachments\n4. Varias cuentas de Google, 16 dic, beta (el plan no lo dice). https://claude.com/changelog/connect-multiple-google-accounts\n5. Widget de pantalla de inicio, 14 dic, «in beta on Pro, Max, and Ultra plans», iPhone, iPad y Android. https://claude.com/changelog/home-screen-widgets-from-claude\nSe dejaron fuera a propósito porque ya tienen guion: quick write, traducción en vivo, Claude Design, instalar artifacts como app y tareas por voz. Fuera también lo que solo está en EE. UU. (finanzas personales, logins guardados). ANTES DE GRABAR: probar las 5 en la cuenta de Felipe y grabar cada pantalla. Si alguna no aparece en Colombia, se cambia por Claude en Apple Watch (todos los planes, 1 dic) o por «tu biblioteca» (chats y artifacts juntos, 14 dic). Calidad propia: 92 (gancho de la base con su promesa, prueba en el cuadro 0, contador, «lo único», cierre de guardar y enviar; pierde puntos por durar 37 s).",
-   "gancho": "Es estúpida la cantidad de personas que tienen Claude y no conocen estas 5 cosas que salieron este mes. La quinta es la más brutal y casi nadie la usa.",
-   "textoPantalla": "TÍTULO FIJO: 5 cosas nuevas de Claude 🤯 · 1 · Claude Sheets (gratis) · 2 · Pizarras → doc o presentación · 3 · Lee tus PDF de Gmail · 4 · 2 cuentas de Google, 1 chat · 5 · Tu propio widget 📱 · Algunas en beta · widget: Pro, Max y Ultra · Guárdalo 📌 Mándaselo a quien usa Claude"
-  },
-  {
-   "pilar": "IA para negocios",
-   "angulo": "",
-   "stories": "",
-   "estado": "listo",
-   "hora": "12:30",
-   "fecha": "",
-   "links": {
-    "ig": "",
-    "tt": ""
-   },
-   "metricas": {},
    "n": 139,
    "id": "h-negocios-2027-r21b",
    "titulo": "Pantalla dividida · 3 negocios que vas a ver por todas partes en 2027",
@@ -5059,6 +4961,107 @@
    "notas": "Opción para grabar solo, de reserva (ya hay 2 cómicos en la jornada: 11 y 12). Andrés es un nombre de ejemplo: se cambia por cualquiera que no sea un compañero real. Calidad propia: 90.",
    "gancho": "Claude, ¿mi jefe sabe que tú haces mi trabajo?",
    "textoPantalla": "TÍTULO FIJO: Claude, ¿mi jefe sabe? 🤫 · Etiqueta al compañero que también lo hace 👇"
+  },
+  {
+   "pilar": "IA para negocios",
+   "angulo": "",
+   "stories": "",
+   "estado": "listo",
+   "hora": "12:30",
+   "fecha": "",
+   "links": {
+    "ig": "",
+    "tt": ""
+   },
+   "metricas": {},
+   "n": 142,
+   "id": "nov-claude-5-cosas-r21c",
+   "titulo": "Pantalla dividida · 5 cosas nuevas de Claude que casi nadie conoce",
+   "formato": "Hablando a cámara",
+   "cat": "Tendencia",
+   "etapa": "TOFU",
+   "jornada": 13,
+   "duracion": "34–38 s",
+   "plantilla": "A · Lista con promesa grande (novedad en pantalla dividida, R23)",
+   "familia": "T7",
+   "seg1": "Arriba: la toma oficial del widget (00-gancho-widget-ios-pidiendo: se escribe el pedido y aparece el widget en el celular); abajo Felipe de pie con el contador 1·2·3·4·5 vacío",
+   "objetivo": "Filtro viral 5/5: tema amplio (sacarle más a Claude), algo que se quiere tener (5 funciones, 2 gratis), referencia probada (Df9-ecmuw1f, 14,1x, promete «la quinta es la más brutal» y retiene hasta el final), prueba en el cuadro 0 (el widget) y algo que llevarse (la lista para guardar). Formato R23, el de Astra.",
+   "ganchos": [
+    {
+     "tipo": "A · Df9-ecmuw1f @diego.vetencourt 14,1x · dicho: «Es estúpida la cantidad de personas que tienen Claude y no conocen estos 5 proyectos que puedes usar en las próximas semanas para generar ingresos. El quinto es el más brutal pero menos personas lo conocen.»",
+     "txt": "Es estúpida la cantidad de personas que tienen Claude y no conocen estas 5 cosas que salieron este mes. La quinta es la más brutal y casi nadie la usa."
+    },
+    {
+     "tipo": "B · DgTFYNABdSk @diego.vetencourt 9,3x · dicho: «Anthropic acaba de conectar oficialmente Claude con ChatGPT. A partir de ahora puedes usar los dos modelos más potentes trabajando juntos.»",
+     "txt": "Anthropic acaba de convertir Claude en tu hoja de cálculo. A partir de ahora le pides un presupuesto y te lo arma con fórmulas."
+    }
+   ],
+   "escenas": [
+    {
+     "t": "0–5 s",
+     "nombre": "Gancho",
+     "digo": "Es estúpida la cantidad de personas que tienen Claude y no conocen estas 5 cosas que salieron este mes. La quinta es la más brutal y casi nadie la usa.",
+     "como": "Arriba: tomas-elegidas/00-gancho-widget-ios-pidiendo.mp4. Abajo: Felipe, contador vacío.",
+     "pantalla": "TÍTULO FIJO: 5 cosas nuevas de Claude 🤯"
+    },
+    {
+     "t": "5–10 s",
+     "nombre": "1 · Hojas de cálculo",
+     "digo": "Uno: le pides un presupuesto y te arma la hoja de cálculo con fórmulas. Está hasta en el plan gratis.",
+     "como": "Arriba: 01-sheets-hoja-con-formulas.mp4 (la tabla se llena sola); si hace falta, 01b-sheets-imagen-zoom.mp4.",
+     "pantalla": "1 · Claude Sheets (gratis)"
+    },
+    {
+     "t": "10–15 s",
+     "nombre": "2 · Pizarras",
+     "digo": "Dos: pizarras. Le tiras ideas sueltas, las ordena y te las vuelve documento o presentación.",
+     "como": "Arriba: 02a-pizarra-notas.mp4 y 02b-pizarra-se-ordena.mp4 (las notas se ordenan en una línea de tiempo).",
+     "pantalla": "2 · Pizarras → doc o presentación"
+    },
+    {
+     "t": "15–20 s",
+     "nombre": "3 · Adjuntos de Gmail",
+     "digo": "Tres: abre los PDF que te llegan al Gmail. Le dices «resúmeme el PDF que me llegó ayer» y lo lee.",
+     "como": "Arriba: 03-gmail-pdf-zoom.mp4 (imagen oficial: Claude baja el adjunto y resume un contrato en PDF).",
+     "pantalla": "3 · Lee tus PDF de Gmail"
+    },
+    {
+     "t": "20–25 s",
+     "nombre": "4 · Apple Watch",
+     "digo": "Cuatro: Claude ya está en el Apple Watch, en todos los planes. Le hablas desde la muñeca.",
+     "como": "Arriba: 04-apple-watch.mp4.",
+     "pantalla": "4 · Claude en tu Apple Watch ⌚"
+    },
+    {
+     "t": "25–31 s",
+     "nombre": "5 · El widget",
+     "digo": "Y la quinta: le pides un widget para la pantalla del celular. Le dices qué quieres ver, por ejemplo tu próxima reunión con el botón para entrar, y te lo pone ahí.",
+     "como": "Arriba: 05a-widget-ios-a-la-pantalla.mp4 y 05b-widget-ios-ejemplos.mp4 (Android: 05c).",
+     "pantalla": "5 · Tu propio widget 📱"
+    },
+    {
+     "t": "31–34 s",
+     "nombre": "Lo único",
+     "digo": "Lo único: varias están en beta, y la del widget es de planes pagos.",
+     "como": "",
+     "pantalla": "Algunas en beta · widget: Pro, Max y Ultra"
+    },
+    {
+     "t": "34–38 s",
+     "nombre": "Cierre",
+     "digo": "Guárdalo y mándaselo a alguien que use Claude.",
+     "como": "",
+     "pantalla": "Guárdalo 📌 Mándaselo a quien usa Claude"
+    }
+   ],
+   "edicion": "NOVEDAD R23 (pantalla dividida: clip arriba, Felipe abajo, solo subtítulos, como Astra). GANCHO 21 DIC: los dos ganchos salen de 05-Inteligencia-Competencia/ganchos-hablados/ganchos-hablados.md (frase DICHA de un reel que rindió 3x o más su mediana). Misma persona que el original, nunca abrir con «mi» o «yo». SE GRABA SOLO: celular en trípode a la altura del pecho, luz de frente, teleprompter con frases enteras (sin giros). SEGUNDO 1: el widget de Claude en la pantalla del celular. PLANTILLA: A · lista. De pie, pecho para arriba, primera palabra antes de 0,3 s, título fijo desde el cuadro 0 hasta el s3 o más, algo nuevo cada 2-3 s, subtítulos en 2 estilos alternos (condensada o tiras). PRUEBA DE GANCHO: se graban A y B; Juli exporta dos versiones que solo cambian los primeros 3 s. Contador 1-5 abajo a la izquierda, se llena con cada punto. Si se usa el gancho B, el punto 1 ya está dicho: se sigue con «Y no es lo único. Dos: pizarras…». Nada de datos personales en las capturas. TOMAS LISTAS en 02-Contenido/Instagram/Reels/novedades-dic-2026/claude-5-cosas/tomas-elegidas/ (1080x960, sin audio, numeradas en el orden del guion; LEEME.md en la carpeta). Crédito en pantalla: «Video: Anthropic». Felipe solo graba su parte de abajo.",
+   "descripcion": "5 cosas nuevas de Claude que casi nadie está usando 🤯\n\n1. Claude Sheets: le pides un presupuesto o un tracker y te arma la hoja de cálculo con fórmulas. Está en todos los planes, también el gratis.\n2. Pizarras: lluvia de ideas con la inteligencia artificial y, con un clic, documento o presentación.\n3. Lee los PDF adjuntos de tu Gmail.\n4. Claude ya está en el Apple Watch, en todos los planes.\n5. Le pides un widget para la pantalla de tu celular (beta, Pro, Max y Ultra).\n\nGuárdalo y mándaselo a alguien que use Claude.\n\n#Claude #InteligenciaArtificial #Productividad",
+   "notas": "Pedido de Felipe (21 dic): «uno muy bien hecho sobre las novedades de Claude, lo nuevo que la gente no sabe». Fuente: registro oficial de cambios (confianza alta):\n1. Claude Sheets GA, 17 dic: «rolling out on all plans, including Free». https://claude.com/changelog/claude-sheets-is-generally-available\n2. Whiteboards GA, 17 dic, Free a Enterprise (en Free no se comparten por enlace). https://claude.com/changelog/claude-whiteboards-is-now-generally-available\n3. Adjuntos de Gmail, 12 nov (conector de Gmail; PDF u Office). https://claude.com/changelog/claude-reads-gmail-attachments\n4. Claude en Apple Watch, 1 dic, «available on all plans». https://claude.com/changelog/claude-comes-to-apple-watch (cambiado el 21 dic: de las 2 cuentas de Google no hay video oficial y Felipe no graba esas pantallas)\n5. Widget de pantalla de inicio, 14 dic, «in beta on Pro, Max, and Ultra plans», iPhone, iPad y Android. https://claude.com/changelog/home-screen-widgets-from-claude\nSe dejaron fuera a propósito porque ya tienen guion: quick write, traducción en vivo, Claude Design, instalar artifacts como app y tareas por voz. Fuera también lo que solo está en EE. UU. (finanzas personales, logins guardados). Las tomas salen de los videos oficiales del canal de YouTube de Claude y del registro de cambios (LEEME.md de la carpeta). Felipe solo graba su parte. Calidad propia: 92 (gancho de la base con su promesa, prueba en el cuadro 0, contador, «lo único», cierre de guardar y enviar; pierde puntos por durar 37 s).",
+   "gancho": "Es estúpida la cantidad de personas que tienen Claude y no conocen estas 5 cosas que salieron este mes. La quinta es la más brutal y casi nadie la usa.",
+   "textoPantalla": "TÍTULO FIJO: 5 cosas nuevas de Claude 🤯 · 1 · Claude Sheets (gratis) · 2 · Pizarras → doc o presentación · 3 · Lee tus PDF de Gmail · 4 · Claude en tu Apple Watch ⌚ · 5 · Tu propio widget 📱 · Algunas en beta · widget: Pro, Max y Ultra · Guárdalo 📌 Mándaselo a quien usa Claude",
+   "reemplaza": [
+    "nov-claude-5-cosas-r21b"
+   ]
   }
  ],
  "ideas": [],
@@ -5281,7 +5284,8 @@
   "v10-pov-boton",
   "t-vacaciones-v2-r7",
   "v10-pov-navidad",
-  "g26-v10"
+  "g26-v10",
+  "nov-claude-5-cosas-r21b"
  ],
  "notas": "",
  "checks": {}

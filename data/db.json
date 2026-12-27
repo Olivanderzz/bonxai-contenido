@@ -1,6 +1,6 @@
 {
  "version": 3,
- "actualizado": "2026-12-22T04:11:03.000Z",
+ "actualizado": "2026-12-27T01:34:17.000Z",
  "inicioPlan": "",
  "guiones": [
   {
@@ -5062,6 +5062,209 @@
    "reemplaza": [
     "nov-claude-5-cosas-r21b"
    ]
+  },
+  {
+   "pilar": "IA para negocios",
+   "angulo": "",
+   "stories": "",
+   "estado": "listo",
+   "hora": "12:30",
+   "fecha": "",
+   "links": {
+    "ig": "",
+    "tt": ""
+   },
+   "metricas": {},
+   "formato": "Hablando a cámara",
+   "cat": "Tendencia",
+   "etapa": "TOFU",
+   "id": "nov-claude-x2-fiestas-r26",
+   "n": 143,
+   "jornada": 17,
+   "titulo": "Pantalla dividida · Sácale el doble a Claude de aquí al 3 de enero (5 pasos)",
+   "duracion": "34–38 s",
+   "plantilla": "A · Lista con promesa grande y fecha límite (novedad en pantalla dividida, R23)",
+   "familia": "T7",
+   "seg1": "Arriba: un boceto de pizarra que se convierte en app (00-gancho-boceto-a-app) con el texto grande «x2 hasta el 3 de enero»; abajo Felipe de pie con el contador 1·2·3·4·5 vacío",
+   "objetivo": "Filtro viral 5/5: tema amplio (quien paga Claude quiere sacarle más), algo que se quiere tener (el doble de uso gratis por unos días), referencia probada (DcaVgW7zYOJ, 594x: «Así puedes… en 9 pasos»), prueba en el cuadro 0 (boceto → app) y algo que llevarse (5 pasos con fecha límite: urgencia real para guardar y enviar). FECHA LÍMITE: publicar el lun 28 o mar 29 dic.",
+   "ganchos": [
+    {
+     "tipo": "A · DcaVgW7zYOJ @ortegoat 594,3x · dicho: «Así puedes armar tu propio Jarvis en un fin de semana en 9 pasos.»",
+     "txt": "Así puedes sacarle el doble a Claude de aquí al 3 de enero, en 5 pasos."
+    },
+    {
+     "tipo": "B · Dga-qSkScWF @diego.vetencourt 19,4x · dicho: «Borra ChatGPT de tu teléfono ahora mismo si todavía lo tienes instalado, vamos a hacer algo mejor. Abre…»",
+     "txt": "Abre Claude ahora mismo si pagas el plan: hasta el 3 de enero todo lo que hagas te cuenta la mitad."
+    }
+   ],
+   "escenas": [
+    {
+     "t": "0–4 s",
+     "nombre": "Gancho",
+     "digo": "Así puedes sacarle el doble a Claude de aquí al 3 de enero, en 5 pasos.",
+     "como": "Arriba: tomas-elegidas/00-gancho-boceto-a-app.mp4 con «x2» grande encima. Abajo: Felipe, contador vacío.",
+     "pantalla": "TÍTULO FIJO: Claude rinde x2 hasta el 3 de enero ⏳"
+    },
+    {
+     "t": "4–8 s",
+     "nombre": "Contexto",
+     "digo": "Anthropic puso el uso al doble en las fiestas: todo lo que hagas te cuenta la mitad del límite.",
+     "como": "Arriba: sigue 00-gancho-boceto-a-app.mp4.",
+     "pantalla": "Todo cuenta la mitad de tu límite"
+    },
+    {
+     "t": "8–12 s",
+     "nombre": "1 · Opus 5.6",
+     "digo": "Uno: usa Opus 5.6 para lo pesado, que es el modelo que más rápido se te acaba.",
+     "como": "Arriba: 01-opus-pesado-jarabe.mp4.",
+     "pantalla": "1 · Opus 5.6 para lo pesado"
+    },
+    {
+     "t": "12–16 s",
+     "nombre": "2 · El proyecto grande",
+     "digo": "Dos: termina ese proyecto que tenías pausado. La página, la app o la presentación.",
+     "como": "Arriba: 02-proyecto-pagina-web.mp4.",
+     "pantalla": "2 · Termina el proyecto pausado"
+    },
+    {
+     "t": "16–20 s",
+     "nombre": "3 · Tareas largas",
+     "digo": "Tres: pásale las tareas largas en Claude Code, que es lo que más consume.",
+     "como": "Arriba: 03-tareas-largas-blender.mp4.",
+     "pantalla": "3 · Tareas largas en Claude Code"
+    },
+    {
+     "t": "20–24 s",
+     "nombre": "4 · Skills y plantillas",
+     "digo": "Cuatro: arma ahora tus skills y tus plantillas. Se quedan para todo el año.",
+     "como": "Arriba: 04-plantillas-hoja.mp4 (recortar a 4 s).",
+     "pantalla": "4 · Skills y plantillas para 2027"
+    },
+    {
+     "t": "24–29 s",
+     "nombre": "5 · Proyecto 2027",
+     "digo": "Y cinco: crea un proyecto para 2027 con tus documentos, tus metas y tus números, y pídele el plan del año.",
+     "como": "Arriba: 05-plan-2027-pizarra.mp4 (recortar a 5 s).",
+     "pantalla": "5 · Tu plan 2027 en un proyecto"
+    },
+    {
+     "t": "29–34 s",
+     "nombre": "Lo único",
+     "digo": "Lo único: no aplica al plan gratis ni a cuentas creadas después del 21 de diciembre, y se acaba el 3 de enero a las 7 de la noche, hora Colombia.",
+     "como": "",
+     "pantalla": "No aplica: plan gratis ni cuentas nuevas · termina 3 ene, 7 p. m. 🇨🇴"
+    },
+    {
+     "t": "34–37 s",
+     "nombre": "Cierre",
+     "digo": "Guárdalo y mándaselo a alguien que pague Claude.",
+     "como": "",
+     "pantalla": "Guárdalo 📌 Mándaselo a quien paga Claude"
+    }
+   ],
+   "edicion": "NOVEDAD R23 (pantalla dividida: clip arriba 1080x960, Felipe abajo, solo subtítulos en 2 estilos alternos, música «Love Me» de JMSN sin voz cantada). Es el formato del viral de Kling (43.541 de alcance, 25,8 % de salto) y de Astra: R23 queda declarado GANADOR el 26 dic. GANCHO 21 DIC: los dos ganchos salen de la frase DICHA de un reel que rindió 3x o más su mediana; misma persona; nunca abrir con «mi» o «yo». SE GRABA SOLO: celular en trípode a la altura del pecho, luz de frente, teleprompter con frases enteras, primera palabra antes de 0,3 s. Título fijo desde el cuadro 0 hasta el s3 o más, algo nuevo arriba cada 2-3 s, contador 1-5 abajo a la izquierda. PRUEBA DE GANCHO: se graban A y B; Juli exporta dos versiones que solo cambian los primeros 3 s (la B como Reel de prueba). Crédito en pantalla: «Video: Anthropic». Nada de datos personales en pantalla. SEGUNDO 1: boceto de pizarra convirtiéndose en app, con «x2» grande. Si se usa el gancho B, el contexto ya está dicho: se salta la escena «Contexto» y se sigue con «Uno: usa Opus 5.6…». TOMAS LISTAS en 02-Contenido/Instagram/Reels/novedades-dic-2026/claude-x2-fiestas/tomas-elegidas/ (LEEME.md en la carpeta). Felipe solo graba su parte de abajo. FECHA LÍMITE: tiene que salir el lun 28 o el mar 29 dic; después pierde sentido.",
+   "descripcion": "Claude rinde el doble hasta el 3 de enero: así le sacas provecho en 5 pasos ⏳\n\nAnthropic puso el uso de Claude al doble por las fiestas: todo lo que hagas cuenta la mitad de tu límite de 5 horas y del semanal.\n\n1. Usa Opus 5.6 para lo pesado.\n2. Termina el proyecto que tenías pausado: la página, la app o la presentación.\n3. Pásale las tareas largas en Claude Code.\n4. Arma tus skills y plantillas: te quedan para todo el año.\n5. Crea un proyecto 2027 con tus documentos, metas y números, y pídele el plan del año.\n\nVale en Pro, Max, Ultra y Team (web, escritorio, celular y Claude Code). No aplica al plan gratis, a la API ni a cuentas creadas después del 21 de diciembre. Termina el 3 de enero a las 7 p. m., hora Colombia.\n\nGuárdalo y mándaselo a alguien que pague Claude.\n\n#Claude #InteligenciaArtificial #ClaudeCode",
+   "notas": "Pedido de Felipe (26 dic): «maxear la cuenta ahora porque está en por 2 para Claude… con un buen gancho, una buena estructura». Felipe creía que iba hasta el 6 ene: es hasta el 3 ene 4 p. m. PT = 7 p. m. Colombia. Fuente oficial (confianza alta): https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion . Detalles: Pro, Max, Ultra, Team y Enterprise por puestos; no Free, API, créditos ni nubes (Bedrock, Google Cloud, Foundry); solo cuentas creadas antes del 21 dic 10 a. m. PT; App Store y Google Play incluidos; en Pro, Fable sigue con créditos; pueden cerrarla antes a suscriptores nuevos. El reinicio único venció el 24 dic (no se menciona). Los 5 pasos son recomendación propia, no de Anthropic. Calidad propia: 92 (gancho de la base 594x con la misma promesa y persona, prueba en el cuadro 0, contador, «lo único» con las condiciones reales, urgencia de fecha; pierde por durar 37 s).",
+   "gancho": "Así puedes sacarle el doble a Claude de aquí al 3 de enero, en 5 pasos.",
+   "textoPantalla": "TÍTULO FIJO: Claude rinde x2 hasta el 3 de enero ⏳ · Todo cuenta la mitad de tu límite · 1 · Opus 5.6 para lo pesado · 2 · Termina el proyecto pausado · 3 · Tareas largas en Claude Code · 4 · Skills y plantillas para 2027 · 5 · Tu plan 2027 en un proyecto · No aplica: plan gratis ni cuentas nuevas · termina 3 ene, 7 p. m. 🇨🇴 · Guárdalo 📌 Mándaselo a quien paga Claude"
+  },
+  {
+   "pilar": "IA para negocios",
+   "angulo": "",
+   "stories": "",
+   "estado": "listo",
+   "hora": "12:30",
+   "fecha": "",
+   "links": {
+    "ig": "",
+    "tt": ""
+   },
+   "metricas": {},
+   "formato": "Hablando a cámara",
+   "cat": "Tendencia",
+   "etapa": "TOFU",
+   "id": "nov-opus-56-comercial-r26",
+   "n": 144,
+   "jornada": 18,
+   "titulo": "Pantalla dividida · Este comercial nadie lo grabó (Claude Opus 5.6)",
+   "duracion": "35–38 s",
+   "plantilla": "A · Novedad con prueba en el cuadro 0 + lista (estructura del viral de Kling, R23)",
+   "familia": "T1",
+   "seg1": "Arriba: el comercial de jarabe sobre panqueques que hizo Opus 5.6 con código (01-gancho-jarabe-panqueques); abajo Felipe de pie con el contador vacío",
+   "objetivo": "Copia la estructura de nuestro viral (DhRLvLjhG2Y, Kling: 43.541 de alcance, 1.155 guardados): frase polémica sobre un oficio + «esto nadie lo hizo» + prueba visual espectacular desde el cuadro 0 + algo nuevo cada 2-3 s + un truco para llevarse. Filtro viral 5/5: tema amplio (la IA ya hace comerciales), algo que se quiere tener (videos sin cámara), referencia probada (nuestro viral ~100x la mediana y DhXyaAaCsVV 9x), prueba en el cuadro 0 (el jarabe) y algo que llevarse (el truco: pedirle que lo programe).",
+   "ganchos": [
+    {
+     "tipo": "A · DhRLvLjhG2Y @felipeolivares.ia (nuestro viral, ~100x la mediana) · dicho: «La inteligencia artificial pone en juego el trabajo de los ilustradores. Esta pelea de anime nadie la dibujó…»",
+     "txt": "La inteligencia artificial pone en juego el trabajo de los que graban comerciales. Este comercial nadie lo grabó: lo programó Claude."
+    },
+    {
+     "tipo": "B · DhXyaAaCsVV @soyenriquerocha 9x · dicho: «Le pediste a Claude un juego de piratas y te dio esto. Y no le escribas realista. Mejor usa estas 12 palabras.»",
+     "txt": "Le pediste a Claude un video y te dijo que no hace videos. Mejor pídele que lo programe: así salió este comercial."
+    }
+   ],
+   "escenas": [
+    {
+     "t": "0–5 s",
+     "nombre": "Gancho",
+     "digo": "La inteligencia artificial pone en juego el trabajo de los que graban comerciales. Este comercial nadie lo grabó: lo programó Claude.",
+     "como": "Arriba: tomas-elegidas/01-gancho-jarabe-panqueques.mp4. Abajo: Felipe, contador vacío.",
+     "pantalla": "TÍTULO FIJO: Este comercial nadie lo grabó 🎬"
+    },
+    {
+     "t": "5–10 s",
+     "nombre": "1 · Su propio simulador",
+     "digo": "Uno: Opus 5.6 se inventó su propio simulador de líquidos y de luz, desde cero, sin un solo archivo.",
+     "como": "Arriba: 02-comercial-completo.mp4.",
+     "pantalla": "1 · Su propio simulador, sin archivos"
+    },
+    {
+     "t": "10–15 s",
+     "nombre": "2 · Cámara lenta",
+     "digo": "Dos: esta cámara lenta tampoco existe. El globo, la leche, el fósforo: todo simulado.",
+     "como": "Arriba: 03a-globo → 03b-leche → 03c-fosforo (1,5 s c/u); 03d-crispetas de reserva.",
+     "pantalla": "2 · Cámara lenta 100 % simulada"
+    },
+    {
+     "t": "15–19 s",
+     "nombre": "3 · Del bosque a los átomos",
+     "digo": "Tres: un zoom desde un bosque hasta los átomos, hecho con código.",
+     "como": "Arriba: 04a-zoom-secuoyas (2 s) → 04b-zoom-atomos (2 s).",
+     "pantalla": "3 · Del bosque a los átomos"
+    },
+    {
+     "t": "19–24 s",
+     "nombre": "4 · Blender",
+     "digo": "Cuatro: armó el Golden Gate en Blender usando solo el mouse y el teclado, como lo haría una persona.",
+     "como": "Arriba: 05-golden-gate-blender.mp4.",
+     "pantalla": "4 · Blender, solo con mouse y teclado"
+    },
+    {
+     "t": "24–29 s",
+     "nombre": "5 · Rompecabezas",
+     "digo": "Y cinco: armó rompecabezas sin ver la imagen. Cinco de cinco. El modelo anterior, cero.",
+     "como": "Arriba: 06-rompecabezas-solo.mp4.",
+     "pantalla": "5 · Rompecabezas: 5/5 (antes 0/5)"
+    },
+    {
+     "t": "29–34 s",
+     "nombre": "Lo único + el truco",
+     "digo": "Lo único: no es un modelo de video. El truco es pedirle que lo programe: «hazme en código una animación de…».",
+     "como": "",
+     "pantalla": "No hace video: lo programa 💡 «Hazme en código una animación de…»"
+    },
+    {
+     "t": "34–37 s",
+     "nombre": "Cierre",
+     "digo": "Guárdalo y mándaselo a quien todavía cree que la IA solo escribe textos.",
+     "como": "",
+     "pantalla": "Guárdalo 📌 Mándaselo a quien cree que la IA solo escribe"
+    }
+   ],
+   "edicion": "NOVEDAD R23 (pantalla dividida: clip arriba 1080x960, Felipe abajo, solo subtítulos en 2 estilos alternos, música «Love Me» de JMSN sin voz cantada). Es el formato del viral de Kling (43.541 de alcance, 25,8 % de salto) y de Astra: R23 queda declarado GANADOR el 26 dic. GANCHO 21 DIC: los dos ganchos salen de la frase DICHA de un reel que rindió 3x o más su mediana; misma persona; nunca abrir con «mi» o «yo». SE GRABA SOLO: celular en trípode a la altura del pecho, luz de frente, teleprompter con frases enteras, primera palabra antes de 0,3 s. Título fijo desde el cuadro 0 hasta el s3 o más, algo nuevo arriba cada 2-3 s, contador 1-5 abajo a la izquierda. PRUEBA DE GANCHO: se graban A y B; Juli exporta dos versiones que solo cambian los primeros 3 s (la B como Reel de prueba). Crédito en pantalla: «Video: Anthropic». Nada de datos personales en pantalla. SEGUNDO 1: el jarabe cayendo sobre los panqueques (se ve como comercial real). Si se usa el gancho B, el truco ya está dicho: en «Lo único» queda solo «Lo único: no es un modelo de video, todo lo hace programando». TOMAS LISTAS en 02-Contenido/Instagram/Reels/novedades-dic-2026/opus-sonnet-5-6/tomas-elegidas/ (LEEME.md en la carpeta). Felipe solo graba su parte de abajo.",
+   "descripcion": "Este comercial lo hizo Claude Opus 5.6 con código: sin cámara y sin un solo archivo 🎬\n\nLo que mostró Anthropic con el nuevo modelo de inteligencia artificial:\n1. Un comercial de jarabe con su propio simulador de líquidos y de luz, hecho desde cero.\n2. Cámara lenta de un globo, leche y un fósforo: todo simulado.\n3. Un zoom desde un bosque de secuoyas hasta los átomos, renderizado con código.\n4. El Golden Gate armado en Blender usando solo mouse y teclado.\n5. Rompecabezas armados sin ver la imagen: 5 de 5 (Opus 5.5 hizo 0 de 5).\n\nOpus 5.6 no es un modelo de video: todo lo hace programando. El truco es pedirle «hazme en código una animación de…». Está en los planes pagos de Claude; en el plan gratis te llega Sonnet 5.6. Algunos videos del anuncio van acelerados.\n\n¿Le pone en juego el trabajo a los que graban comerciales? Te leo 👇\n\nFuente: anuncio de Anthropic, 21 dic 2026.\n\n#Claude #InteligenciaArtificial #Anthropic",
+   "notas": "Pedido de Felipe (26 dic): «las actualizaciones de Claude, todo lo que se puede hacer con Opus 5.6». Fuente oficial (confianza alta): https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 (21 dic 2026). Citas: Opus 5.6 «is not an image or video model… It does so by writing software»; el comercial «built its own fluid simulator and light renderer from scratch… without any external files»; cámara lenta con simulaciones y software 3D; zoom renderizado con código; Golden Gate en Blender solo con mouse y teclado (construcción acelerada); rompecabezas 5/5 en 13-17 min sin la imagen guía, Opus 5.5 0/5 (videos acelerados). Disponibilidad: Opus 5.6 y Sonnet 5.6 en todos los planes pagos; Free recibe Sonnet 5.6 por defecto; mismo precio. Se deja fuera (cabe en otro guion): Sonnet 5.6 en auditorías (94 % vs 65 % de errores) y Claude 3D Builds (beta). La pregunta del caption copia el patrón de la competencia de esta semana (novedad + debate: DhRt0B7zaI1 121x «¿Qué opinas de esto?»). Calidad propia: 93 (estructura de nuestro viral, prueba en el cuadro 0, algo nuevo cada 2-3 s, contador, «lo único» con truco para llevarse; pierde por durar 37 s).",
+   "gancho": "La inteligencia artificial pone en juego el trabajo de los que graban comerciales. Este comercial nadie lo grabó: lo programó Claude.",
+   "textoPantalla": "TÍTULO FIJO: Este comercial nadie lo grabó 🎬 · 1 · Su propio simulador, sin archivos · 2 · Cámara lenta 100 % simulada · 3 · Del bosque a los átomos · 4 · Blender, solo con mouse y teclado · 5 · Rompecabezas: 5/5 (antes 0/5) · No hace video: lo programa 💡 «Hazme en código una animación de…» · Guárdalo 📌 Mándaselo a quien cree que la IA solo escribe"
   }
  ],
  "ideas": [],

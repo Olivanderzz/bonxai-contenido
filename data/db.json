@@ -1,6 +1,6 @@
 {
  "version": 3,
- "actualizado": "2026-12-27T01:34:17.000Z",
+ "actualizado": "2026-12-27T02:33:57.000Z",
  "inicioPlan": "",
  "guiones": [
   {
@@ -3521,188 +3521,6 @@
     "tt": ""
    },
    "metricas": {},
-   "n": 133,
-   "id": "nov-quick-write-r21",
-   "titulo": "Pantalla dividida · Escribe hablando en cualquier app (Claude quick write)",
-   "formato": "Hablando a cámara",
-   "cat": "Tendencia",
-   "etapa": "TOFU",
-   "fecha": "2026-12-25",
-   "jornada": 1,
-   "duracion": "20–24 s",
-   "plantilla": "C · El hallazgo (novedad en pantalla dividida, R23)",
-   "familia": "T3",
-   "seg1": "Arriba: un correo de Gmail escribiéndose solo mientras una mano sostiene Ctrl derecho; abajo Felipe sin tocar el teclado",
-   "objetivo": "Filtro viral 5/5: tema amplio (escribir más rápido), algo que se quiere tener y es gratis, referencia probada, prueba en el cuadro 0 y algo que llevarse (dónde se activa). Formato R23, el de Astra (39 % de salto, 1.670 de alcance).",
-   "ganchos": [
-    {
-     "tipo": "A · DgXYebSIshd @marketingconlaurita 57,7x · dicho: «Todo el mundo está pidiendo un generador de vídeos con IA que sea gratis y creo que he encontrado uno.»",
-     "txt": "Todo el mundo quiere escribir sin teclear, y creo que encontré cómo… gratis."
-    },
-    {
-     "tipo": "B · DeBS0d2xMn_ @ortegoat 7,9x · dicho: «Alguien creó un repositorio que hace lo mismo que Eleven Labs y Whisperflow, pero corriendo directo en tu computadora y gratis.»",
-     "txt": "Claude acaba de sacar lo mismo que las apps de dictado que pagas, en tu computador y gratis."
-    }
-   ],
-   "escenas": [
-    {
-     "t": "0–3 s",
-     "nombre": "Gancho",
-     "digo": "Todo el mundo quiere escribir sin teclear, y creo que encontré cómo… gratis.",
-     "como": "Arriba: Gmail, el texto aparece solo. Abajo: Felipe con las manos lejos del teclado.",
-     "pantalla": "TÍTULO FIJO: Escribe hablando, en cualquier app ⌨️"
-    },
-    {
-     "t": "3–7 s",
-     "nombre": "Entrega",
-     "digo": "Mantienes Ctrl derecho, hablas, y Claude lo escribe donde tengas el cursor.",
-     "como": "Arriba: el dedo sosteniendo la tecla y el texto entrando.",
-     "pantalla": "Ctrl derecho + hablas = escrito ✅"
-    },
-    {
-     "t": "7–12 s",
-     "nombre": "Escalada 1",
-     "digo": "Un correo, un WhatsApp Web, un documento. Donde sea.",
-     "como": "Arriba: tres cortes rápidos, una app por corte.",
-     "pantalla": "Correo · WhatsApp Web · Docs"
-    },
-    {
-     "t": "12–16 s",
-     "nombre": "Escalada 2",
-     "digo": "Y si hablas desordenado, te lo devuelve ordenado.",
-     "como": "Arriba: lo dicho a trompicones a la izquierda, el texto limpio a la derecha.",
-     "pantalla": "Hablas desordenado → sale ordenado"
-    },
-    {
-     "t": "16–20 s",
-     "nombre": "Lo único",
-     "digo": "Lo único: solo escucha mientras sostienes la tecla. Se prende en Ajustes, App de escritorio.",
-     "como": "Arriba: la pantalla de Ajustes con el interruptor.",
-     "pantalla": "Ajustes › App de escritorio › Dictate anywhere"
-    },
-    {
-     "t": "20–23 s",
-     "nombre": "Cierre",
-     "digo": "Guárdalo y pruébalo hoy.",
-     "como": "",
-     "pantalla": "Guárdalo 📌"
-    }
-   ],
-   "edicion": "NOVEDAD R23 (pantalla dividida sencilla: clip arriba, Felipe abajo, solo subtítulos, como Astra). GANCHO 21 DIC: los dos ganchos salen de 05-Inteligencia-Competencia/ganchos-hablados/ganchos-hablados.md (frase DICHA de un reel que rindió 3x o más su mediana). Misma persona que el original, nunca abrir con «mi» o «yo». SEGUNDO 1: el correo escribiéndose solo arriba. PLANTILLA: C · hallazgo. De pie, pecho para arriba, primera palabra antes de 0,3 s, título fijo desde el cuadro 0 hasta el s3 o más, algo nuevo cada 2-3 s, subtítulos en 2 estilos alternos (condensada o tiras). PRUEBA DE GANCHO: se graban A y B; Juli exporta dos versiones que solo cambian los primeros 3 s. Grabar la pantalla real del PC (Claude Desktop con quick write encendido). En Mac la tecla es Command derecho: decirlo en el caption. Crédito: «Claude quick write (beta)».",
-   "descripcion": "Claude ya escribe por ti mientras hablas, en cualquier app y gratis ⌨️\n\nSe llama quick write y está en beta en Claude Desktop (Mac, Windows y Linux), también en el plan gratis. Mantienes Ctrl derecho (Command derecho en Mac), hablas y el texto aparece donde tengas el cursor: un correo, WhatsApp Web, un documento. Si hablas desordenado, te lo devuelve ordenado.\n\nSe prende en Ajustes › App de escritorio › Dictate anywhere. Solo escucha mientras sostienes la tecla.\n\nGuárdalo y pruébalo hoy.\n\n#Claude #InteligenciaArtificial #Productividad",
-   "notas": "Radar 21 dic 2026, ficha 3. Fuentes (confianza alta): https://claude.com/changelog/dictate-with-quick-write y https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop (17 dic 2026; beta en Free, Pro, Max y Ultra; Right Ctrl en Windows/Linux, Right Command en Mac; no toma capturas). Antes de grabar: prenderlo y probar que dicta bien en español. Si llega editado a más tardar el 23, sale el vie 25; si no, la primera fecha libre.",
-   "gancho": "Todo el mundo quiere escribir sin teclear, y creo que encontré cómo… gratis.",
-   "textoPantalla": "TÍTULO FIJO: Escribe hablando, en cualquier app ⌨️ · Ctrl derecho + hablas = escrito ✅ · Correo · WhatsApp Web · Docs · Hablas desordenado → sale ordenado · Ajustes › App de escritorio › Dictate anywhere · Guárdalo 📌"
-  },
-  {
-   "pilar": "IA para negocios",
-   "angulo": "",
-   "stories": "",
-   "estado": "listo",
-   "hora": "12:30",
-   "links": {
-    "ig": "",
-    "tt": ""
-   },
-   "metricas": {},
-   "n": 134,
-   "id": "h-trabajo-ia-2027-r21",
-   "titulo": "Hablado con diagrama · El trabajo de IA más buscado de 2027",
-   "formato": "Hablando a cámara",
-   "cat": "Resultado",
-   "etapa": "TOFU",
-   "fecha": "2027-01-03",
-   "jornada": 2,
-   "duracion": "30–34 s",
-   "plantilla": "A · Lista con promesa grande",
-   "familia": "T7",
-   "seg1": "Plano medio con el título fijo y el contador 1·2·3·4 vacío; en el s3 entra arriba la tienda con «3 h/semana → 0»",
-   "objetivo": "Filtro viral 5/5. Referencia: @itsmariahbrunner DhOgtflxWBX, 8,2 veces su mediana y 570 comentarios con DEPLOY (desarmado en 00-Estrategia/referencias-reels/2026-12-21-DhOgtflxWBX/). Se copia: plata + 2027 en el s0, qué es el trabajo a los 5 s, los pasos con contador. Se quita: su presentación de 10 s en la mitad.",
-   "ganchos": [
-    {
-     "tipo": "A · DhOgtflxWBX @itsmariahbrunner 8,2x · dicho: «You don't need to be broke in 2027. You can land a six-figure job in AI, and there's a free training from Anthropic to get you started.»",
-     "txt": "No tienes que empezar 2027 sin plata. Hay un trabajo de IA que las empresas no alcanzan a llenar, y te preparas gratis."
-    },
-    {
-     "tipo": "B · Df7LvlmBfGE @marketingconlaurita 22,5x · dicho: «Esto se lo puedes vender a un dentista por 3.000 euros.»",
-     "txt": "Esto se lo puedes cobrar a una tienda entre 1,5 y 3 millones de pesos."
-    }
-   ],
-   "escenas": [
-    {
-     "t": "0–4 s",
-     "nombre": "Promesa",
-     "digo": "No tienes que empezar 2027 sin plata. Hay un trabajo de IA que las empresas no alcanzan a llenar, y te preparas gratis.",
-     "como": "Plano medio. Arriba entra en el s3 la tienda: «3 h/semana → 0».",
-     "pantalla": "TÍTULO FIJO: El trabajo de IA más buscado de 2027 📌 · contador 1 · 2 · 3 · 4 vacío"
-    },
-    {
-     "t": "4–10 s",
-     "nombre": "Qué es",
-     "digo": "Entras a un negocio, encuentras una tarea que se hace a mano, la arreglas con IA y muestras cuánto ahorró. En inglés le dicen forward deployed engineer.",
-     "como": "Arriba: el diagrama de 4 cajas que se va armando.",
-     "pantalla": "Negocio → tarea a mano → IA → cuánto ahorró"
-    },
-    {
-     "t": "10–15 s",
-     "nombre": "Prueba",
-     "digo": "Una tienda pasaba tres horas a la semana copiando ventas de un cuaderno a Excel. Hoy, cero.",
-     "como": "Arriba: el cuaderno y el reporte en vivo (sin montos).",
-     "pantalla": "Tienda: 3 h a la semana → 0 ✅"
-    },
-    {
-     "t": "15–19 s",
-     "nombre": "Paso 1",
-     "digo": "Uno: haz los cursos gratis de Claude Academy.",
-     "como": "Arriba: academy.claude.com",
-     "pantalla": "1 · Cursos gratis de Claude Academy ✅"
-    },
-    {
-     "t": "19–23 s",
-     "nombre": "Paso 2",
-     "digo": "Dos: practica en un negocio real, el tuyo o el de un amigo.",
-     "como": "",
-     "pantalla": "2 · Practica en un negocio real ✅"
-    },
-    {
-     "t": "23–27 s",
-     "nombre": "Paso 3",
-     "digo": "Tres: anota cuánto tiempo o plata le ahorraste.",
-     "como": "",
-     "pantalla": "3 · Anota lo que ahorró ✅"
-    },
-    {
-     "t": "27–31 s",
-     "nombre": "Paso 4",
-     "digo": "Cuatro: muestra eso cuando busques clientes. Lo único: nadie te contrata por el curso, te contratan por el problema que ya resolviste.",
-     "como": "",
-     "pantalla": "4 · Muéstralo ✅ · «te contratan por el problema que resolviste»"
-    },
-    {
-     "t": "31–34 s",
-     "nombre": "Regalo",
-     "digo": "Comenta RUTA y te mando los enlaces.",
-     "como": "",
-     "pantalla": "Comenta RUTA 📩"
-    }
-   ],
-   "edicion": "HABLADO 15 DIC + GANCHO 21 DIC: los dos ganchos salen de 05-Inteligencia-Competencia/ganchos-hablados/ganchos-hablados.md (frase DICHA de un reel que rindió 3x o más su mediana). Misma persona que el original, nunca abrir con «mi» o «yo». SEGUNDO 1: título fijo + contador vacío; la tienda entra arriba en el s3. PLANTILLA: A · lista con promesa grande. De pie, pecho para arriba, primera palabra antes de 0,3 s, título fijo desde el cuadro 0 hasta el s3 o más, algo nuevo cada 2-3 s, subtítulos en 2 estilos alternos (condensada o tiras). PRUEBA DE GANCHO: se graban A y B; Juli exporta dos versiones que solo cambian los primeros 3 s. Contador vacío desde el cuadro 0 que se llena con ✅. Diagrama y tienda arriba en código (lo hago yo). Sin montos de la tienda en pantalla. Nada de sueldos ni «+1.000 % de vacantes»: no están verificados.",
-   "descripcion": "El trabajo de inteligencia artificial más buscado de 2027 casi nadie lo conoce 📌\n\nEntras a un negocio, encuentras una tarea que se hace a mano, la arreglas con IA y muestras cuánto ahorró. En inglés le dicen forward deployed engineer y las empresas de IA lo están buscando.\n\nUna tienda pasaba 3 horas a la semana copiando ventas de un cuaderno a Excel. Hoy, cero.\n\n1. Haz los cursos gratis de Claude Academy.\n2. Practica en un negocio real.\n3. Anota cuánto tiempo o plata le ahorraste.\n4. Muéstralo cuando busques clientes.\n\nComenta RUTA y te mando los enlaces.\n\n#InteligenciaArtificial #Claude #TrabajoConIA #Emprender",
-   "notas": "Radar 21 dic 2026, ficha 1. Cifras del banco: tienda 3 h/semana → 0; implementación 1,5–3 M COP (se puede mostrar, Felipe 18 nov). Fuentes: el puesto existe y lo buscan las empresas de IA (TechCrunch 30 jul 2026, confianza media: https://techcrunch.com/2026/07/30/forward-deployed-engineers-are-the-AI-industrys-latest-talent-obsession/); cursos gratis con insignia: https://academy.claude.com/ (alta). REGALO RUTA (PROPUESTA, cabe en el DM): «Aquí va la ruta 👇 1) Cursos gratis: https://academy.claude.com/ (empieza por AI Fluency y Claude 101). 2) Escoge un negocio real y una tarea que se haga a mano. 3) Arréglala con IA y anota horas o plata ahorradas. 4) Ese antes y después es tu hoja de vida. Si quieres, cuéntame qué negocio escogiste.»",
-   "gancho": "No tienes que empezar 2027 sin plata. Hay un trabajo de IA que las empresas no alcanzan a llenar, y te preparas gratis.",
-   "textoPantalla": "TÍTULO FIJO: El trabajo de IA más buscado de 2027 📌 · contador 1 · 2 · 3 · 4 vacío · Negocio → tarea a mano → IA → cuánto ahorró · Tienda: 3 h a la semana → 0 ✅ · 1 · Cursos gratis de Claude Academy ✅ · 2 · Practica en un negocio real ✅ · 3 · Anota lo que ahorró ✅ · 4 · Muéstralo ✅ · «te contratan por el problema que resolviste» · Comenta RUTA 📩"
-  },
-  {
-   "pilar": "IA para negocios",
-   "angulo": "",
-   "stories": "",
-   "estado": "listo",
-   "hora": "12:30",
-   "links": {
-    "ig": "",
-    "tt": ""
-   },
-   "metricas": {},
    "n": 135,
    "id": "nov-traduce-en-vivo-r21",
    "titulo": "Pantalla dividida · Claude traduce una conversación en vivo",
@@ -4974,112 +4792,11 @@
     "tt": ""
    },
    "metricas": {},
-   "n": 142,
-   "id": "nov-claude-5-cosas-r21c",
-   "titulo": "Pantalla dividida · 5 cosas nuevas de Claude que casi nadie conoce",
    "formato": "Hablando a cámara",
    "cat": "Tendencia",
    "etapa": "TOFU",
-   "jornada": 13,
-   "duracion": "34–38 s",
-   "plantilla": "A · Lista con promesa grande (novedad en pantalla dividida, R23)",
-   "familia": "T7",
-   "seg1": "Arriba: la toma oficial del widget (00-gancho-widget-ios-pidiendo: se escribe el pedido y aparece el widget en el celular); abajo Felipe de pie con el contador 1·2·3·4·5 vacío",
-   "objetivo": "Filtro viral 5/5: tema amplio (sacarle más a Claude), algo que se quiere tener (5 funciones, 2 gratis), referencia probada (Df9-ecmuw1f, 14,1x, promete «la quinta es la más brutal» y retiene hasta el final), prueba en el cuadro 0 (el widget) y algo que llevarse (la lista para guardar). Formato R23, el de Astra.",
-   "ganchos": [
-    {
-     "tipo": "A · Df9-ecmuw1f @diego.vetencourt 14,1x · dicho: «Es estúpida la cantidad de personas que tienen Claude y no conocen estos 5 proyectos que puedes usar en las próximas semanas para generar ingresos. El quinto es el más brutal pero menos personas lo conocen.»",
-     "txt": "Es estúpida la cantidad de personas que tienen Claude y no conocen estas 5 cosas que salieron este mes. La quinta es la más brutal y casi nadie la usa."
-    },
-    {
-     "tipo": "B · DgTFYNABdSk @diego.vetencourt 9,3x · dicho: «Anthropic acaba de conectar oficialmente Claude con ChatGPT. A partir de ahora puedes usar los dos modelos más potentes trabajando juntos.»",
-     "txt": "Anthropic acaba de convertir Claude en tu hoja de cálculo. A partir de ahora le pides un presupuesto y te lo arma con fórmulas."
-    }
-   ],
-   "escenas": [
-    {
-     "t": "0–5 s",
-     "nombre": "Gancho",
-     "digo": "Es estúpida la cantidad de personas que tienen Claude y no conocen estas 5 cosas que salieron este mes. La quinta es la más brutal y casi nadie la usa.",
-     "como": "Arriba: tomas-elegidas/00-gancho-widget-ios-pidiendo.mp4. Abajo: Felipe, contador vacío.",
-     "pantalla": "TÍTULO FIJO: 5 cosas nuevas de Claude 🤯"
-    },
-    {
-     "t": "5–10 s",
-     "nombre": "1 · Hojas de cálculo",
-     "digo": "Uno: le pides un presupuesto y te arma la hoja de cálculo con fórmulas. Está hasta en el plan gratis.",
-     "como": "Arriba: 01-sheets-hoja-con-formulas.mp4 (la tabla se llena sola); si hace falta, 01b-sheets-imagen-zoom.mp4.",
-     "pantalla": "1 · Claude Sheets (gratis)"
-    },
-    {
-     "t": "10–15 s",
-     "nombre": "2 · Pizarras",
-     "digo": "Dos: pizarras. Le tiras ideas sueltas, las ordena y te las vuelve documento o presentación.",
-     "como": "Arriba: 02a-pizarra-notas.mp4 y 02b-pizarra-se-ordena.mp4 (las notas se ordenan en una línea de tiempo).",
-     "pantalla": "2 · Pizarras → doc o presentación"
-    },
-    {
-     "t": "15–20 s",
-     "nombre": "3 · Adjuntos de Gmail",
-     "digo": "Tres: abre los PDF que te llegan al Gmail. Le dices «resúmeme el PDF que me llegó ayer» y lo lee.",
-     "como": "Arriba: 03-gmail-pdf-zoom.mp4 (imagen oficial: Claude baja el adjunto y resume un contrato en PDF).",
-     "pantalla": "3 · Lee tus PDF de Gmail"
-    },
-    {
-     "t": "20–25 s",
-     "nombre": "4 · Apple Watch",
-     "digo": "Cuatro: Claude ya está en el Apple Watch, en todos los planes. Le hablas desde la muñeca.",
-     "como": "Arriba: 04-apple-watch.mp4.",
-     "pantalla": "4 · Claude en tu Apple Watch ⌚"
-    },
-    {
-     "t": "25–31 s",
-     "nombre": "5 · El widget",
-     "digo": "Y la quinta: le pides un widget para la pantalla del celular. Le dices qué quieres ver, por ejemplo tu próxima reunión con el botón para entrar, y te lo pone ahí.",
-     "como": "Arriba: 05a-widget-ios-a-la-pantalla.mp4 y 05b-widget-ios-ejemplos.mp4 (Android: 05c).",
-     "pantalla": "5 · Tu propio widget 📱"
-    },
-    {
-     "t": "31–34 s",
-     "nombre": "Lo único",
-     "digo": "Lo único: varias están en beta, y la del widget es de planes pagos.",
-     "como": "",
-     "pantalla": "Algunas en beta · widget: Pro, Max y Ultra"
-    },
-    {
-     "t": "34–38 s",
-     "nombre": "Cierre",
-     "digo": "Guárdalo y mándaselo a alguien que use Claude.",
-     "como": "",
-     "pantalla": "Guárdalo 📌 Mándaselo a quien usa Claude"
-    }
-   ],
-   "edicion": "NOVEDAD R23 (pantalla dividida: clip arriba, Felipe abajo, solo subtítulos, como Astra). GANCHO 21 DIC: los dos ganchos salen de 05-Inteligencia-Competencia/ganchos-hablados/ganchos-hablados.md (frase DICHA de un reel que rindió 3x o más su mediana). Misma persona que el original, nunca abrir con «mi» o «yo». SE GRABA SOLO: celular en trípode a la altura del pecho, luz de frente, teleprompter con frases enteras (sin giros). SEGUNDO 1: el widget de Claude en la pantalla del celular. PLANTILLA: A · lista. De pie, pecho para arriba, primera palabra antes de 0,3 s, título fijo desde el cuadro 0 hasta el s3 o más, algo nuevo cada 2-3 s, subtítulos en 2 estilos alternos (condensada o tiras). PRUEBA DE GANCHO: se graban A y B; Juli exporta dos versiones que solo cambian los primeros 3 s. Contador 1-5 abajo a la izquierda, se llena con cada punto. Si se usa el gancho B, el punto 1 ya está dicho: se sigue con «Y no es lo único. Dos: pizarras…». Nada de datos personales en las capturas. TOMAS LISTAS en 02-Contenido/Instagram/Reels/novedades-dic-2026/claude-5-cosas/tomas-elegidas/ (1080x960, sin audio, numeradas en el orden del guion; LEEME.md en la carpeta). Crédito en pantalla: «Video: Anthropic». Felipe solo graba su parte de abajo.",
-   "descripcion": "5 cosas nuevas de Claude que casi nadie está usando 🤯\n\n1. Claude Sheets: le pides un presupuesto o un tracker y te arma la hoja de cálculo con fórmulas. Está en todos los planes, también el gratis.\n2. Pizarras: lluvia de ideas con la inteligencia artificial y, con un clic, documento o presentación.\n3. Lee los PDF adjuntos de tu Gmail.\n4. Claude ya está en el Apple Watch, en todos los planes.\n5. Le pides un widget para la pantalla de tu celular (beta, Pro, Max y Ultra).\n\nGuárdalo y mándaselo a alguien que use Claude.\n\n#Claude #InteligenciaArtificial #Productividad",
-   "notas": "Pedido de Felipe (21 dic): «uno muy bien hecho sobre las novedades de Claude, lo nuevo que la gente no sabe». Fuente: registro oficial de cambios (confianza alta):\n1. Claude Sheets GA, 17 dic: «rolling out on all plans, including Free». https://claude.com/changelog/claude-sheets-is-generally-available\n2. Whiteboards GA, 17 dic, Free a Enterprise (en Free no se comparten por enlace). https://claude.com/changelog/claude-whiteboards-is-now-generally-available\n3. Adjuntos de Gmail, 12 nov (conector de Gmail; PDF u Office). https://claude.com/changelog/claude-reads-gmail-attachments\n4. Claude en Apple Watch, 1 dic, «available on all plans». https://claude.com/changelog/claude-comes-to-apple-watch (cambiado el 21 dic: de las 2 cuentas de Google no hay video oficial y Felipe no graba esas pantallas)\n5. Widget de pantalla de inicio, 14 dic, «in beta on Pro, Max, and Ultra plans», iPhone, iPad y Android. https://claude.com/changelog/home-screen-widgets-from-claude\nSe dejaron fuera a propósito porque ya tienen guion: quick write, traducción en vivo, Claude Design, instalar artifacts como app y tareas por voz. Fuera también lo que solo está en EE. UU. (finanzas personales, logins guardados). Las tomas salen de los videos oficiales del canal de YouTube de Claude y del registro de cambios (LEEME.md de la carpeta). Felipe solo graba su parte. Calidad propia: 92 (gancho de la base con su promesa, prueba en el cuadro 0, contador, «lo único», cierre de guardar y enviar; pierde puntos por durar 37 s).",
-   "gancho": "Es estúpida la cantidad de personas que tienen Claude y no conocen estas 5 cosas que salieron este mes. La quinta es la más brutal y casi nadie la usa.",
-   "textoPantalla": "TÍTULO FIJO: 5 cosas nuevas de Claude 🤯 · 1 · Claude Sheets (gratis) · 2 · Pizarras → doc o presentación · 3 · Lee tus PDF de Gmail · 4 · Claude en tu Apple Watch ⌚ · 5 · Tu propio widget 📱 · Algunas en beta · widget: Pro, Max y Ultra · Guárdalo 📌 Mándaselo a quien usa Claude",
-   "reemplaza": [
-    "nov-claude-5-cosas-r21b"
-   ]
-  },
-  {
-   "pilar": "IA para negocios",
-   "angulo": "",
-   "stories": "",
-   "estado": "listo",
-   "hora": "12:30",
-   "fecha": "",
-   "links": {
-    "ig": "",
-    "tt": ""
-   },
-   "metricas": {},
-   "formato": "Hablando a cámara",
-   "cat": "Tendencia",
-   "etapa": "TOFU",
-   "id": "nov-claude-x2-fiestas-r26",
-   "n": 143,
+   "id": "nov-claude-x2-fiestas-r26b",
+   "n": 145,
    "jornada": 17,
    "titulo": "Pantalla dividida · Sácale el doble a Claude de aquí al 3 de enero (5 pasos)",
    "duracion": "34–38 s",
@@ -5106,11 +4823,11 @@
      "pantalla": "TÍTULO FIJO: Claude rinde x2 hasta el 3 de enero ⏳"
     },
     {
-     "t": "4–8 s",
-     "nombre": "Contexto",
-     "digo": "Anthropic puso el uso al doble en las fiestas: todo lo que hagas te cuenta la mitad del límite.",
-     "como": "Arriba: sigue 00-gancho-boceto-a-app.mp4.",
-     "pantalla": "Todo cuenta la mitad de tu límite"
+     "t": "+1–2 s",
+     "nombre": "Puente",
+     "digo": "Y es que resulta que Anthropic puso el uso al doble por las fiestas: todo lo que hagas te cuenta la mitad del límite.",
+     "como": "Arriba: sigue la toma del gancho.",
+     "pantalla": ""
     },
     {
      "t": "8–12 s",
@@ -5162,11 +4879,14 @@
      "pantalla": "Guárdalo 📌 Mándaselo a quien paga Claude"
     }
    ],
-   "edicion": "NOVEDAD R23 (pantalla dividida: clip arriba 1080x960, Felipe abajo, solo subtítulos en 2 estilos alternos, música «Love Me» de JMSN sin voz cantada). Es el formato del viral de Kling (43.541 de alcance, 25,8 % de salto) y de Astra: R23 queda declarado GANADOR el 26 dic. GANCHO 21 DIC: los dos ganchos salen de la frase DICHA de un reel que rindió 3x o más su mediana; misma persona; nunca abrir con «mi» o «yo». SE GRABA SOLO: celular en trípode a la altura del pecho, luz de frente, teleprompter con frases enteras, primera palabra antes de 0,3 s. Título fijo desde el cuadro 0 hasta el s3 o más, algo nuevo arriba cada 2-3 s, contador 1-5 abajo a la izquierda. PRUEBA DE GANCHO: se graban A y B; Juli exporta dos versiones que solo cambian los primeros 3 s (la B como Reel de prueba). Crédito en pantalla: «Video: Anthropic». Nada de datos personales en pantalla. SEGUNDO 1: boceto de pizarra convirtiéndose en app, con «x2» grande. Si se usa el gancho B, el contexto ya está dicho: se salta la escena «Contexto» y se sigue con «Uno: usa Opus 5.6…». TOMAS LISTAS en 02-Contenido/Instagram/Reels/novedades-dic-2026/claude-x2-fiestas/tomas-elegidas/ (LEEME.md en la carpeta). Felipe solo graba su parte de abajo. FECHA LÍMITE: tiene que salir el lun 28 o el mar 29 dic; después pierde sentido.",
+   "edicion": "FRASE PUENTE (regla del 26 dic): justo después del gancho va la escena «Puente» para sostener la intriga; no se corta en edición. MÚSICA (biblioteca 26 dic): categoría INFORMATIVA (04-Automatizacion/musica-biblioteca/informativa/), bajita debajo de la voz; prioridad voz > efectos > canción. NOVEDAD R23 (pantalla dividida: clip arriba 1080x960, Felipe abajo, solo subtítulos en 2 estilos alternos, música «Love Me» de JMSN sin voz cantada). Es el formato del viral de Kling (43.541 de alcance, 25,8 % de salto) y de Astra: R23 queda declarado GANADOR el 26 dic. GANCHO 21 DIC: los dos ganchos salen de la frase DICHA de un reel que rindió 3x o más su mediana; misma persona; nunca abrir con «mi» o «yo». SE GRABA SOLO: celular en trípode a la altura del pecho, luz de frente, teleprompter con frases enteras, primera palabra antes de 0,3 s. Título fijo desde el cuadro 0 hasta el s3 o más, algo nuevo arriba cada 2-3 s, contador 1-5 abajo a la izquierda. PRUEBA DE GANCHO: se graban A y B; Juli exporta dos versiones que solo cambian los primeros 3 s (la B como Reel de prueba). Crédito en pantalla: «Video: Anthropic». Nada de datos personales en pantalla. SEGUNDO 1: boceto de pizarra convirtiéndose en app, con «x2» grande. Si se usa el gancho B, el contexto ya está dicho: se salta la escena «Contexto» y se sigue con «Uno: usa Opus 5.6…». TOMAS LISTAS en 02-Contenido/Instagram/Reels/novedades-dic-2026/claude-x2-fiestas/tomas-elegidas/ (LEEME.md en la carpeta). Felipe solo graba su parte de abajo. FECHA LÍMITE: tiene que salir el lun 28 o el mar 29 dic; después pierde sentido.",
    "descripcion": "Claude rinde el doble hasta el 3 de enero: así le sacas provecho en 5 pasos ⏳\n\nAnthropic puso el uso de Claude al doble por las fiestas: todo lo que hagas cuenta la mitad de tu límite de 5 horas y del semanal.\n\n1. Usa Opus 5.6 para lo pesado.\n2. Termina el proyecto que tenías pausado: la página, la app o la presentación.\n3. Pásale las tareas largas en Claude Code.\n4. Arma tus skills y plantillas: te quedan para todo el año.\n5. Crea un proyecto 2027 con tus documentos, metas y números, y pídele el plan del año.\n\nVale en Pro, Max, Ultra y Team (web, escritorio, celular y Claude Code). No aplica al plan gratis, a la API ni a cuentas creadas después del 21 de diciembre. Termina el 3 de enero a las 7 p. m., hora Colombia.\n\nGuárdalo y mándaselo a alguien que pague Claude.\n\n#Claude #InteligenciaArtificial #ClaudeCode",
    "notas": "Pedido de Felipe (26 dic): «maxear la cuenta ahora porque está en por 2 para Claude… con un buen gancho, una buena estructura». Felipe creía que iba hasta el 6 ene: es hasta el 3 ene 4 p. m. PT = 7 p. m. Colombia. Fuente oficial (confianza alta): https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion . Detalles: Pro, Max, Ultra, Team y Enterprise por puestos; no Free, API, créditos ni nubes (Bedrock, Google Cloud, Foundry); solo cuentas creadas antes del 21 dic 10 a. m. PT; App Store y Google Play incluidos; en Pro, Fable sigue con créditos; pueden cerrarla antes a suscriptores nuevos. El reinicio único venció el 24 dic (no se menciona). Los 5 pasos son recomendación propia, no de Anthropic. Calidad propia: 92 (gancho de la base 594x con la misma promesa y persona, prueba en el cuadro 0, contador, «lo único» con las condiciones reales, urgencia de fecha; pierde por durar 37 s).",
    "gancho": "Así puedes sacarle el doble a Claude de aquí al 3 de enero, en 5 pasos.",
-   "textoPantalla": "TÍTULO FIJO: Claude rinde x2 hasta el 3 de enero ⏳ · Todo cuenta la mitad de tu límite · 1 · Opus 5.6 para lo pesado · 2 · Termina el proyecto pausado · 3 · Tareas largas en Claude Code · 4 · Skills y plantillas para 2027 · 5 · Tu plan 2027 en un proyecto · No aplica: plan gratis ni cuentas nuevas · termina 3 ene, 7 p. m. 🇨🇴 · Guárdalo 📌 Mándaselo a quien paga Claude"
+   "textoPantalla": "TÍTULO FIJO: Claude rinde x2 hasta el 3 de enero ⏳ · 1 · Opus 5.6 para lo pesado · 2 · Termina el proyecto pausado · 3 · Tareas largas en Claude Code · 4 · Skills y plantillas para 2027 · 5 · Tu plan 2027 en un proyecto · No aplica: plan gratis ni cuentas nuevas · termina 3 ene, 7 p. m. 🇨🇴 · Guárdalo 📌 Mándaselo a quien paga Claude",
+   "reemplaza": [
+    "nov-claude-x2-fiestas-r26"
+   ]
   },
   {
    "pilar": "IA para negocios",
@@ -5183,8 +4903,8 @@
    "formato": "Hablando a cámara",
    "cat": "Tendencia",
    "etapa": "TOFU",
-   "id": "nov-opus-56-comercial-r26",
-   "n": 144,
+   "id": "nov-opus-56-comercial-r26b",
+   "n": 146,
    "jornada": 18,
    "titulo": "Pantalla dividida · Este comercial nadie lo grabó (Claude Opus 5.6)",
    "duracion": "35–38 s",
@@ -5200,6 +4920,10 @@
     {
      "tipo": "B · DhXyaAaCsVV @soyenriquerocha 9x · dicho: «Le pediste a Claude un juego de piratas y te dio esto. Y no le escribas realista. Mejor usa estas 12 palabras.»",
      "txt": "Le pediste a Claude un video y te dijo que no hace videos. Mejor pídele que lo programe: así salió este comercial."
+    },
+    {
+     "tipo": "C · DhRt0B7zaI1 @ortegoat 56,7x · dicho: «El nuevo ChatGPT puede predecir dónde va a caer la bola de la ruleta antes de que se detenga. Se llama GPT-6.3 Astra y lo nuevo es que…»",
+     "txt": "El nuevo Claude puede hacer un comercial sin cámara y sin un solo archivo. Se llama Opus 5.6 y lo nuevo es que todo lo programa."
     }
    ],
    "escenas": [
@@ -5209,6 +4933,13 @@
      "digo": "La inteligencia artificial pone en juego el trabajo de los que graban comerciales. Este comercial nadie lo grabó: lo programó Claude.",
      "como": "Arriba: tomas-elegidas/01-gancho-jarabe-panqueques.mp4. Abajo: Felipe, contador vacío.",
      "pantalla": "TÍTULO FIJO: Este comercial nadie lo grabó 🎬"
+    },
+    {
+     "t": "+1–2 s",
+     "nombre": "Puente",
+     "digo": "Y lo más loco es cómo lo hizo.",
+     "como": "Arriba: sigue la toma del gancho.",
+     "pantalla": ""
     },
     {
      "t": "5–10 s",
@@ -5260,11 +4991,717 @@
      "pantalla": "Guárdalo 📌 Mándaselo a quien cree que la IA solo escribe"
     }
    ],
-   "edicion": "NOVEDAD R23 (pantalla dividida: clip arriba 1080x960, Felipe abajo, solo subtítulos en 2 estilos alternos, música «Love Me» de JMSN sin voz cantada). Es el formato del viral de Kling (43.541 de alcance, 25,8 % de salto) y de Astra: R23 queda declarado GANADOR el 26 dic. GANCHO 21 DIC: los dos ganchos salen de la frase DICHA de un reel que rindió 3x o más su mediana; misma persona; nunca abrir con «mi» o «yo». SE GRABA SOLO: celular en trípode a la altura del pecho, luz de frente, teleprompter con frases enteras, primera palabra antes de 0,3 s. Título fijo desde el cuadro 0 hasta el s3 o más, algo nuevo arriba cada 2-3 s, contador 1-5 abajo a la izquierda. PRUEBA DE GANCHO: se graban A y B; Juli exporta dos versiones que solo cambian los primeros 3 s (la B como Reel de prueba). Crédito en pantalla: «Video: Anthropic». Nada de datos personales en pantalla. SEGUNDO 1: el jarabe cayendo sobre los panqueques (se ve como comercial real). Si se usa el gancho B, el truco ya está dicho: en «Lo único» queda solo «Lo único: no es un modelo de video, todo lo hace programando». TOMAS LISTAS en 02-Contenido/Instagram/Reels/novedades-dic-2026/opus-sonnet-5-6/tomas-elegidas/ (LEEME.md en la carpeta). Felipe solo graba su parte de abajo.",
+   "edicion": "FRASE PUENTE (regla del 26 dic): justo después del gancho va la escena «Puente» para sostener la intriga; no se corta en edición. MÚSICA (biblioteca 26 dic): categoría INFORMATIVA (04-Automatizacion/musica-biblioteca/informativa/), bajita debajo de la voz; prioridad voz > efectos > canción. NOVEDAD R23 (pantalla dividida: clip arriba 1080x960, Felipe abajo, solo subtítulos en 2 estilos alternos, música «Love Me» de JMSN sin voz cantada). Es el formato del viral de Kling (43.541 de alcance, 25,8 % de salto) y de Astra: R23 queda declarado GANADOR el 26 dic. GANCHO 21 DIC: los dos ganchos salen de la frase DICHA de un reel que rindió 3x o más su mediana; misma persona; nunca abrir con «mi» o «yo». SE GRABA SOLO: celular en trípode a la altura del pecho, luz de frente, teleprompter con frases enteras, primera palabra antes de 0,3 s. Título fijo desde el cuadro 0 hasta el s3 o más, algo nuevo arriba cada 2-3 s, contador 1-5 abajo a la izquierda. PRUEBA DE GANCHO: se graban A y B; Juli exporta dos versiones que solo cambian los primeros 3 s (la B como Reel de prueba). Crédito en pantalla: «Video: Anthropic». Nada de datos personales en pantalla. SEGUNDO 1: el jarabe cayendo sobre los panqueques (se ve como comercial real). Si se usa el gancho B, el truco ya está dicho: en «Lo único» queda solo «Lo único: no es un modelo de video, todo lo hace programando». TOMAS LISTAS en 02-Contenido/Instagram/Reels/novedades-dic-2026/opus-sonnet-5-6/tomas-elegidas/ (LEEME.md en la carpeta). Felipe solo graba su parte de abajo.",
    "descripcion": "Este comercial lo hizo Claude Opus 5.6 con código: sin cámara y sin un solo archivo 🎬\n\nLo que mostró Anthropic con el nuevo modelo de inteligencia artificial:\n1. Un comercial de jarabe con su propio simulador de líquidos y de luz, hecho desde cero.\n2. Cámara lenta de un globo, leche y un fósforo: todo simulado.\n3. Un zoom desde un bosque de secuoyas hasta los átomos, renderizado con código.\n4. El Golden Gate armado en Blender usando solo mouse y teclado.\n5. Rompecabezas armados sin ver la imagen: 5 de 5 (Opus 5.5 hizo 0 de 5).\n\nOpus 5.6 no es un modelo de video: todo lo hace programando. El truco es pedirle «hazme en código una animación de…». Está en los planes pagos de Claude; en el plan gratis te llega Sonnet 5.6. Algunos videos del anuncio van acelerados.\n\n¿Le pone en juego el trabajo a los que graban comerciales? Te leo 👇\n\nFuente: anuncio de Anthropic, 21 dic 2026.\n\n#Claude #InteligenciaArtificial #Anthropic",
    "notas": "Pedido de Felipe (26 dic): «las actualizaciones de Claude, todo lo que se puede hacer con Opus 5.6». Fuente oficial (confianza alta): https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 (21 dic 2026). Citas: Opus 5.6 «is not an image or video model… It does so by writing software»; el comercial «built its own fluid simulator and light renderer from scratch… without any external files»; cámara lenta con simulaciones y software 3D; zoom renderizado con código; Golden Gate en Blender solo con mouse y teclado (construcción acelerada); rompecabezas 5/5 en 13-17 min sin la imagen guía, Opus 5.5 0/5 (videos acelerados). Disponibilidad: Opus 5.6 y Sonnet 5.6 en todos los planes pagos; Free recibe Sonnet 5.6 por defecto; mismo precio. Se deja fuera (cabe en otro guion): Sonnet 5.6 en auditorías (94 % vs 65 % de errores) y Claude 3D Builds (beta). La pregunta del caption copia el patrón de la competencia de esta semana (novedad + debate: DhRt0B7zaI1 121x «¿Qué opinas de esto?»). Calidad propia: 93 (estructura de nuestro viral, prueba en el cuadro 0, algo nuevo cada 2-3 s, contador, «lo único» con truco para llevarse; pierde por durar 37 s).",
    "gancho": "La inteligencia artificial pone en juego el trabajo de los que graban comerciales. Este comercial nadie lo grabó: lo programó Claude.",
-   "textoPantalla": "TÍTULO FIJO: Este comercial nadie lo grabó 🎬 · 1 · Su propio simulador, sin archivos · 2 · Cámara lenta 100 % simulada · 3 · Del bosque a los átomos · 4 · Blender, solo con mouse y teclado · 5 · Rompecabezas: 5/5 (antes 0/5) · No hace video: lo programa 💡 «Hazme en código una animación de…» · Guárdalo 📌 Mándaselo a quien cree que la IA solo escribe"
+   "textoPantalla": "TÍTULO FIJO: Este comercial nadie lo grabó 🎬 · 1 · Su propio simulador, sin archivos · 2 · Cámara lenta 100 % simulada · 3 · Del bosque a los átomos · 4 · Blender, solo con mouse y teclado · 5 · Rompecabezas: 5/5 (antes 0/5) · No hace video: lo programa 💡 «Hazme en código una animación de…» · Guárdalo 📌 Mándaselo a quien cree que la IA solo escribe",
+   "reemplaza": [
+    "nov-opus-56-comercial-r26"
+   ]
+  },
+  {
+   "pilar": "IA para negocios",
+   "angulo": "",
+   "stories": "",
+   "estado": "listo",
+   "hora": "12:30",
+   "links": {
+    "ig": "",
+    "tt": ""
+   },
+   "metricas": {},
+   "n": 147,
+   "id": "nov-quick-write-r26",
+   "titulo": "Pantalla dividida · Escribe hablando en cualquier app (Claude quick write)",
+   "formato": "Hablando a cámara",
+   "cat": "Tendencia",
+   "etapa": "TOFU",
+   "fecha": "2026-12-25",
+   "jornada": 1,
+   "duracion": "20–24 s",
+   "plantilla": "C · El hallazgo (novedad en pantalla dividida, R23)",
+   "familia": "T3",
+   "seg1": "Arriba: un correo de Gmail escribiéndose solo mientras una mano sostiene Ctrl derecho; abajo Felipe sin tocar el teclado",
+   "objetivo": "Filtro viral 5/5: tema amplio (escribir más rápido), algo que se quiere tener y es gratis, referencia probada, prueba en el cuadro 0 y algo que llevarse (dónde se activa). Formato R23, el de Astra (39 % de salto, 1.670 de alcance).",
+   "ganchos": [
+    {
+     "tipo": "A · DgXYebSIshd @marketingconlaurita 57,7x · dicho: «Todo el mundo está pidiendo un generador de vídeos con IA que sea gratis y creo que he encontrado uno.»",
+     "txt": "Todo el mundo quiere escribir sin teclear, y creo que encontré cómo… gratis."
+    },
+    {
+     "tipo": "B · DeBS0d2xMn_ @ortegoat 7,9x · dicho: «Alguien creó un repositorio que hace lo mismo que Eleven Labs y Whisperflow, pero corriendo directo en tu computadora y gratis.»",
+     "txt": "Claude acaba de sacar lo mismo que las apps de dictado que pagas, en tu computador y gratis."
+    },
+    {
+     "tipo": "C · Dhae2cxxKN8 @itsmariahbrunner 18,5x · dicho: «Is it possible for a $2 billion company to get wiped out just because Claude launched one new feature?»",
+     "txt": "¿Puede una empresa de 2.000 millones de dólares quedar en problemas porque Claude sacó una función gratis?"
+    }
+   ],
+   "escenas": [
+    {
+     "t": "0–3 s",
+     "nombre": "Gancho",
+     "digo": "Todo el mundo quiere escribir sin teclear, y creo que encontré cómo… gratis.",
+     "como": "Arriba: Gmail, el texto aparece solo. Abajo: Felipe con las manos lejos del teclado.",
+     "pantalla": "TÍTULO FIJO: Escribe hablando, en cualquier app ⌨️"
+    },
+    {
+     "t": "+1–2 s",
+     "nombre": "Puente",
+     "digo": "Y es que resulta que ya viene en la app de Claude para computador, y es gratis.",
+     "como": "Arriba: sigue la toma del gancho.",
+     "pantalla": ""
+    },
+    {
+     "t": "3–7 s",
+     "nombre": "Entrega",
+     "digo": "Mantienes Ctrl derecho, hablas, y Claude lo escribe donde tengas el cursor.",
+     "como": "Arriba: el dedo sosteniendo la tecla y el texto entrando.",
+     "pantalla": "Ctrl derecho + hablas = escrito ✅"
+    },
+    {
+     "t": "7–12 s",
+     "nombre": "Escalada 1",
+     "digo": "Un correo, un WhatsApp Web, un documento. Donde sea.",
+     "como": "Arriba: tres cortes rápidos, una app por corte.",
+     "pantalla": "Correo · WhatsApp Web · Docs"
+    },
+    {
+     "t": "12–16 s",
+     "nombre": "Escalada 2",
+     "digo": "Y si hablas desordenado, te lo devuelve ordenado.",
+     "como": "Arriba: lo dicho a trompicones a la izquierda, el texto limpio a la derecha.",
+     "pantalla": "Hablas desordenado → sale ordenado"
+    },
+    {
+     "t": "16–20 s",
+     "nombre": "Lo único",
+     "digo": "Lo único: solo escucha mientras sostienes la tecla. Se prende en Ajustes, App de escritorio.",
+     "como": "Arriba: la pantalla de Ajustes con el interruptor.",
+     "pantalla": "Ajustes › App de escritorio › Dictate anywhere"
+    },
+    {
+     "t": "20–23 s",
+     "nombre": "Cierre",
+     "digo": "Guárdalo y pruébalo hoy.",
+     "como": "",
+     "pantalla": "Guárdalo 📌"
+    }
+   ],
+   "edicion": "FRASE PUENTE (regla del 26 dic): justo después del gancho va la escena «Puente» para sostener la intriga; no se corta en edición. MÚSICA (biblioteca 26 dic): categoría INFORMATIVA (04-Automatizacion/musica-biblioteca/informativa/), bajita debajo de la voz; prioridad voz > efectos > canción. TOMAS LISTAS en 02-Contenido/Instagram/Reels/novedades-dic-2026/quick-write/tomas-elegidas/ (no hay que grabar pantalla). Si se usa el gancho C, el puente queda igual y en el caption va: «Wispr Flow, la app de dictado más famosa, vale 2.000 millones (Serie B de agosto 2026, TechCrunch)». NOVEDAD R23 (pantalla dividida sencilla: clip arriba, Felipe abajo, solo subtítulos, como Astra). GANCHO 21 DIC: los dos ganchos salen de 05-Inteligencia-Competencia/ganchos-hablados/ganchos-hablados.md (frase DICHA de un reel que rindió 3x o más su mediana). Misma persona que el original, nunca abrir con «mi» o «yo». SEGUNDO 1: el correo escribiéndose solo arriba. PLANTILLA: C · hallazgo. De pie, pecho para arriba, primera palabra antes de 0,3 s, título fijo desde el cuadro 0 hasta el s3 o más, algo nuevo cada 2-3 s, subtítulos en 2 estilos alternos (condensada o tiras). PRUEBA DE GANCHO: se graban A y B; Juli exporta dos versiones que solo cambian los primeros 3 s. Grabar la pantalla real del PC (Claude Desktop con quick write encendido). En Mac la tecla es Command derecho: decirlo en el caption. Crédito: «Claude quick write (beta)».",
+   "descripcion": "Claude ya escribe por ti mientras hablas, en cualquier app y gratis ⌨️\n\nSe llama quick write y está en beta en Claude Desktop (Mac, Windows y Linux), también en el plan gratis. Mantienes Ctrl derecho (Command derecho en Mac), hablas y el texto aparece donde tengas el cursor: un correo, WhatsApp Web, un documento. Si hablas desordenado, te lo devuelve ordenado.\n\nSe prende en Ajustes › App de escritorio › Dictate anywhere. Solo escucha mientras sostienes la tecla.\n\nGuárdalo y pruébalo hoy.\n\n#Claude #InteligenciaArtificial #Productividad",
+   "notas": "Radar 21 dic 2026, ficha 3. Fuentes (confianza alta): https://claude.com/changelog/dictate-with-quick-write y https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop (17 dic 2026; beta en Free, Pro, Max y Ultra; Right Ctrl en Windows/Linux, Right Command en Mac; no toma capturas). Antes de grabar: prenderlo y probar que dicta bien en español. Si llega editado a más tardar el 23, sale el vie 25; si no, la primera fecha libre. Gancho C (26 dic): Wispr Flow levantó USD 280 millones con valoración de USD 2.000 millones en agosto de 2026 (TechCrunch, Fortune, Bloomberg). https://techcrunch.com/2026/08/17/wispr-raises-280m-at-2b-valuation-as-it-looks-beyond-dictation/",
+   "gancho": "Todo el mundo quiere escribir sin teclear, y creo que encontré cómo… gratis.",
+   "textoPantalla": "TÍTULO FIJO: Escribe hablando, en cualquier app ⌨️ · Ctrl derecho + hablas = escrito ✅ · Correo · WhatsApp Web · Docs · Hablas desordenado → sale ordenado · Ajustes › App de escritorio › Dictate anywhere · Guárdalo 📌",
+   "reemplaza": [
+    "nov-quick-write-r21"
+   ]
+  },
+  {
+   "pilar": "IA para negocios",
+   "angulo": "",
+   "stories": "",
+   "estado": "listo",
+   "hora": "12:30",
+   "fecha": "",
+   "links": {
+    "ig": "",
+    "tt": ""
+   },
+   "metricas": {},
+   "n": 148,
+   "id": "nov-claude-5-cosas-r26",
+   "titulo": "Pantalla dividida · 5 cosas nuevas de Claude que casi nadie conoce",
+   "formato": "Hablando a cámara",
+   "cat": "Tendencia",
+   "etapa": "TOFU",
+   "jornada": 13,
+   "duracion": "34–38 s",
+   "plantilla": "A · Lista con promesa grande (novedad en pantalla dividida, R23)",
+   "familia": "T7",
+   "seg1": "Arriba: la toma oficial del widget (00-gancho-widget-ios-pidiendo: se escribe el pedido y aparece el widget en el celular); abajo Felipe de pie con el contador 1·2·3·4·5 vacío",
+   "objetivo": "Filtro viral 5/5: tema amplio (sacarle más a Claude), algo que se quiere tener (5 funciones, 2 gratis), referencia probada (Df9-ecmuw1f, 14,1x, promete «la quinta es la más brutal» y retiene hasta el final), prueba en el cuadro 0 (el widget) y algo que llevarse (la lista para guardar). Formato R23, el de Astra.",
+   "ganchos": [
+    {
+     "tipo": "A · Df9-ecmuw1f @diego.vetencourt 14,1x · dicho: «Es estúpida la cantidad de personas que tienen Claude y no conocen estos 5 proyectos que puedes usar en las próximas semanas para generar ingresos. El quinto es el más brutal pero menos personas lo conocen.»",
+     "txt": "Es estúpida la cantidad de personas que tienen Claude y no conocen estas 5 cosas que salieron este mes. La quinta es la más brutal y casi nadie la usa."
+    },
+    {
+     "tipo": "B · DgTFYNABdSk @diego.vetencourt 9,3x · dicho: «Anthropic acaba de conectar oficialmente Claude con ChatGPT. A partir de ahora puedes usar los dos modelos más potentes trabajando juntos.»",
+     "txt": "Anthropic acaba de convertir Claude en tu hoja de cálculo. A partir de ahora le pides un presupuesto y te lo arma con fórmulas."
+    }
+   ],
+   "escenas": [
+    {
+     "t": "0–5 s",
+     "nombre": "Gancho",
+     "digo": "Es estúpida la cantidad de personas que tienen Claude y no conocen estas 5 cosas que salieron este mes. La quinta es la más brutal y casi nadie la usa.",
+     "como": "Arriba: tomas-elegidas/00-gancho-widget-ios-pidiendo.mp4. Abajo: Felipe, contador vacío.",
+     "pantalla": "TÍTULO FIJO: 5 cosas nuevas de Claude 🤯"
+    },
+    {
+     "t": "+1–2 s",
+     "nombre": "Puente",
+     "digo": "Y es que resulta que casi todas salieron este mes, sin que nadie hiciera mucho ruido.",
+     "como": "Arriba: sigue la toma del gancho.",
+     "pantalla": ""
+    },
+    {
+     "t": "5–10 s",
+     "nombre": "1 · Hojas de cálculo",
+     "digo": "Uno: le pides un presupuesto y te arma la hoja de cálculo con fórmulas. Está hasta en el plan gratis.",
+     "como": "Arriba: 01-sheets-hoja-con-formulas.mp4 (la tabla se llena sola); si hace falta, 01b-sheets-imagen-zoom.mp4.",
+     "pantalla": "1 · Claude Sheets (gratis)"
+    },
+    {
+     "t": "10–15 s",
+     "nombre": "2 · Pizarras",
+     "digo": "Dos: pizarras. Le tiras ideas sueltas, las ordena y te las vuelve documento o presentación.",
+     "como": "Arriba: 02a-pizarra-notas.mp4 y 02b-pizarra-se-ordena.mp4 (las notas se ordenan en una línea de tiempo).",
+     "pantalla": "2 · Pizarras → doc o presentación"
+    },
+    {
+     "t": "15–20 s",
+     "nombre": "3 · Adjuntos de Gmail",
+     "digo": "Tres: abre los PDF que te llegan al Gmail. Le dices «resúmeme el PDF que me llegó ayer» y lo lee.",
+     "como": "Arriba: 03-gmail-pdf-zoom.mp4 (imagen oficial: Claude baja el adjunto y resume un contrato en PDF).",
+     "pantalla": "3 · Lee tus PDF de Gmail"
+    },
+    {
+     "t": "20–25 s",
+     "nombre": "4 · Apple Watch",
+     "digo": "Cuatro: Claude ya está en el Apple Watch, en todos los planes. Le hablas desde la muñeca.",
+     "como": "Arriba: 04-apple-watch.mp4.",
+     "pantalla": "4 · Claude en tu Apple Watch ⌚"
+    },
+    {
+     "t": "25–31 s",
+     "nombre": "5 · El widget",
+     "digo": "Y la quinta: le pides un widget para la pantalla del celular. Le dices qué quieres ver, por ejemplo tu próxima reunión con el botón para entrar, y te lo pone ahí.",
+     "como": "Arriba: 05a-widget-ios-a-la-pantalla.mp4 y 05b-widget-ios-ejemplos.mp4 (Android: 05c).",
+     "pantalla": "5 · Tu propio widget 📱"
+    },
+    {
+     "t": "31–34 s",
+     "nombre": "Lo único",
+     "digo": "Lo único: varias están en beta, y la del widget es de planes pagos.",
+     "como": "",
+     "pantalla": "Algunas en beta · widget: Pro, Max y Ultra"
+    },
+    {
+     "t": "34–38 s",
+     "nombre": "Cierre",
+     "digo": "Guárdalo y mándaselo a alguien que use Claude.",
+     "como": "",
+     "pantalla": "Guárdalo 📌 Mándaselo a quien usa Claude"
+    }
+   ],
+   "edicion": "FRASE PUENTE (regla del 26 dic): justo después del gancho va la escena «Puente» para sostener la intriga; no se corta en edición. MÚSICA (biblioteca 26 dic): categoría INFORMATIVA (04-Automatizacion/musica-biblioteca/informativa/), bajita debajo de la voz; prioridad voz > efectos > canción. NOVEDAD R23 (pantalla dividida: clip arriba, Felipe abajo, solo subtítulos, como Astra). GANCHO 21 DIC: los dos ganchos salen de 05-Inteligencia-Competencia/ganchos-hablados/ganchos-hablados.md (frase DICHA de un reel que rindió 3x o más su mediana). Misma persona que el original, nunca abrir con «mi» o «yo». SE GRABA SOLO: celular en trípode a la altura del pecho, luz de frente, teleprompter con frases enteras (sin giros). SEGUNDO 1: el widget de Claude en la pantalla del celular. PLANTILLA: A · lista. De pie, pecho para arriba, primera palabra antes de 0,3 s, título fijo desde el cuadro 0 hasta el s3 o más, algo nuevo cada 2-3 s, subtítulos en 2 estilos alternos (condensada o tiras). PRUEBA DE GANCHO: se graban A y B; Juli exporta dos versiones que solo cambian los primeros 3 s. Contador 1-5 abajo a la izquierda, se llena con cada punto. Si se usa el gancho B, el punto 1 ya está dicho: se sigue con «Y no es lo único. Dos: pizarras…». Nada de datos personales en las capturas. TOMAS LISTAS en 02-Contenido/Instagram/Reels/novedades-dic-2026/claude-5-cosas/tomas-elegidas/ (1080x960, sin audio, numeradas en el orden del guion; LEEME.md en la carpeta). Crédito en pantalla: «Video: Anthropic». Felipe solo graba su parte de abajo.",
+   "descripcion": "5 cosas nuevas de Claude que casi nadie está usando 🤯\n\n1. Claude Sheets: le pides un presupuesto o un tracker y te arma la hoja de cálculo con fórmulas. Está en todos los planes, también el gratis.\n2. Pizarras: lluvia de ideas con la inteligencia artificial y, con un clic, documento o presentación.\n3. Lee los PDF adjuntos de tu Gmail.\n4. Claude ya está en el Apple Watch, en todos los planes.\n5. Le pides un widget para la pantalla de tu celular (beta, Pro, Max y Ultra).\n\nGuárdalo y mándaselo a alguien que use Claude.\n\n#Claude #InteligenciaArtificial #Productividad",
+   "notas": "Pedido de Felipe (21 dic): «uno muy bien hecho sobre las novedades de Claude, lo nuevo que la gente no sabe». Fuente: registro oficial de cambios (confianza alta):\n1. Claude Sheets GA, 17 dic: «rolling out on all plans, including Free». https://claude.com/changelog/claude-sheets-is-generally-available\n2. Whiteboards GA, 17 dic, Free a Enterprise (en Free no se comparten por enlace). https://claude.com/changelog/claude-whiteboards-is-now-generally-available\n3. Adjuntos de Gmail, 12 nov (conector de Gmail; PDF u Office). https://claude.com/changelog/claude-reads-gmail-attachments\n4. Claude en Apple Watch, 1 dic, «available on all plans». https://claude.com/changelog/claude-comes-to-apple-watch (cambiado el 21 dic: de las 2 cuentas de Google no hay video oficial y Felipe no graba esas pantallas)\n5. Widget de pantalla de inicio, 14 dic, «in beta on Pro, Max, and Ultra plans», iPhone, iPad y Android. https://claude.com/changelog/home-screen-widgets-from-claude\nSe dejaron fuera a propósito porque ya tienen guion: quick write, traducción en vivo, Claude Design, instalar artifacts como app y tareas por voz. Fuera también lo que solo está en EE. UU. (finanzas personales, logins guardados). Las tomas salen de los videos oficiales del canal de YouTube de Claude y del registro de cambios (LEEME.md de la carpeta). Felipe solo graba su parte. Calidad propia: 92 (gancho de la base con su promesa, prueba en el cuadro 0, contador, «lo único», cierre de guardar y enviar; pierde puntos por durar 37 s).",
+   "gancho": "Es estúpida la cantidad de personas que tienen Claude y no conocen estas 5 cosas que salieron este mes. La quinta es la más brutal y casi nadie la usa.",
+   "textoPantalla": "TÍTULO FIJO: 5 cosas nuevas de Claude 🤯 · 1 · Claude Sheets (gratis) · 2 · Pizarras → doc o presentación · 3 · Lee tus PDF de Gmail · 4 · Claude en tu Apple Watch ⌚ · 5 · Tu propio widget 📱 · Algunas en beta · widget: Pro, Max y Ultra · Guárdalo 📌 Mándaselo a quien usa Claude",
+   "reemplaza": [
+    "nov-claude-5-cosas-r21c"
+   ]
+  },
+  {
+   "pilar": "IA para negocios",
+   "angulo": "",
+   "stories": "",
+   "estado": "listo",
+   "hora": "12:30",
+   "links": {
+    "ig": "",
+    "tt": ""
+   },
+   "metricas": {},
+   "n": 149,
+   "id": "h-trabajo-ia-2027-r26",
+   "titulo": "Hablado con diagrama · El trabajo de IA más buscado de 2027",
+   "formato": "Hablando a cámara",
+   "cat": "Resultado",
+   "etapa": "TOFU",
+   "fecha": "2027-01-03",
+   "jornada": 2,
+   "duracion": "30–34 s",
+   "plantilla": "A · Lista con promesa grande",
+   "familia": "T7",
+   "seg1": "Plano medio con el título fijo y el contador 1·2·3·4 vacío; en el s3 entra arriba la tienda con «3 h/semana → 0»",
+   "objetivo": "Filtro viral 5/5. Referencia: @itsmariahbrunner DhOgtflxWBX, 8,2 veces su mediana y 570 comentarios con DEPLOY (desarmado en 00-Estrategia/referencias-reels/2026-12-21-DhOgtflxWBX/). Se copia: plata + 2027 en el s0, qué es el trabajo a los 5 s, los pasos con contador. Se quita: su presentación de 10 s en la mitad.",
+   "ganchos": [
+    {
+     "tipo": "A · DhOgtflxWBX @itsmariahbrunner 8,2x · dicho: «You don't need to be broke in 2027. You can land a six-figure job in AI, and there's a free training from Anthropic to get you started.»",
+     "txt": "No tienes que empezar 2027 sin plata. Hay un trabajo de IA que las empresas no alcanzan a llenar, y te preparas gratis."
+    },
+    {
+     "tipo": "B · Df7LvlmBfGE @marketingconlaurita 22,5x · dicho: «Esto se lo puedes vender a un dentista por 3.000 euros.»",
+     "txt": "Esto se lo puedes cobrar a una tienda entre 1,5 y 3 millones de pesos."
+    },
+    {
+     "tipo": "C · DhOgtflxWBX @itsmariahbrunner 8,2x · caption: «the hottest AI job of 2027… it's called a forward deployed engineer»",
+     "txt": "El trabajo de inteligencia artificial más buscado de 2027 tiene un nombre que casi nadie conoce."
+    }
+   ],
+   "escenas": [
+    {
+     "t": "0–4 s",
+     "nombre": "Promesa",
+     "digo": "No tienes que empezar 2027 sin plata. Hay un trabajo de IA que las empresas no alcanzan a llenar, y te preparas gratis.",
+     "como": "Plano medio. Arriba entra en el s3 la tienda: «3 h/semana → 0».",
+     "pantalla": "TÍTULO FIJO: El trabajo de IA más buscado de 2027 📌 · contador 1 · 2 · 3 · 4 vacío"
+    },
+    {
+     "t": "+1–2 s",
+     "nombre": "Puente",
+     "digo": "Y es que resulta que casi nadie sabe cómo se llama.",
+     "como": "Arriba: sigue la toma del gancho.",
+     "pantalla": ""
+    },
+    {
+     "t": "4–10 s",
+     "nombre": "Qué es",
+     "digo": "Entras a un negocio, encuentras una tarea que se hace a mano, la arreglas con IA y muestras cuánto ahorró. En inglés le dicen forward deployed engineer.",
+     "como": "Arriba: el diagrama de 4 cajas que se va armando.",
+     "pantalla": "Negocio → tarea a mano → IA → cuánto ahorró"
+    },
+    {
+     "t": "10–15 s",
+     "nombre": "Prueba",
+     "digo": "Una tienda pasaba tres horas a la semana copiando ventas de un cuaderno a Excel. Hoy, cero.",
+     "como": "Arriba: el cuaderno y el reporte en vivo (sin montos).",
+     "pantalla": "Tienda: 3 h a la semana → 0 ✅"
+    },
+    {
+     "t": "15–19 s",
+     "nombre": "Paso 1",
+     "digo": "Uno: haz los cursos gratis de Claude Academy.",
+     "como": "Arriba: academy.claude.com",
+     "pantalla": "1 · Cursos gratis de Claude Academy ✅"
+    },
+    {
+     "t": "19–23 s",
+     "nombre": "Paso 2",
+     "digo": "Dos: practica en un negocio real, el tuyo o el de un amigo.",
+     "como": "",
+     "pantalla": "2 · Practica en un negocio real ✅"
+    },
+    {
+     "t": "23–27 s",
+     "nombre": "Paso 3",
+     "digo": "Tres: anota cuánto tiempo o plata le ahorraste.",
+     "como": "",
+     "pantalla": "3 · Anota lo que ahorró ✅"
+    },
+    {
+     "t": "27–31 s",
+     "nombre": "Paso 4",
+     "digo": "Cuatro: muestra eso cuando busques clientes. Lo único: nadie te contrata por el curso, te contratan por el problema que ya resolviste.",
+     "como": "",
+     "pantalla": "4 · Muéstralo ✅ · «te contratan por el problema que resolviste»"
+    },
+    {
+     "t": "31–34 s",
+     "nombre": "Regalo",
+     "digo": "Comenta RUTA y te mando los enlaces.",
+     "como": "",
+     "pantalla": "Comenta RUTA 📩"
+    }
+   ],
+   "edicion": "FRASE PUENTE (regla del 26 dic): justo después del gancho va la escena «Puente» para sostener la intriga; no se corta en edición. MÚSICA (biblioteca 26 dic): categoría INFORMATIVA (04-Automatizacion/musica-biblioteca/informativa/), bajita debajo de la voz; prioridad voz > efectos > canción. HABLADO 15 DIC + GANCHO 21 DIC: los dos ganchos salen de 05-Inteligencia-Competencia/ganchos-hablados/ganchos-hablados.md (frase DICHA de un reel que rindió 3x o más su mediana). Misma persona que el original, nunca abrir con «mi» o «yo». SEGUNDO 1: título fijo + contador vacío; la tienda entra arriba en el s3. PLANTILLA: A · lista con promesa grande. De pie, pecho para arriba, primera palabra antes de 0,3 s, título fijo desde el cuadro 0 hasta el s3 o más, algo nuevo cada 2-3 s, subtítulos en 2 estilos alternos (condensada o tiras). PRUEBA DE GANCHO: se graban A y B; Juli exporta dos versiones que solo cambian los primeros 3 s. Contador vacío desde el cuadro 0 que se llena con ✅. Diagrama y tienda arriba en código (lo hago yo). Sin montos de la tienda en pantalla. Nada de sueldos ni «+1.000 % de vacantes»: no están verificados.",
+   "descripcion": "El trabajo de inteligencia artificial más buscado de 2027 casi nadie lo conoce 📌\n\nEntras a un negocio, encuentras una tarea que se hace a mano, la arreglas con IA y muestras cuánto ahorró. En inglés le dicen forward deployed engineer y las empresas de IA lo están buscando.\n\nUna tienda pasaba 3 horas a la semana copiando ventas de un cuaderno a Excel. Hoy, cero.\n\n1. Haz los cursos gratis de Claude Academy.\n2. Practica en un negocio real.\n3. Anota cuánto tiempo o plata le ahorraste.\n4. Muéstralo cuando busques clientes.\n\nComenta RUTA y te mando los enlaces.\n\n#InteligenciaArtificial #Claude #TrabajoConIA #Emprender",
+   "notas": "Radar 21 dic 2026, ficha 1. Cifras del banco: tienda 3 h/semana → 0; implementación 1,5–3 M COP (se puede mostrar, Felipe 18 nov). Fuentes: el puesto existe y lo buscan las empresas de IA (TechCrunch 30 jul 2026, confianza media: https://techcrunch.com/2026/07/30/forward-deployed-engineers-are-the-AI-industrys-latest-talent-obsession/); cursos gratis con insignia: https://academy.claude.com/ (alta). REGALO RUTA (PROPUESTA, cabe en el DM): «Aquí va la ruta 👇 1) Cursos gratis: https://academy.claude.com/ (empieza por AI Fluency y Claude 101). 2) Escoge un negocio real y una tarea que se haga a mano. 3) Arréglala con IA y anota horas o plata ahorradas. 4) Ese antes y después es tu hoja de vida. Si quieres, cuéntame qué negocio escogiste.»",
+   "gancho": "No tienes que empezar 2027 sin plata. Hay un trabajo de IA que las empresas no alcanzan a llenar, y te preparas gratis.",
+   "textoPantalla": "TÍTULO FIJO: El trabajo de IA más buscado de 2027 📌 · contador 1 · 2 · 3 · 4 vacío · Negocio → tarea a mano → IA → cuánto ahorró · Tienda: 3 h a la semana → 0 ✅ · 1 · Cursos gratis de Claude Academy ✅ · 2 · Practica en un negocio real ✅ · 3 · Anota lo que ahorró ✅ · 4 · Muéstralo ✅ · «te contratan por el problema que resolviste» · Comenta RUTA 📩",
+   "reemplaza": [
+    "h-trabajo-ia-2027-r21"
+   ]
+  },
+  {
+   "pilar": "IA para negocios",
+   "angulo": "",
+   "stories": "",
+   "estado": "listo",
+   "hora": "18:00",
+   "fecha": "",
+   "links": {
+    "ig": "",
+    "tt": ""
+   },
+   "metricas": {},
+   "formato": "Hablando a cámara",
+   "etapa": "TOFU",
+   "id": "nov-anime-ia-50-r26",
+   "jornada": 19,
+   "cat": "Tendencia",
+   "familia": "T6",
+   "titulo": "Pantalla dividida · Esta batalla de 50 personajes de anime nadie la animó (parte 2 del viral)",
+   "duracion": "32–36 s",
+   "plantilla": "A · Estructura del viral de Kling (oficio en juego + «nadie lo hizo» + truco), R23",
+   "seg1": "Arriba: el choque de los personajes peleando por la esfera (01-gancho-batalla); abajo Felipe de pie",
+   "objetivo": "Parte 2 del primer viral (Kling, 43.541 de alcance, 1.155 guardados). Filtro viral 5/5: tema amplio (anime + IA), algo que se quiere tener (hacer tu propio anime), referencia probada (nuestro Kling ~100x y el repost de @novedad.ai con 639.602 vistas), prueba en el cuadro 0 (la batalla) y algo que llevarse (el truco de la hoja de personajes). PRUEBA DE CIERRE: aquí se cierra con «sígueme» (prueba pendiente del 15 dic contra «guárdalo» del Kling).",
+   "ganchos": [
+    {
+     "tipo": "A · DhRLvLjhG2Y @felipeolivares.ia (nuestro viral, ~100x la mediana) · dicho: «La inteligencia artificial pone en juego el trabajo de los ilustradores. Esta pelea de anime nadie la dibujó…»",
+     "txt": "La inteligencia artificial pone en juego el trabajo de los animadores. Esta batalla de 50 personajes de anime nadie la animó."
+    },
+    {
+     "tipo": "B · DhRt0B7zaI1 @ortegoat 56,7x · dicho: «El nuevo ChatGPT puede predecir dónde va a caer la bola de la ruleta… Se llama GPT-6.3 Astra y lo nuevo es que…» (sin nombrar personajes, por derechos)",
+     "txt": "La nueva IA de video ya puede meter a 50 personajes en una sola pelea. Se llama Kling 4.5 y lo nuevo es que cada uno se ve igual de principio a fin."
+    }
+   ],
+   "escenas": [
+    {
+     "t": "0–4 s",
+     "nombre": "Gancho",
+     "digo": "La inteligencia artificial pone en juego el trabajo de los animadores. Esta batalla de 50 personajes de anime nadie la animó.",
+     "como": "Arriba: tomas-elegidas/01-gancho-batalla.mp4. Abajo: Felipe.",
+     "pantalla": "TÍTULO FIJO: Esta batalla nadie la animó 🐉"
+    },
+    {
+     "t": "4–8 s",
+     "nombre": "Puente",
+     "digo": "Y lo más loco es que lo hizo un estudio con inteligencia artificial, y una sola copia ya pasa de 600.000 vistas.",
+     "como": "Arriba: 02-esfera.mp4.",
+     "pantalla": "1 copia: +600.000 vistas"
+    },
+    {
+     "t": "8–13 s",
+     "nombre": "1 · La historia",
+     "digo": "Casi tres minutos: Goku, Naruto, Luffy y Saitama peleando por una sola esfera del dragón.",
+     "como": "Arriba: 03-personajes (cortes de 1 s).",
+     "pantalla": "1 · 50 personajes, 1 esfera"
+    },
+    {
+     "t": "13–18 s",
+     "nombre": "2 · La herramienta",
+     "digo": "Dos: se hizo con Kling 4.5, que saca tomas de hasta 45 segundos, con sonido, de una vez.",
+     "como": "Arriba: 04-accion.mp4.",
+     "pantalla": "2 · Kling 4.5: 45 s de una vez"
+    },
+    {
+     "t": "18–23 s",
+     "nombre": "3 · El estilo",
+     "digo": "Tres: cada personaje conserva el dibujo de su propio anime, aunque estén en la misma pelea.",
+     "como": "Arriba: 05-estilos.mp4.",
+     "pantalla": "3 · Cada uno con su estilo"
+    },
+    {
+     "t": "23–28 s",
+     "nombre": "El truco",
+     "digo": "El truco: primero una hoja con todos los personajes, y después tomas cortas de 2 a 4 segundos.",
+     "como": "Arriba: 06-final.mp4.",
+     "pantalla": "💡 Hoja de personajes + tomas de 2-4 s"
+    },
+    {
+     "t": "28–31 s",
+     "nombre": "Lo único",
+     "digo": "Lo único: es un proyecto de fans, no es oficial de ningún estudio.",
+     "como": "",
+     "pantalla": "Proyecto de fans · no oficial"
+    },
+    {
+     "t": "31–35 s",
+     "nombre": "Cierre",
+     "digo": "Sígueme: cada semana te muestro lo que la inteligencia artificial ya puede hacer.",
+     "como": "",
+     "pantalla": "Sígueme 👉 lo que la IA ya puede hacer, cada semana"
+    }
+   ],
+   "edicion": "NOVEDAD R23 (pantalla dividida: clip arriba 1080x960, Felipe abajo, solo subtítulos en 2 estilos alternos). R23 GANÓ el 26 dic. GANCHO 21 DIC: los ganchos salen de la frase DICHA de un reel con 3x o más su mediana; misma persona; nunca abrir con «mi» o «yo». FRASE PUENTE (regla del 26 dic): justo después del gancho va la escena «Puente» para sostener la intriga; no se corta en edición. SE GRABA SOLO: trípode a la altura del pecho, luz de frente, teleprompter con frases enteras, primera palabra antes de 0,3 s. Título fijo desde el cuadro 0, algo nuevo arriba cada 2-3 s. PRUEBA DE GANCHO: A y B; Juli exporta dos versiones que solo cambian los primeros 3 s (la B como Reel de prueba). MÚSICA: categoría TENDENCIA (04-Automatizacion/musica-biblioteca/tendencia/), recomendada «Seven Nation Army (Instrumental)» entrando con el choque; baja cuando habla Felipe. TOMAS en 02-Contenido/Instagram/Reels/novedades-dic-2026/anime-ia-parte-2/tomas-elegidas/ (las corto yo del original de The Blue Horizon en YouTube). Crédito fijo en pantalla: «Video: The Blue Horizon AI (@thebluehorizon_ai)». DERECHOS: los personajes son de sus estudios. Se usa como comentario de noticia, con crédito. Si Instagram silencia o baja el video, se sube la versión del gancho B, que no los nombra.",
+   "descripcion": "Esta batalla de 50 personajes de anime la hizo una inteligencia artificial, no un estudio de animación 🐉\n\nSe llama ANIMEVERSE y es de The Blue Horizon AI: casi tres minutos con personajes de Dragon Ball, Naruto, One Piece y One Punch Man peleando por una sola esfera del dragón. Una sola copia en Instagram ya pasa de 600.000 vistas.\n\nSe hizo con Kling 4.5, el modelo de video que saca tomas de hasta 45 segundos con sonido. El truco de los que lo hacen bien: primero una hoja con todos los personajes y después tomas cortas de 2 a 4 segundos.\n\nEs un proyecto de fans, no es oficial de ningún estudio.\n\n¿Le pone en juego el trabajo a los animadores? Te leo 👇\n\nVideo: @thebluehorizon_ai\n\n#InteligenciaArtificial #Anime #Kling",
+   "notas": "Aprobado por Felipe el 26 dic («anime parte 2»). Original: «ANIMEVERSE | 50 Anime Characters Fight for One Dragon Ball | AI Fan Film», The Blue Horizon, YouTube Zr23as1I7AA (178 s, 129.643 vistas al 26 dic). Repost de @novedad.ai (DhQQpgyye0D, 22 dic): 639.602 vistas, 889 comentarios, 7,2x su mediana; su caption dice «realizada por The Blue Horizon AI utilizando Kling 4.5 a través de Higgsfield» y «no es una producción oficial». Kling 4.5: tomas de hasta 45 s con varias tomas y sonido en una sola generación (blog de Higgsfield). El truco de la hoja de personajes sale de los blogs de creadores de Higgsfield (ej. «Green Yellow Red»: imagen inicial con los personajes y tres fondos). Calidad propia: 92.",
+   "n": 150,
+   "gancho": "La inteligencia artificial pone en juego el trabajo de los animadores. Esta batalla de 50 personajes de anime nadie la animó.",
+   "textoPantalla": "TÍTULO FIJO: Esta batalla nadie la animó 🐉 · 1 copia: +600.000 vistas · 1 · 50 personajes, 1 esfera · 2 · Kling 4.5: 45 s de una vez · 3 · Cada uno con su estilo · 💡 Hoja de personajes + tomas de 2-4 s · Proyecto de fans · no oficial · Sígueme 👉 lo que la IA ya puede hacer, cada semana"
+  },
+  {
+   "pilar": "IA para negocios",
+   "angulo": "",
+   "stories": "",
+   "estado": "listo",
+   "hora": "12:30",
+   "fecha": "",
+   "links": {
+    "ig": "",
+    "tt": ""
+   },
+   "metricas": {},
+   "formato": "Hablando a cámara",
+   "etapa": "TOFU",
+   "id": "cobranza-ley-2300-r26",
+   "jornada": 20,
+   "cat": "Problema",
+   "familia": "T4",
+   "titulo": "Hablado · Si te llaman a cobrar un domingo, te están violando la ley (y la IA te escribe la queja)",
+   "duracion": "34–38 s",
+   "plantilla": "B · Dolor universal + dato que nadie sabe + la IA lo resuelve + palabra clave",
+   "seg1": "Escena: el celular de Felipe vibrando en la mano con la llamada entrante «Cobranza» y la hora «domingo 8:12 a. m.» (pantalla de llamada preparada, sin números reales)",
+   "objetivo": "Filtro viral 5/5: tema amplio (casi todo el mundo recibe llamadas de cobranza o publicidad), algo que se quiere tener (que dejen de llamar), referencia probada (DhKBGsZs-P8 @construyendoia 10,4x, 2.674 comentarios con LLAMADA), prueba en el cuadro 0 (el celular sonando un domingo) y algo que llevarse (la ley + el prompt de la queja). Versión Colombia: Ley 2300 de 2023 («Dejen de fregar») y el Registro de Números Excluidos de la CRC.",
+   "ganchos": [
+    {
+     "tipo": "A · DhKBGsZs-P8 @construyendoia 10,4x · dicho: «¿Qué pasa cuando le pides a ChatGPT que se deshaga de todas las llamadas de spam que recibes?»",
+     "txt": "¿Qué pasa cuando le pides a la inteligencia artificial que se deshaga de las llamadas de cobranza y de publicidad?"
+    },
+    {
+     "tipo": "B · DhMRJkRocet @construyendoia 16,1x · dicho: «¿En qué momento OpenAI pensó que era buena idea…?» (pregunta de conflicto)",
+     "txt": "¿En qué momento se volvió normal que te llamen a cobrar un domingo? Porque en Colombia eso es ilegal."
+    }
+   ],
+   "escenas": [
+    {
+     "t": "0–4 s",
+     "nombre": "Gancho",
+     "digo": "¿Qué pasa cuando le pides a la inteligencia artificial que se deshaga de las llamadas de cobranza y de publicidad?",
+     "como": "Celular vibrando en la mano con «Cobranza · domingo 8:12 a. m.»; Felipe lo mira y cuelga.",
+     "pantalla": "TÍTULO FIJO: Que dejen de llamarte a cobrar 📵"
+    },
+    {
+     "t": "4–7 s",
+     "nombre": "Puente",
+     "digo": "Y es que resulta que en Colombia hay una ley que casi nadie usa.",
+     "como": "Felipe a cámara.",
+     "pantalla": "Ley 2300 de 2023 · «Dejen de fregar»"
+    },
+    {
+     "t": "7–12 s",
+     "nombre": "1 · Horarios",
+     "digo": "Uno: no te pueden llamar a cobrar ni domingos ni festivos. Solo de lunes a viernes de 7 a 7, y sábados de 8 a 3.",
+     "como": "Arriba o de fondo: calendario con el domingo tachado.",
+     "pantalla": "1 · L-V 7 a. m.-7 p. m. · Sáb 8 a. m.-3 p. m. · ❌ domingos y festivos"
+    },
+    {
+     "t": "12–16 s",
+     "nombre": "2 · Frecuencia",
+     "digo": "Dos: no más de una vez al día, y no pueden llamar a tus referencias.",
+     "como": "",
+     "pantalla": "2 · 1 vez al día · ❌ a tus referencias"
+    },
+    {
+     "t": "16–20 s",
+     "nombre": "3 · Publicidad",
+     "digo": "Tres: para la publicidad, inscribes gratis tu número en el Registro de Números Excluidos de la CRC.",
+     "como": "Arriba: la página del Portal de Trámites de la CRC (captura de pantalla).",
+     "pantalla": "3 · Registro de Números Excluidos (CRC), gratis"
+    },
+    {
+     "t": "20–27 s",
+     "nombre": "La IA",
+     "digo": "Y aquí entra la IA: le dices quién te llama, a qué hora y qué día, y te escribe la queja para la Superintendencia con la ley citada, lista para enviar.",
+     "como": "Grabación de pantalla de Felipe: Claude escribiendo la queja (datos inventados de ejemplo, nada personal).",
+     "pantalla": "La IA te escribe la queja ✍️"
+    },
+    {
+     "t": "27–31 s",
+     "nombre": "Lo único",
+     "digo": "Lo único: la ley no borra la deuda. Solo pone reglas para cobrarla.",
+     "como": "",
+     "pantalla": "No borra la deuda: pone reglas"
+    },
+    {
+     "t": "31–35 s",
+     "nombre": "Regalo",
+     "digo": "Comenta LLAMADA y te paso el prompt para la queja.",
+     "como": "",
+     "pantalla": "Comenta LLAMADA 📩"
+    }
+   ],
+   "edicion": "HABLADO con objeto en el segundo 1 (no es R23). GANCHO 21 DIC: de la base de frases dichas; misma persona; nunca abrir con «mi» o «yo». FRASE PUENTE (regla del 26 dic): justo después del gancho va la escena «Puente» para sostener la intriga; no se corta en edición. MÚSICA (biblioteca 26 dic): categoría INFORMATIVA (04-Automatizacion/musica-biblioteca/informativa/), bajita debajo de la voz; prioridad voz > efectos > canción. SEGUNDO 1: el celular sonando con «Cobranza» un domingo (pantalla de llamada armada, sin números reales). Contador 1-3. Felipe graba la pantalla de Claude escribiendo la queja con datos de ejemplo. Captura del Portal de Trámites de la CRC (Registro de Números Excluidos). Nada de datos personales ni deudas reales en pantalla.",
+   "descripcion": "Si te llaman a cobrar un domingo, en Colombia eso va contra la ley, y la inteligencia artificial te escribe la queja 📵\n\nLa Ley 2300 de 2023 («Dejen de fregar») dice que:\n1. Solo te pueden contactar para cobrar de lunes a viernes de 7 a. m. a 7 p. m. y sábados de 8 a. m. a 3 p. m. Nunca domingos ni festivos.\n2. No más de una vez al día, ni por varios canales en la misma semana, y no pueden contactar a tus referencias personales.\n3. Para llamadas y mensajes de publicidad, inscribes gratis tu número en el Registro de Números Excluidos, en el Portal de Trámites de la CRC.\n\nSi no cumplen, le dices a ChatGPT o a Claude quién te llamó, a qué hora y qué día, y te redacta la queja para la Superintendencia con la ley citada.\n\nOjo: la ley no borra la deuda, solo pone reglas para cobrarla.\n\nComenta LLAMADA y te paso el prompt para la queja.\n\n#InteligenciaArtificial #ChatGPT #Colombia",
+   "notas": "Aprobado por Felipe el 26 dic. Fuentes (confianza alta, oficiales): Ley 2300 de 2023, art. 3 (horarios y periodicidad: «no podrá ser contactado… mediante varios canales dentro de una misma semana ni en más de una ocasión durante el mismo día»; L-V 7-7, sáb 8-3, sin domingos ni festivos), art. 4 (no se contacta a referencias), art. 5 (publicidad y Registro de Números Excluidos). https://normograma.dian.gov.co/DIAN/compilacion/docs/ley_2300_2023.htm . RNE: inscripción gratis en el Portal de Trámites de la CRC (ABC oficial: https://www.crcom.gov.co/sites/default/files/webcrc/documents/2026-08/ABC-ACTUALIZACION-REGISTRO-NUMEROS-EXCLUIDOS-200826.pdf ). Sanciones: Superintendencia Financiera y SIC (art. 9, según prensa; revisar el texto antes de decir cuál en el video: por eso el guion dice «la Superintendencia»). PROMPT DEL REGALO (PROPUESTA, probarlo antes de publicar): «Actúa como abogado de protección al consumidor en Colombia. Redacta una queja formal ante la Superintendencia de Industria y Comercio (o la Superintendencia Financiera si es un banco) por incumplimiento de la Ley 2300 de 2023. Datos: entidad [NOMBRE], fechas y horas de las llamadas [LISTA], canal [llamada/WhatsApp/SMS], si contactaron a mis referencias [sí/no]. Cita el artículo 3 y el 4, pide que cesen los contactos fuera del horario permitido y deja espacio para mis datos y mi firma. Tono respetuoso y claro.» Cabe en un DM: va directo, sin Bóveda. Calidad propia: 91.",
+   "n": 151,
+   "gancho": "¿Qué pasa cuando le pides a la inteligencia artificial que se deshaga de las llamadas de cobranza y de publicidad?",
+   "textoPantalla": "TÍTULO FIJO: Que dejen de llamarte a cobrar 📵 · Ley 2300 de 2023 · «Dejen de fregar» · 1 · L-V 7 a. m.-7 p. m. · Sáb 8 a. m.-3 p. m. · ❌ domingos y festivos · 2 · 1 vez al día · ❌ a tus referencias · 3 · Registro de Números Excluidos (CRC), gratis · La IA te escribe la queja ✍️ · No borra la deuda: pone reglas · Comenta LLAMADA 📩"
+  },
+  {
+   "pilar": "IA para negocios",
+   "angulo": "",
+   "stories": "",
+   "estado": "listo",
+   "hora": "18:00",
+   "fecha": "",
+   "links": {
+    "ig": "",
+    "tt": ""
+   },
+   "metricas": {},
+   "formato": "Hablando a cámara",
+   "etapa": "TOFU",
+   "id": "nov-claude-3d-builds-r26",
+   "jornada": 21,
+   "cat": "Tendencia",
+   "familia": "T3",
+   "titulo": "Pantalla dividida · Claude ya diseña objetos que imprimes en 3D (3D Builds)",
+   "duracion": "32–36 s",
+   "plantilla": "A · Novedad que se ve + lista (R23)",
+   "seg1": "Arriba: el unicornio de juguete que diseñó Claude caminando y moviendo las alas cuando una mano lo empuja (01-gancho-unicornio); abajo Felipe",
+   "objetivo": "Filtro viral 5/5: tema amplio (fabricar cosas sin saber diseño), algo que se quiere tener (tu propio juguete u objeto), referencia probada (DhRt0B7zaI1 56,7x con la fórmula «El nuevo X puede…» y DhXyaAaCsVV 319 mil vistas con Claude en 3D), prueba en el cuadro 0 (el unicornio caminando) y algo que llevarse (cómo se pide).",
+   "ganchos": [
+    {
+     "tipo": "A · DhRt0B7zaI1 @ortegoat 56,7x · dicho: «El nuevo ChatGPT puede predecir dónde va a caer la bola de la ruleta… Se llama GPT-6.3 Astra y lo nuevo es que…»",
+     "txt": "El nuevo Claude puede diseñar juguetes que imprimes en 3D. Se llama 3D Builds y lo nuevo es que no necesitas saber de diseño."
+    },
+    {
+     "tipo": "B · DhXyaAaCsVV @soyenriquerocha 9x · dicho: «Le pediste a Claude un juego de piratas y te dio esto…»",
+     "txt": "Le pediste a Claude un juguete y te dio esto: un unicornio que camina y mueve las alas cuando lo empujas."
+    }
+   ],
+   "escenas": [
+    {
+     "t": "0–4 s",
+     "nombre": "Gancho",
+     "digo": "El nuevo Claude puede diseñar juguetes que imprimes en 3D. Se llama 3D Builds y lo nuevo es que no necesitas saber de diseño.",
+     "como": "Arriba: tomas-elegidas/01-gancho-unicornio.mp4. Abajo: Felipe, contador vacío.",
+     "pantalla": "TÍTULO FIJO: Claude ya diseña en 3D 🦄"
+    },
+    {
+     "t": "4–6 s",
+     "nombre": "Puente",
+     "digo": "Y lo más loco es que lo pruebas antes de fabricarlo.",
+     "como": "Arriba: sigue el unicornio.",
+     "pantalla": ""
+    },
+    {
+     "t": "6–11 s",
+     "nombre": "1 · Lo describes",
+     "digo": "Uno: le describes lo que quieres, o le mandas una foto o un boceto, y arma el modelo.",
+     "como": "Arriba: 02-modelo-gira.mp4.",
+     "pantalla": "1 · Lo describes o le mandas una foto"
+    },
+    {
+     "t": "11–15 s",
+     "nombre": "2 · Lo pruebas",
+     "digo": "Dos: lo pruebas con física real. Lo empujas y ves cómo se mueve.",
+     "como": "Arriba: 03-prueba-fisica.mp4.",
+     "pantalla": "2 · Lo pruebas con física real"
+    },
+    {
+     "t": "15–20 s",
+     "nombre": "3 · Lo fabricas",
+     "digo": "Tres: te da las piezas y los pasos para armarlo, y lo exportas para la impresora 3D.",
+     "como": "Arriba: 04-piezas-y-pasos.mp4.",
+     "pantalla": "3 · Piezas, pasos y archivo para imprimir"
+    },
+    {
+     "t": "20–24 s",
+     "nombre": "4 · Sin impresora",
+     "digo": "Y si no tienes impresora, te arma plantillas para hacerlo con cartón y tijeras.",
+     "como": "Arriba: 05-juguete-real.mp4 (el unicornio impreso).",
+     "pantalla": "4 · Sin impresora: cartón y tijeras ✂️"
+    },
+    {
+     "t": "24–29 s",
+     "nombre": "Lo único",
+     "digo": "Lo único: está en beta, solo en Pro, Max y Ultra, y cada diseño gasta más que un chat normal.",
+     "como": "",
+     "pantalla": "Beta · Pro, Max y Ultra · gasta más que un chat"
+    },
+    {
+     "t": "29–33 s",
+     "nombre": "Cierre",
+     "digo": "Guárdalo y mándaselo a alguien que tenga impresora 3D.",
+     "como": "",
+     "pantalla": "Guárdalo 📌 Mándaselo a quien tiene impresora 3D"
+    }
+   ],
+   "edicion": "NOVEDAD R23 (pantalla dividida: clip arriba 1080x960, Felipe abajo, solo subtítulos en 2 estilos alternos). R23 GANÓ el 26 dic. GANCHO 21 DIC: los ganchos salen de la frase DICHA de un reel con 3x o más su mediana; misma persona; nunca abrir con «mi» o «yo». FRASE PUENTE (regla del 26 dic): justo después del gancho va la escena «Puente» para sostener la intriga; no se corta en edición. SE GRABA SOLO: trípode a la altura del pecho, luz de frente, teleprompter con frases enteras, primera palabra antes de 0,3 s. Título fijo desde el cuadro 0, algo nuevo arriba cada 2-3 s. PRUEBA DE GANCHO: A y B; Juli exporta dos versiones que solo cambian los primeros 3 s (la B como Reel de prueba). MÚSICA (biblioteca 26 dic): categoría INFORMATIVA (04-Automatizacion/musica-biblioteca/informativa/), bajita debajo de la voz; prioridad voz > efectos > canción. TOMAS en 02-Contenido/Instagram/Reels/novedades-dic-2026/claude-3d-builds/tomas-elegidas/ (del video oficial del artículo de Claude). Crédito: «Video: Anthropic».",
+   "descripcion": "Claude ya diseña objetos que imprimes en 3D, sin saber de diseño: se llama 3D Builds 🦄\n\n1. Le describes lo que quieres o le mandas una foto, un boceto o un archivo CAD, y arma el modelo 3D.\n2. Lo pruebas en una simulación con física real: lo empujas y ves cómo se mueve, o le haces una prueba de resistencia.\n3. Te da las piezas y los pasos, y exportas el archivo para tu impresora 3D.\n4. Si no tienes impresora, te arma plantillas para hacerlo con cartón y tijeras.\n\nEstá en beta en los planes Pro, Max y Ultra, y cada diseño gasta más que un chat normal (hasta el 3 de enero, con la promo de fiestas, te cuenta la mitad).\n\nPídelo así: «Usa 3D Builds para diseñar…».\n\nGuárdalo y mándaselo a alguien que tenga impresora 3D.\n\nFuente: Anthropic, 21 dic 2026.\n\n#Claude #InteligenciaArtificial #Impresion3D",
+   "notas": "Aprobado por Felipe el 26 dic. Fuente oficial (confianza alta): https://claude.com/resources/articles/claude-3d-builds (21 dic 2026): «available today in beta on Claude Pro, Max, and Ultra plans»; describir, foto, boceto o CAD; simulación con física realista y prueba de estrés («for anything that holds weight… test the parts in real life»); piezas, pasos y archivos para la impresora 3D o para otro CAD; plantillas imprimibles («scissors and cardboard»); «each design uses more than a typical chat»; no deja armas ni personajes con derechos. El unicornio es el ejemplo oficial (hecho con Fable 5.2). Calidad propia: 92.",
+   "n": 152,
+   "gancho": "El nuevo Claude puede diseñar juguetes que imprimes en 3D. Se llama 3D Builds y lo nuevo es que no necesitas saber de diseño.",
+   "textoPantalla": "TÍTULO FIJO: Claude ya diseña en 3D 🦄 · 1 · Lo describes o le mandas una foto · 2 · Lo pruebas con física real · 3 · Piezas, pasos y archivo para imprimir · 4 · Sin impresora: cartón y tijeras ✂️ · Beta · Pro, Max y Ultra · gasta más que un chat · Guárdalo 📌 Mándaselo a quien tiene impresora 3D"
+  },
+  {
+   "pilar": "IA para negocios",
+   "angulo": "",
+   "stories": "",
+   "estado": "listo",
+   "hora": "18:00",
+   "fecha": "",
+   "links": {
+    "ig": "",
+    "tt": ""
+   },
+   "metricas": {},
+   "formato": "Hablando a cámara",
+   "etapa": "TOFU",
+   "id": "debate-xqc-juego-r26",
+   "jornada": 22,
+   "cat": "Pregunta",
+   "familia": "T5",
+   "titulo": "Debate · Un streamer copió con Claude en 20 minutos un juego que todavía no sale. ¿Bien o mal?",
+   "duracion": "34–38 s",
+   "plantilla": "C · Debate semanal «¿bien o mal?» (formato nuevo R24, primer intento)",
+   "seg1": "Arriba: el tráiler del juego Basement to the Sky (el cohete despegando) con el sello «COPIADO EN 20 MIN»; abajo Felipe serio",
+   "objetivo": "Filtro viral 4/5: tema amplio (¿la IA le roba el trabajo a los creadores?), referencia probada (DhYzTvYTPGD @ortegoat 8,5x con esta misma historia y DhMRJkRocet @construyendoia 16,1x con polémica), prueba en el cuadro 0 (el juego) y algo que llevarse (el dato de que las ideas no tienen derechos). Falla «algo que se quiere tener»: por eso el cierre es la pregunta de debate, que busca comentarios. PRIMER INTENTO del formato R24 «Debate semanal».",
+   "ganchos": [
+    {
+     "tipo": "A · DhMRJkRocet @construyendoia 16,1x · dicho: «¿En qué momento OpenAI pensó que era buena idea…? Porque no ha pasado ni una semana y la gente ya lo está ocupando de las maneras más turbias»",
+     "txt": "¿En qué momento esto se volvió normal? Un streamer copió con Claude, en 20 minutos, un juego que todavía ni ha salido."
+    },
+    {
+     "tipo": "B · DhYzTvYTPGD @ortegoat 8,5x · caption: «¿Estuvo bien o mal lo que hizo?»",
+     "txt": "Un streamer copió en 20 minutos, con Claude, el juego de otra persona que todavía no sale. ¿Estuvo bien o mal?"
+    }
+   ],
+   "escenas": [
+    {
+     "t": "0–4 s",
+     "nombre": "Gancho",
+     "digo": "¿En qué momento esto se volvió normal? Un streamer copió con Claude, en 20 minutos, un juego que todavía ni ha salido.",
+     "como": "Arriba: tomas-elegidas/01-gancho-juego.mp4. Abajo: Felipe serio.",
+     "pantalla": "TÍTULO FIJO: Copiado en 20 minutos con IA 🎮"
+    },
+    {
+     "t": "4–7 s",
+     "nombre": "Puente",
+     "digo": "Y es que resulta que lo hizo en pleno directo.",
+     "como": "Arriba: 02-juego-demo.mp4.",
+     "pantalla": ""
+    },
+    {
+     "t": "7–13 s",
+     "nombre": "1 · Qué pasó",
+     "digo": "xQc abrió la página del juego, el chat le pidió que lo copiara, y en unos 20 minutos tenía una versión básica funcionando.",
+     "como": "Arriba: 03-juego-cohete.mp4 + texto «xQc · 21 dic».",
+     "pantalla": "xQc · directo del 21 dic"
+    },
+    {
+     "t": "13–18 s",
+     "nombre": "2 · El creador",
+     "digo": "El creador dice que verlo fue desalentador, y teme que otros copien su idea antes de que el juego salga.",
+     "como": "Arriba: 04-juego-final.mp4.",
+     "pantalla": "El creador: «desalentador»"
+    },
+    {
+     "t": "18–22 s",
+     "nombre": "3 · xQc",
+     "digo": "xQc dice que usó sus propios prompts y que nunca le pidió a Claude copiarlo.",
+     "como": "",
+     "pantalla": "xQc: «usé mis propios prompts»"
+    },
+    {
+     "t": "22–28 s",
+     "nombre": "El dato",
+     "digo": "Y el dato que lo complica: las ideas de un juego no tienen derechos de autor. El creador no puede hacer nada.",
+     "como": "",
+     "pantalla": "Las ideas no tienen derechos de autor ⚖️"
+    },
+    {
+     "t": "28–33 s",
+     "nombre": "Debate",
+     "digo": "Entonces dime tú: ¿estuvo bien o mal? Te leo en los comentarios.",
+     "como": "",
+     "pantalla": "¿Bien o mal? 👇"
+    }
+   ],
+   "edicion": "NOVEDAD R23 (pantalla dividida: clip arriba 1080x960, Felipe abajo, solo subtítulos en 2 estilos alternos). R23 GANÓ el 26 dic. GANCHO 21 DIC: los ganchos salen de la frase DICHA de un reel con 3x o más su mediana; misma persona; nunca abrir con «mi» o «yo». FRASE PUENTE (regla del 26 dic): justo después del gancho va la escena «Puente» para sostener la intriga; no se corta en edición. SE GRABA SOLO: trípode a la altura del pecho, luz de frente, teleprompter con frases enteras, primera palabra antes de 0,3 s. Título fijo desde el cuadro 0, algo nuevo arriba cada 2-3 s. PRUEBA DE GANCHO: A y B; Juli exporta dos versiones que solo cambian los primeros 3 s (la B como Reel de prueba). MÚSICA (biblioteca 26 dic): categoría INFORMATIVA (04-Automatizacion/musica-biblioteca/informativa/), bajita debajo de la voz; prioridad voz > efectos > canción. TOMAS en 02-Contenido/Instagram/Reels/novedades-dic-2026/debate-xqc-juego/tomas-elegidas/ (del tráiler oficial de la demo, canal GameTrailers). No se usan clips del directo de xQc (derechos): solo el juego y textos. Crédito: «Tráiler: Basement to the Sky». Pregunta de debate fija en el caption y comentario fijado con «¿Bien o mal?».",
+   "descripcion": "¿Estuvo bien o mal? Un streamer copió con Claude, en 20 minutos, un juego que todavía no sale 🎮\n\nEl 21 de diciembre, xQc abrió en su directo la página de Basement to the Sky, un juego independiente que sale en 2027. El chat le pidió copiarlo y en unos 20 minutos tenía una versión básica funcionando con inteligencia artificial.\n\nEl creador dijo que verlo fue desalentador y teme que otros copien la idea antes del lanzamiento. xQc dice que usó sus propios prompts y nunca le pidió a Claude copiar el juego.\n\nLo que lo complica: las ideas de un juego no tienen derechos de autor.\n\n¿Estuvo bien o mal? Te leo en los comentarios 👇\n\nFuentes: PC Gamer, Polygon e Insert Future.\n\n#InteligenciaArtificial #Claude #Videojuegos",
+   "notas": "Aprobado por Felipe el 26 dic (debate semanal, «ese punto de conflicto»). Confianza media-alta (varios medios): xQc usó Claude el 21 dic 2026 en directo para hacer una copia básica de Basement to the Sky (juego sin lanzar; salida en Steam prevista para el 2.º trimestre de 2027) en unos 20 minutos, después de abrir su página; dice que usó sus propios prompts; el desarrollador (June) dijo que fue «discouraging» (PC Gamer) y teme copias; el CEO de la editora dice que tenía ~80.000 listas de deseos; «game ideas cannot be copyrighted» (EGW). Fuentes: https://insertfuture.com/en/article/xqc-ai-clone-unreleased-indie-game-steam · https://www.enduins.com/news/streamer-xqc-sparks-backlash-after-using-ai-to-copy-indie-game-in-20-minutes · https://brutalcombo.com/news/xqc-used-ai-to-clone-unreleased-indie-basement-to-the-sky-on-stream · https://egw.news/gaming/news/39378/streamer-builds-an-ai-copy-of-an-indie-game-on-str-g-oFq8t5J . Algunos medios dicen Twitch y otros Kick: por eso el guion dice «en pleno directo». No se dice «lleva más de un año» (no verificado). Tráiler: YouTube BpLc4s3tt0Y (GameTrailers). Calidad propia: 90.",
+   "n": 153,
+   "gancho": "¿En qué momento esto se volvió normal? Un streamer copió con Claude, en 20 minutos, un juego que todavía ni ha salido.",
+   "textoPantalla": "TÍTULO FIJO: Copiado en 20 minutos con IA 🎮 · xQc · directo del 21 dic · El creador: «desalentador» · xQc: «usé mis propios prompts» · Las ideas no tienen derechos de autor ⚖️ · ¿Bien o mal? 👇"
   }
  ],
  "ideas": [],
@@ -5488,7 +5925,12 @@
   "t-vacaciones-v2-r7",
   "v10-pov-navidad",
   "g26-v10",
-  "nov-claude-5-cosas-r21b"
+  "nov-claude-5-cosas-r21b",
+  "nov-claude-x2-fiestas-r26",
+  "nov-opus-56-comercial-r26",
+  "nov-quick-write-r21",
+  "nov-claude-5-cosas-r21c",
+  "h-trabajo-ia-2027-r21"
  ],
  "notas": "",
  "checks": {}

@@ -1,6 +1,6 @@
 {
  "version": 3,
- "actualizado": "2026-12-27T02:33:57.000Z",
+ "actualizado": "2026-12-28T23:11:34.184563+00:00",
  "inicioPlan": "",
  "guiones": [
   {
@@ -3744,9 +3744,9 @@
     "tt": ""
    },
    "metricas": {},
-   "estado": "listo",
+   "estado": "editado",
    "formato": "Hablando a cámara",
-   "fecha": "",
+   "fecha": "2026-12-31",
    "hora": "12:30",
    "textoPantalla": "TÍTULO FIJO: Contesta aunque estés dormido 🌙 · 11:40 p. m. · Comentario → DM en segundos ✅ · ¿Te sigue? sí → regalo · no → «sígueme y escribe listo» · Falló 3 veces: PC dormido · palabra distinta · post doble · Comenta AUTO 📩",
    "edicion": "GANCHO 21 DIC: los dos ganchos salen de 05-Inteligencia-Competencia/ganchos-hablados/ganchos-hablados.md (frase DICHA de un reel que rindió 3x o más su mediana). Misma persona que el original, nunca abrir con «mi» o «yo». HABLADO 15 DIC (pantalla dividida, nunca la cara sola). SEGUNDO 1: el comentario entrando a las 11:40 p. m. con el DM saliendo solo. PLANTILLA: B · recorrido del sistema. De pie, pecho para arriba, primera palabra antes de 0,3 s, título fijo desde el cuadro 0 hasta el s3 o más, algo nuevo cada 2-3 s, subtítulos en 2 estilos alternos (condensada o tiras). PRUEBA DE GANCHO: se graban A y B; Juli exporta dos versiones que solo cambian los primeros 3 s. SEGUNDO 1 (5 dic): grabación de pantalla real: alguien comenta de noche y el DM sale solo (sin nombres de seguidores). PLANTILLA: B · Recorrido del sistema · familia T8 (resultado primero). TÍTULO FIJO arriba desde el cuadro 0 hasta el segundo 3 o más: «Así contesta mi Instagram mientras duermo». Pantalla dividida (R19) por defecto: arriba lo que se promete, funcionando desde el cuadro 0; abajo yo de pie, pecho para arriba, subtítulos de 3-5 palabras. Lo prometido empieza antes del segundo 3: nada de contexto, “quédate hasta el final” ni explicar la herramienta antes. Algo nuevo se ve cada 3-4 s. PRUEBA DE GANCHO: graba el A y el B («Mi Instagram contesta solo. Y me falló tres veces.»); Juli exporta 2 versiones que solo cambian los primeros 3 s; la B sale como Reel de prueba y gana la de menor tasa de omisión. Primera palabra antes de 0,3 s, sin negro al inicio. Máximo 25–30 s. No hacerlo como sketch de «el celular vibra»: ese formato es de @ramiro.cubria.",
@@ -3766,7 +3766,6 @@
    "plantilla": "B · Recorrido del sistema",
    "familia": "T7 + escena con hora",
    "seg1": "Arriba: el celular a las 11:40 p. m. (hora visible), entra un comentario con una palabra y el DM sale solo; abajo Felipe de pie",
-   "jornada": 4,
    "reemplaza": [
     "m7-r14"
    ],
@@ -4511,9 +4510,9 @@
    "pilar": "IA para negocios",
    "angulo": "",
    "stories": "",
-   "estado": "listo",
+   "estado": "editado",
    "hora": "12:30",
-   "fecha": "",
+   "fecha": "2027-01-01",
    "links": {
     "ig": "",
     "tt": ""
@@ -4525,7 +4524,6 @@
    "formato": "Hablando a cámara",
    "cat": "Tendencia",
    "etapa": "TOFU",
-   "jornada": 14,
    "duracion": "32–36 s",
    "plantilla": "A · Lista con promesa grande (pantalla dividida, recorrido arriba)",
    "familia": "T2",
@@ -4784,9 +4782,9 @@
    "pilar": "IA para negocios",
    "angulo": "",
    "stories": "",
-   "estado": "listo",
-   "hora": "12:30",
-   "fecha": "",
+   "estado": "editado",
+   "hora": "19:00",
+   "fecha": "2026-12-28",
    "links": {
     "ig": "",
     "tt": ""
@@ -4797,7 +4795,6 @@
    "etapa": "TOFU",
    "id": "nov-claude-x2-fiestas-r26b",
    "n": 145,
-   "jornada": 17,
    "titulo": "Pantalla dividida · Sácale el doble a Claude de aquí al 3 de enero (5 pasos)",
    "duracion": "34–38 s",
    "plantilla": "A · Lista con promesa grande y fecha límite (novedad en pantalla dividida, R23)",
@@ -5004,8 +5001,8 @@
    "pilar": "IA para negocios",
    "angulo": "",
    "stories": "",
-   "estado": "listo",
-   "hora": "12:30",
+   "estado": "editado",
+   "hora": "18:00",
    "links": {
     "ig": "",
     "tt": ""
@@ -5017,8 +5014,7 @@
    "formato": "Hablando a cámara",
    "cat": "Tendencia",
    "etapa": "TOFU",
-   "fecha": "2026-12-25",
-   "jornada": 1,
+   "fecha": "2027-01-01",
    "duracion": "20–24 s",
    "plantilla": "C · El hallazgo (novedad en pantalla dividida, R23)",
    "familia": "T3",
@@ -5102,9 +5098,9 @@
    "pilar": "IA para negocios",
    "angulo": "",
    "stories": "",
-   "estado": "listo",
-   "hora": "12:30",
-   "fecha": "",
+   "estado": "editado",
+   "hora": "18:00",
+   "fecha": "2026-12-29",
    "links": {
     "ig": "",
     "tt": ""
@@ -5116,7 +5112,6 @@
    "formato": "Hablando a cámara",
    "cat": "Tendencia",
    "etapa": "TOFU",
-   "jornada": 13,
    "duracion": "34–38 s",
    "plantilla": "A · Lista con promesa grande (novedad en pantalla dividida, R23)",
    "familia": "T7",
@@ -5210,7 +5205,7 @@
    "pilar": "IA para negocios",
    "angulo": "",
    "stories": "",
-   "estado": "listo",
+   "estado": "editado",
    "hora": "12:30",
    "links": {
     "ig": "",
@@ -5224,7 +5219,6 @@
    "cat": "Resultado",
    "etapa": "TOFU",
    "fecha": "2027-01-03",
-   "jornada": 2,
    "duracion": "30–34 s",
    "plantilla": "A · Lista con promesa grande",
    "familia": "T7",
@@ -5322,9 +5316,9 @@
    "pilar": "IA para negocios",
    "angulo": "",
    "stories": "",
-   "estado": "listo",
+   "estado": "editado",
    "hora": "18:00",
-   "fecha": "",
+   "fecha": "2027-01-03",
    "links": {
     "ig": "",
     "tt": ""
@@ -5333,7 +5327,6 @@
    "formato": "Hablando a cámara",
    "etapa": "TOFU",
    "id": "nov-anime-ia-50-r26",
-   "jornada": 19,
    "cat": "Tendencia",
    "familia": "T6",
    "titulo": "Pantalla dividida · Esta batalla de 50 personajes de anime nadie la animó (parte 2 del viral)",
@@ -5518,9 +5511,9 @@
    "pilar": "IA para negocios",
    "angulo": "",
    "stories": "",
-   "estado": "listo",
+   "estado": "editado",
    "hora": "18:00",
-   "fecha": "",
+   "fecha": "2026-12-30",
    "links": {
     "ig": "",
     "tt": ""
@@ -5529,7 +5522,6 @@
    "formato": "Hablando a cámara",
    "etapa": "TOFU",
    "id": "nov-claude-3d-builds-r26",
-   "jornada": 21,
    "cat": "Tendencia",
    "familia": "T3",
    "titulo": "Pantalla dividida · Claude ya diseña objetos que imprimes en 3D (3D Builds)",
@@ -5616,9 +5608,9 @@
    "pilar": "IA para negocios",
    "angulo": "",
    "stories": "",
-   "estado": "listo",
+   "estado": "editado",
    "hora": "18:00",
-   "fecha": "",
+   "fecha": "2027-01-02",
    "links": {
     "ig": "",
     "tt": ""
@@ -5627,7 +5619,6 @@
    "formato": "Hablando a cámara",
    "etapa": "TOFU",
    "id": "debate-xqc-juego-r26",
-   "jornada": 22,
    "cat": "Pregunta",
    "familia": "T5",
    "titulo": "Debate · Un streamer copió con Claude en 20 minutos un juego que todavía no sale. ¿Bien o mal?",

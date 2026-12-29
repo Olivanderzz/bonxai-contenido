@@ -1,6 +1,6 @@
 {
  "version": 3,
- "actualizado": "2026-12-28T21:56:02-05:00",
+ "actualizado": "2026-12-29T03:42:52.000Z",
  "inicioPlan": "",
  "guiones": [
   {
@@ -5692,6 +5692,272 @@
    "n": 153,
    "gancho": "¿En qué momento esto se volvió normal? Un streamer copió con Claude, en 20 minutos, un juego que todavía ni ha salido.",
    "textoPantalla": "TÍTULO FIJO: Copiado en 20 minutos con IA 🎮 · xQc · directo del 21 dic · El creador: «desalentador» · xQc: «usé mis propios prompts» · Las ideas no tienen derechos de autor ⚖️ · ¿Bien o mal? 👇"
+  },
+  {
+   "id": "r25-ia-razon",
+   "n": 154,
+   "titulo": "Rescate · ChatGPT te da la razón en todo (la heladería)",
+   "pilar": "IA práctica",
+   "angulo": "",
+   "cat": "Creencia",
+   "etapa": "TOFU",
+   "formato": "Hablando a cámara",
+   "objetivo": "Rehacer «La IA te da la razón» (27 oct: 187 de alcance, 70,6 % de salto) con la prueba desde el cuadro 0.",
+   "duracion": "30–34 s",
+   "plantilla": "R25 · Arréglalo paso a paso (tema rescatado)",
+   "familia": "Adaptado de la competencia (ver ganchos)",
+   "seg1": "Arriba: la respuesta real de ChatGPT felicitando la idea, con el elogio resaltado; abajo Felipe",
+   "gancho": "Le dijiste a ChatGPT que vas a renunciar y te felicitó.",
+   "ganchos": [
+    {
+     "tipo": "A · DhXyaAaCsVV @soyenriquerocha 9x · dicho: «Le pediste a Claude un juego de piratas y te dio esto.»",
+     "txt": "Le dijiste a ChatGPT que vas a renunciar y te felicitó."
+    },
+    {
+     "tipo": "B · DUnSLm0DqPO @soyenriquerocha 59,8x · dicho: «¿Cuándo te enteraste que ChatGPT es más mentiroso que tu ex?»",
+     "txt": "¿Cuándo te enteraste que ChatGPT te da la razón hasta con tu peor idea?"
+    }
+   ],
+   "escenas": [
+    {
+     "t": "0–4 s",
+     "nombre": "Gancho",
+     "digo": "Le dijiste a ChatGPT que vas a renunciar y te felicitó.",
+     "como": "Arriba: grabación real del chat, con zoom al elogio.",
+     "pantalla": "TÍTULO FIJO: ChatGPT te da la razón en todo"
+    },
+    {
+     "t": "4–8 s",
+     "nombre": "La idea",
+     "digo": "Para montar una heladería en un pueblo frío.",
+     "como": "Arriba: el mensaje que se le mandó.",
+     "pantalla": "Renunciar → heladería → pueblo frío 🥶"
+    },
+    {
+     "t": "8–13 s",
+     "nombre": "Puente",
+     "digo": "Y es que resulta que la inteligencia artificial aprende, en parte, de las respuestas que la gente prefiere.",
+     "como": "Arriba: título del estudio de Anthropic sobre este problema.",
+     "pantalla": "Estudio de Anthropic, 2023"
+    },
+    {
+     "t": "13–16 s",
+     "nombre": "El arreglo",
+     "digo": "Mira lo que pasa si le agregas esto.",
+     "como": "Arriba: el cursor en el chat.",
+     "pantalla": "+ 1 frase"
+    },
+    {
+     "t": "16–24 s",
+     "nombre": "La frase",
+     "digo": "Actúa como un inversionista escéptico. Dame las tres razones más fuertes por las que esto fracasaría.",
+     "como": "Arriba: la frase se escribe completa y se queda quieta 2 s para la captura.",
+     "pantalla": "«Actúa como un inversionista escéptico. Dame las 3 razones más fuertes por las que esto fracasaría.»"
+    },
+    {
+     "t": "24–28 s",
+     "nombre": "El cambio",
+     "digo": "La misma idea, y mira la diferencia.",
+     "como": "Arriba: las dos respuestas reales, lado a lado.",
+     "pantalla": "Antes: te felicita · Ahora: 3 riesgos"
+    },
+    {
+     "t": "28–33 s",
+     "nombre": "Cierre",
+     "digo": "¿Qué idea pondrías a prueba? Comenta CRITICO y te mando el prompt completo.",
+     "como": "Cara completa.",
+     "pantalla": "¿Qué idea pondrías a prueba? Comenta CRITICO"
+    }
+   ],
+   "textoPantalla": "TÍTULO FIJO: ChatGPT te da la razón en todo · Renunciar → heladería → pueblo frío 🥶 · Estudio de Anthropic, 2023 · + 1 frase · «Actúa como un inversionista escéptico. Dame las 3 razones más fuertes por las que esto fracasaría.» · Antes: te felicita · Ahora: 3 riesgos · ¿Qué idea pondrías a prueba? Comenta CRITICO",
+   "edicion": "SEGUNDO 1: Arriba: la respuesta real de ChatGPT felicitando la idea, con el elogio resaltado; abajo Felipe. FORMATO R25 «Arréglalo paso a paso»: resultado malo → un arreglo a la vez → resultado final. PANTALLA DIVIDIDA: prueba arriba, Felipe abajo; cara completa solo en el cierre. Algo nuevo arriba cada 2-3 s. PLANO: de pie, pecho para arriba. FRASE PUENTE: no se corta en edición. PRUEBA DE GANCHO: se graban A y B; dos versiones que solo cambian los primeros 3 s, la B como Reel de prueba. META: menos de 50 % de salto en 3 s y más de 500 de alcance. MÚSICA: informativa, «I Think I Was There». ANTES DE GRABAR: hacer las dos pruebas en ChatGPT en chats nuevos y grabar la pantalla. Tapar datos personales. Si no felicita la idea, se cambia el gancho; no se inventa la respuesta.",
+   "stories": "",
+   "descripcion": "ChatGPT te da la razón hasta cuando tu idea tiene problemas, y se arregla con una frase 👇\n\nLa inteligencia artificial aprende, en parte, de las respuestas que la gente prefiere. Y nos gusta que nos den la razón.\n\nAntes de lanzar una idea, agrégale esto:\n\n«Actúa como un inversionista escéptico. Dame las tres razones más fuertes por las que esto fracasaría.»\n\n¿Qué idea pondrías a prueba? Comenta CRITICO y te mando el prompt completo.\n\n#ChatGPT #InteligenciaArtificial #Prompts",
+   "estado": "listo",
+   "fecha": "",
+   "hora": "12:30",
+   "notas": "Aprobado por Felipe el 28 dic. PENDIENTE: hacer las dos pruebas reales. La frase es de Felipe. Regalo CRITICO: ya existe; su versión larga es propuesta y hay que probarla. Fuente: Anthropic, «Towards Understanding Sycophancy in Language Models» (anthropic.com/research/towards-understanding-sycophancy-in-language-models). Lo manda: alguien a su amigo que quiere renunciar.",
+   "links": {
+    "ig": "",
+    "tt": ""
+   },
+   "metricas": {},
+   "jornada": 1
+  },
+  {
+   "id": "r25-flyers",
+   "n": 155,
+   "titulo": "Rescate · Le pediste un flyer a ChatGPT y te dio esto",
+   "pilar": "IA práctica",
+   "angulo": "",
+   "cat": "Problema",
+   "etapa": "TOFU",
+   "formato": "Hablando a cámara",
+   "objetivo": "Rehacer «Deja de crear flyers con ChatGPT» (15 oct: 372, 69,9 %; repetido el 4 nov: 188, 60,7 %). Antes abría con un regaño; ahora abre con el flyer malo.",
+   "duracion": "30–34 s",
+   "plantilla": "R25 · Arréglalo paso a paso (tema rescatado)",
+   "familia": "Adaptado de la competencia (ver ganchos)",
+   "seg1": "Arriba: el flyer malo real a pantalla llena; abajo Felipe",
+   "gancho": "Le pediste un flyer a ChatGPT y te dio esto.",
+   "ganchos": [
+    {
+     "tipo": "A · DhXyaAaCsVV @soyenriquerocha 9x · dicho: «Le pediste a Claude un juego de piratas y te dio esto.»",
+     "txt": "Le pediste un flyer a ChatGPT y te dio esto."
+    },
+    {
+     "tipo": "B · Desi1U5Io3I @sanmunoz.ia 3,4x · dicho: «Tus animaciones con Claude parecen un PowerPoint, te están faltando estas cinco instrucciones.»",
+     "txt": "Tus flyers con ChatGPT se ven iguales a todos. Les faltan estas tres cosas."
+    }
+   ],
+   "escenas": [
+    {
+     "t": "0–3 s",
+     "nombre": "Gancho",
+     "digo": "Le pediste un flyer a ChatGPT y te dio esto.",
+     "como": "Arriba: flyer malo real, versión 1.",
+     "pantalla": "TÍTULO FIJO: Tu flyer no tiene que verse así"
+    },
+    {
+     "t": "3–7 s",
+     "nombre": "Puente",
+     "digo": "Y es que resulta que le faltan tres cosas. Mira cómo cambia.",
+     "como": "Arriba: zoom a lo que se ve mal.",
+     "pantalla": "Le faltan 3 cosas"
+    },
+    {
+     "t": "7–13 s",
+     "nombre": "Arreglo 1",
+     "digo": "Está lleno de texto. Déjale un titular de máximo seis palabras.",
+     "como": "Arriba: versión 1 → versión 2.",
+     "pantalla": "1 · Titular de 6 palabras"
+    },
+    {
+     "t": "13–19 s",
+     "nombre": "Arreglo 2",
+     "digo": "Parece plantilla. Súbele una referencia que te guste, de Pinterest, y que siga ese estilo.",
+     "como": "Arriba: referencia y luego versión 3.",
+     "pantalla": "2 · Una referencia de estilo"
+    },
+    {
+     "t": "19–24 s",
+     "nombre": "Arreglo 3",
+     "digo": "El producto es inventado. Súbele una foto del tuyo.",
+     "como": "Arriba: foto del producto y luego versión 4.",
+     "pantalla": "3 · La foto de tu producto"
+    },
+    {
+     "t": "24–28 s",
+     "nombre": "El cambio",
+     "digo": "El mismo ChatGPT. Mira el antes y el después.",
+     "como": "Arriba: versión 1 y versión 4, lado a lado, 2 s quietas.",
+     "pantalla": "Antes / Después"
+    },
+    {
+     "t": "28–33 s",
+     "nombre": "Cierre",
+     "digo": "¿Para qué harías el tuyo? Comenta FLYER y te mando el prompt.",
+     "como": "Cara completa.",
+     "pantalla": "¿Para qué harías el tuyo? Comenta FLYER"
+    }
+   ],
+   "textoPantalla": "TÍTULO FIJO: Tu flyer no tiene que verse así · Le faltan 3 cosas · 1 · Titular de 6 palabras · 2 · Una referencia de estilo · 3 · La foto de tu producto · Antes / Después · ¿Para qué harías el tuyo? Comenta FLYER",
+   "edicion": "SEGUNDO 1: Arriba: el flyer malo real a pantalla llena; abajo Felipe. FORMATO R25 «Arréglalo paso a paso»: resultado malo → un arreglo a la vez → resultado final. PANTALLA DIVIDIDA: prueba arriba, Felipe abajo; cara completa solo en el cierre. Algo nuevo arriba cada 2-3 s. PLANO: de pie, pecho para arriba. FRASE PUENTE: no se corta en edición. PRUEBA DE GANCHO: se graban A y B; dos versiones que solo cambian los primeros 3 s, la B como Reel de prueba. META: menos de 50 % de salto en 3 s y más de 500 de alcance. MÚSICA: tendencia, «Family Affair (Instrumental)»; cada versión nueva entra con un golpe. ANTES DE GRABAR: generar de verdad las 4 versiones, sumando un arreglo a la vez. Producto propio o inventado, nunca de un cliente sin permiso. La referencia guía el estilo; no se copia el diseño ni se muestra la marca de otro.",
+   "stories": "",
+   "descripcion": "Tu flyer hecho con ChatGPT se ve igual a todos porque le faltan 3 cosas 👇\n\n1. Un titular de máximo 6 palabras.\n2. Una referencia del estilo que te gusta.\n3. La foto real de tu producto.\n\nUsa la referencia para guiar el estilo, sin copiar el diseño de otra marca. Y revisa los textos antes de publicar.\n\n¿Para qué harías el tuyo? Comenta FLYER y te mando el prompt.\n\n#ChatGPT #InteligenciaArtificial #DiseñoGrafico",
+   "estado": "listo",
+   "fecha": "",
+   "hora": "12:30",
+   "notas": "Aprobado por Felipe el 28 dic. PENDIENTE: generar las 4 versiones reales. El prompt del regalo FLYER era propuesta sin probar: usarlo en esta prueba y corregir el PDF si falla. Lo manda: alguien a quien hace los flyers de un negocio.",
+   "links": {
+    "ig": "",
+    "tt": ""
+   },
+   "metricas": {},
+   "jornada": 2
+  },
+  {
+   "id": "r25-foto-vieja",
+   "n": 156,
+   "titulo": "Rescate · La foto vieja de tu abuela, arreglada con IA",
+   "pilar": "IA práctica",
+   "angulo": "",
+   "cat": "Resultado",
+   "etapa": "TOFU",
+   "formato": "Hablando a cámara",
+   "objetivo": "Rehacer el carrusel «Restaura cualquier foto vieja» (20 sept: 86 de alcance) como reel, con la foto dañada en el cuadro 0.",
+   "duracion": "28–32 s",
+   "plantilla": "R25 · Arréglalo paso a paso (tema rescatado)",
+   "familia": "Adaptado de la competencia (ver ganchos)",
+   "seg1": "Arriba: la foto vieja y dañada, muy de cerca; abajo Felipe",
+   "gancho": "¿Qué pasa si le pides a la IA que arregle la foto de tu abuela?",
+   "ganchos": [
+    {
+     "tipo": "A · DhKBGsZs-P8 @construyendoia 9,9x · dicho: «¿Qué pasa cuando le pides a ChatGPT que se deshaga de todas las llamadas de spam que recibes?»",
+     "txt": "¿Qué pasa si le pides a la IA que arregle la foto de tu abuela?"
+    },
+    {
+     "tipo": "B · DhXyaAaCsVV @soyenriquerocha 9x · dicho: «Le pediste a Claude un juego de piratas y te dio esto.»",
+     "txt": "Le pediste a la IA que arreglara tu foto y te cambió la cara."
+    }
+   ],
+   "escenas": [
+    {
+     "t": "0–4 s",
+     "nombre": "Gancho",
+     "digo": "¿Qué pasa si le pides a la IA que arregle la foto de tu abuela?",
+     "como": "Arriba: la foto dañada, con zoom lento.",
+     "pantalla": "TÍTULO FIJO: Arregla la foto de tu abuela con IA"
+    },
+    {
+     "t": "4–9 s",
+     "nombre": "Puente",
+     "digo": "Y es que resulta que, si solo le dices «mejórala», te puede cambiar la cara.",
+     "como": "Arriba: resultado real de pedir solo «mejórala».",
+     "pantalla": "«Mejórala» ❌"
+    },
+    {
+     "t": "9–14 s",
+     "nombre": "Arreglo 1",
+     "digo": "Primero dile lo que no puede tocar: cara, gesto, ropa y fondo.",
+     "como": "Arriba: esas cuatro zonas marcadas en la foto.",
+     "pantalla": "1 · No toques: cara, gesto, ropa, fondo"
+    },
+    {
+     "t": "14–19 s",
+     "nombre": "Arreglo 2",
+     "digo": "Después, lo que sí: manchas, luz y nitidez.",
+     "como": "Arriba: la foto se limpia de izquierda a derecha.",
+     "pantalla": "2 · Arregla: manchas, luz, nitidez"
+    },
+    {
+     "t": "19–24 s",
+     "nombre": "El cambio",
+     "digo": "Y compárala con la original. Lo que estaba borroso, la inteligencia artificial lo imagina.",
+     "como": "Arriba: antes y después, lado a lado, 2 s quietas.",
+     "pantalla": "Antes / Después · guarda la original"
+    },
+    {
+     "t": "24–30 s",
+     "nombre": "Cierre",
+     "digo": "¿De quién es la foto que arreglarías? Comenta FOTO y te mando el prompt.",
+     "como": "Cara completa.",
+     "pantalla": "¿De quién es la foto? Comenta FOTO"
+    }
+   ],
+   "textoPantalla": "TÍTULO FIJO: Arregla la foto de tu abuela con IA · «Mejórala» ❌ · 1 · No toques: cara, gesto, ropa, fondo · 2 · Arregla: manchas, luz, nitidez · Antes / Después · guarda la original · ¿De quién es la foto? Comenta FOTO",
+   "edicion": "SEGUNDO 1: Arriba: la foto vieja y dañada, muy de cerca; abajo Felipe. FORMATO R25 «Arréglalo paso a paso»: resultado malo → un arreglo a la vez → resultado final. PANTALLA DIVIDIDA: prueba arriba, Felipe abajo; cara completa solo en el cierre. Algo nuevo arriba cada 2-3 s. PLANO: de pie, pecho para arriba. FRASE PUENTE: no se corta en edición. PRUEBA DE GANCHO: se graban A y B; dos versiones que solo cambian los primeros 3 s, la B como Reel de prueba. META: menos de 50 % de salto en 3 s y más de 500 de alcance. MÚSICA: emocional, «Idea 10»; baja cuando habla Felipe. ANTES DE GRABAR: una foto vieja de la familia de Felipe, con permiso. Hacer dos pruebas reales en Gemini: solo «mejórala» y con el prompt. Si la primera no cambia la cara, se quita esa frase y no se usa el gancho B.",
+   "stories": "",
+   "descripcion": "¿Tienes una foto vieja de tu abuela que se está borrando? Así la puedes arreglar con inteligencia artificial 👇\n\n1. Dile lo que no puede tocar: cara, gesto, ropa y fondo.\n2. Dile lo que sí: manchas, luz y nitidez.\n3. Compárala con la original.\n\nOjo: lo que estaba borroso, la IA lo imagina. Guarda siempre la foto original.\n\n¿De quién es la foto que arreglarías? Comenta FOTO y te mando el prompt.\n\n#InteligenciaArtificial #FotosAntiguas #Gemini",
+   "estado": "listo",
+   "fecha": "",
+   "hora": "12:30",
+   "notas": "Aprobado por Felipe el 28 dic. PENDIENTE: foto familiar y dos pruebas reales. El prompt del regalo FOTO lo dio Felipe, pero está hecho para mejorar nitidez: probarlo en una foto vieja con manchas y, si no las quita, ajustarlo antes de prometerlo. Lo manda: un hijo a su mamá o al grupo de la familia.",
+   "links": {
+    "ig": "",
+    "tt": ""
+   },
+   "metricas": {},
+   "jornada": 3
   }
  ],
  "ideas": [],

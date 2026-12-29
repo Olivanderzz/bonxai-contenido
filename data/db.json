@@ -1,6 +1,6 @@
 {
  "version": 3,
- "actualizado": "2026-12-28T23:11:34.184563+00:00",
+ "actualizado": "2026-12-28T21:56:02-05:00",
  "inicioPlan": "",
  "guiones": [
   {
@@ -3514,8 +3514,8 @@
    "pilar": "IA para negocios",
    "angulo": "",
    "stories": "",
-   "estado": "listo",
-   "hora": "12:30",
+   "estado": "editado",
+   "hora": "09:00",
    "links": {
     "ig": "",
     "tt": ""
@@ -3527,8 +3527,7 @@
    "formato": "Hablando a cámara",
    "cat": "Tendencia",
    "etapa": "TOFU",
-   "fecha": "2027-01-02",
-   "jornada": 3,
+   "fecha": "2026-12-31",
    "duracion": "20–25 s",
    "plantilla": "C · El hallazgo (novedad, R23) con escena",
    "familia": "T6",
